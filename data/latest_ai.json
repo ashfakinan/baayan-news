@@ -1,51 +1,51 @@
 {
-  "collected_at": "2026-11-28T15:18:55.691302+00:00",
+  "collected_at": "2026-11-28T22:24:04.936036+00:00",
   "count": 5,
   "items": [
     {
       "category": "Tech/AI",
-      "source": "OpenAI Blog",
-      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "published": "Tue, 24 Nov 2026 13:00:00 GMT",
-      "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-      "score": 28
-    },
-    {
-      "category": "Tech/AI",
-      "source": "Google AI Blog",
-      "title": "Introducing Tool Retrieval in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-      "published": "Thu, 19 Nov 2026 18:00:00 +0000",
-      "summary": "Gemini spark on a space background",
-      "score": 26
-    },
-    {
-      "category": "Tech/AI",
-      "source": "Google AI Blog",
-      "title": "How Gemini is changing the game for Golden State's organization and fans.",
-      "url": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-      "published": "Tue, 24 Nov 2026 16:00:00 +0000",
-      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp\" />Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-      "score": 24
-    },
-    {
-      "category": "Tech/AI",
       "source": "TechCrunch AI",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
       "score": 24
     },
     {
       "category": "Tech/AI",
       "source": "OpenAI Blog",
-      "title": "How iFood scales coding agents across 15,000 repositories",
-      "url": "https://openai.com/business/customer-stories/ifood",
+      "title": "Clay helps sales teams win with Codex and ChatGPT",
+      "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
       "published": "Tue, 24 Nov 2026 00:00:00 GMT",
-      "summary": "",
-      "score": 21
+      "summary": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+      "score": 20
+    },
+    {
+      "category": "Tech/AI",
+      "source": "Google AI Blog",
+      "title": "The Gemini app is now available on lower-memory Android devices.",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+      "published": "Wed, 18 Nov 2026 17:00:00 +0000",
+      "summary": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_app_Android_social_share.max-600x600.format-webp.webp\" />The Google Gemini app now supports lower-memory Android devices. Access Gemini Live and custom image creation on your phone. Download the app today.",
+      "score": 20
+    },
+    {
+      "category": "Tech/AI",
+      "source": "Google AI Blog",
+      "title": "Gemini Decisions API: Fast, calibrated multimodal decisions",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+      "published": "Wed, 11 Nov 2026 18:00:00 +0000",
+      "summary": "Meet the Gemini Decisions API, powered by our state-of-the-art model Gemini Decision for fast, calibrated multimodal decisions.",
+      "score": 20
+    },
+    {
+      "category": "Tech/AI",
+      "source": "The Verge AI",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "published": "2026-11-28T13:54:58-05:00",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move [&#8230;]",
+      "score": 20
     }
   ]
 }

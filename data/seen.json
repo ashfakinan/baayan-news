@@ -4,13 +4,23 @@
     "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
     "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
     "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-    "https://openai.com/business/customer-stories/ifood"
+    "https://openai.com/business/customer-stories/ifood",
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
+    "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
   ],
   "seen_titles": [
     "GPT-6 models demonstrate intrinsic protein-design capabilities",
     "Introducing Tool Retrieval in the Gemini API",
     "How Gemini is changing the game for Golden State's organization and fans.",
     "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-    "How iFood scales coding agents across 15,000 repositories"
+    "How iFood scales coding agents across 15,000 repositories",
+    "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "Clay helps sales teams win with Codex and ChatGPT",
+    "The Gemini app is now available on lower-memory Android devices.",
+    "Gemini Decisions API: Fast, calibrated multimodal decisions",
+    "Samsung is testing a feature that changes the angle of photos you’ve already taken"
   ]
 }
