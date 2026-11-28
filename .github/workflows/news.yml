@@ -1,0 +1,38 @@
+name: Baayan News Pipeline
+
+on:
+  schedule:
+    # Every 4 hours (00:00, 04:00, 08:00, 12:00, 16:00, 20:00 UTC)
+    # To change to 6 hours: use "0 */6 * * *"
+    # To change to 12 hours: use "0 */12 * * *"
+    - cron: "0 */4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-collector:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run AI news collector
+        run: python collector.py
+
+      - name: Commit updated data
+        run: |
+          git config user.name "baayan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/seen.json data/latest_ai.json
+          git diff --staged --quiet || git commit -m "chore: collect AI news"
+          git push
