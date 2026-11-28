@@ -1,4 +1,16 @@
 {
-  "seen_urls": [],
-  "seen_titles": []
+  "seen_urls": [
+    "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
+    "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
+    "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "https://openai.com/business/customer-stories/ifood"
+  ],
+  "seen_titles": [
+    "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "Introducing Tool Retrieval in the Gemini API",
+    "How Gemini is changing the game for Golden State's organization and fans.",
+    "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+    "How iFood scales coding agents across 15,000 repositories"
+  ]
 }
