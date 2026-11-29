@@ -1,76 +1,46 @@
 {
-  "collected_at": "2026-11-29T15:50:59.352293+00:00",
-  "count": 7,
+  "collected_at": "2026-11-29T16:03:13.352556+00:00",
+  "count": 4,
   "items": [
     {
-      "id": "ab5e1d380a",
-      "category": "AI",
-      "source": "TechCrunch",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "published": "Sun, 29 Nov 2026 15:36:00 +0000",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "score": 39.87539948529667
-    },
-    {
-      "id": "ab5e1d380a",
-      "category": "Tech",
-      "source": "TechCrunch",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "published": "Sun, 29 Nov 2026 15:36:00 +0000",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "score": 39.875322202344734
-    },
-    {
-      "id": "4c566d8e9b",
+      "id": "5b29918183",
       "category": "Tech",
       "source": "The Verge",
-      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
-      "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
-      "published": "2026-11-29T09:00:00-05:00",
-      "summary": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But […]",
-      "score": 36.075334103339245
+      "title": "The AO3 outage that threw the fanfic world into chaos",
+      "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
+      "published": "2026-11-29T08:00:00-05:00",
+      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's […]",
+      "score": 34.473374040722845
     },
     {
-      "id": "ab5e1d380a",
-      "category": "Business",
+      "id": "7bceaa832e",
+      "category": "Tech",
       "source": "TechCrunch",
-      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "published": "Sun, 29 Nov 2026 15:36:00 +0000",
-      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
-      "score": 39.8752224844363
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "published": "Sat, 28 Nov 2026 22:28:01 +0000",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "score": 29.206838615139326
     },
     {
-      "id": "ffc7af8ca8",
-      "category": "Business",
-      "source": "CNBC",
-      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "published": "Fri, 27 Nov 2026 22:00:57 GMT",
-      "summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
-      "score": 18.08315080407593
-    },
-    {
-      "id": "35cdb5447d",
+      "id": "c84ab53bff",
       "category": "Sports",
       "source": "BBC Sport",
-      "title": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 15:43:50 GMT",
-      "summary": "Kiernan Dewsbury-Hall was Everton's shining light again but will make an appearance for England?",
-      "score": 39.94046868003077
+      "title": "Insipid Scotland mauled by Argentina in Nations Championship closer",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw4gn5n5jk11o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 15:27:23 GMT",
+      "summary": "Gregor Townsend's side are well beaten at Twickenham as Scotland slump to dismal defeat inflicted by Argentina.",
+      "score": 36.701424397759965
     },
     {
-      "id": "53a57afce6",
+      "id": "55876c122f",
       "category": "Sports",
       "source": "BBC Sport",
-      "title": "How fast-moving Crocombe slowed it down to seal series win",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 15:45:13 GMT",
-      "summary": "Henry Crocombe is living a year on fast-forward and by helping England seal a series win over Australia he showed he can take another day in his stride.",
-      "score": 38.95199643962913
+      "title": "'100% sure there was contact' - Bellingham denies diving",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 15:11:52 GMT",
+      "summary": "Jude Bellingham denies diving after he was sent off during Real Madrid's 2-1 defeat by Alaves in La Liga on Saturday.",
+      "score": 35.57211882876025
     }
   ]
 }
