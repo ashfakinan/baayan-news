@@ -1,46 +1,86 @@
 {
-  "collected_at": "2026-11-29T16:22:00.647251+00:00",
-  "count": 4,
+  "collected_at": "2026-11-29T22:37:58.623038+00:00",
+  "count": 8,
   "items": [
     {
-      "id": "9e2509034c",
+      "id": "cc89761acf",
+      "category": "AI",
+      "source": "TechCrunch",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "published": "Sun, 29 Nov 2026 21:54:57 +0000",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "score": 39.64180422931909
+    },
+    {
+      "id": "5e8e56494b",
+      "category": "AI",
+      "source": "The Verge",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "published": "2026-11-29T16:43:48-05:00",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
+      "score": 39.548860693242816
+    },
+    {
+      "id": "cc89761acf",
+      "category": "Tech",
+      "source": "TechCrunch",
+      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+      "published": "Sun, 29 Nov 2026 21:54:57 +0000",
+      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+      "score": 39.641728674703174
+    },
+    {
+      "id": "a77f363508",
       "category": "Tech",
       "source": "The Verge",
-      "title": "Iran reportedly used Starlink in war with US",
-      "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
-      "published": "2026-11-29T11:07:29-05:00",
-      "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to rein in abuse of the Starlink system. Those […]",
-      "score": 39.87913047105074
+      "title": "RuneScape breached, dev says change your password ASAP",
+      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+      "published": "2026-11-29T15:02:26-05:00",
+      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]",
+      "score": 38.704097774095004
     },
     {
-      "id": "c79375125d",
-      "category": "Tech",
-      "source": "The Verge",
-      "title": "Almost every great Black Friday deal is still available",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "published": "2026-11-28T19:29:18-05:00",
-      "summary": "Editor’s note: Black Friday may be over, but we’ve already started pooling our favorite Cyber Monday discounts ahead of tomorrow. For an updated list of deals, check out our most recent guide. Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are […]",
-      "score": 26.06093599749936
+      "id": "609d3a62e0",
+      "category": "Business",
+      "source": "TechCrunch",
+      "title": "Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
+      "published": "Sun, 29 Nov 2026 20:20:12 +0000",
+      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
+      "score": 38.85202578170432
     },
     {
-      "id": "38a03632ce",
+      "id": "89439e6919",
+      "category": "Business",
+      "source": "BBC",
+      "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 28 Nov 2026 01:12:28 GMT",
+      "summary": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+      "score": 16.28764116585255
+    },
+    {
+      "id": "7072681263",
       "category": "Sports",
       "source": "BBC Sport",
-      "title": "Retiring MotoGP champion Marquez second in final race",
-      "url": "https://www.bbc.co.uk/sport/motorsport/articles/c32l5x5wnx2qo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 14:57:56 GMT",
-      "summary": "Retiring MotoGP champion Marc Marquez finishes second behind fellow Spaniard Raul Fernandez in the season-ending Valencia Grand Prix.",
-      "score": 35.29944524847799
+      "title": "Watch: Match of the Day",
+      "url": "https://www.bbc.co.uk/iplayer/episode/m0035186?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 00:01:59 GMT",
+      "summary": "On a big Sunday of Premier League action, Arsenal face Manchester City.",
+      "score": 40.0
     },
     {
-      "id": "b82b09f729",
+      "id": "c3580a3cab",
       "category": "Sports",
       "source": "BBC Sport",
-      "title": "Scotland well beaten by Argentina in Nations Championship",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/c670280ryzdjo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 16:08:55 GMT",
-      "summary": "Watch highlights from Scotland's defeat by Argentina in the Nations Championship.",
-      "score": 34.890973017977345
+      "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 20:44:18 GMT",
+      "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+      "score": 38.05280467983749
     }
   ]
 }
