@@ -1,1 +1,0 @@
-# baayan-news
