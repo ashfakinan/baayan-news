@@ -19,8 +19,11 @@ TAGS = {"Tech": "#টেক #Tech", "AI": "#এআই #AI", "Business": "#বি
 
 def caption(d: dict, with_link: bool) -> str:
     lines = [d["headline"], ""]
-    lines += [f"• {b}" for b in d["bullets"]]
-    lines += ["", f"স্ট্যাটাস: {d.get('status', 'নিশ্চিত')}", f"সূত্র: {d['source']}"]
+    if d.get("details"):
+        lines += [d["details"], ""]
+    if d.get("relevance"):
+        lines += [f"বাংলাদেশের জন্য: {d['relevance']}", ""]
+    lines += [f"স্ট্যাটাস: {d.get('status', 'নিশ্চিত')}", f"সূত্র: {d['source']}"]
     if with_link:
         lines.append(d["url"])
     lines += ["", f"#BAAYAN #বয়ান {TAGS.get(d['category'], '')}"]
