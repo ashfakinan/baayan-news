@@ -60,21 +60,43 @@ def parse_json(text: str) -> dict | None:
     }
 
 
+def _err(provider: str, model: str, r) -> None:
+    print(f"[WARN] {provider} {model} -> {r.status_code}: {r.text[:160].replace(chr(10), ' ')}")
+
+
+def gemini_models(key: str) -> list[str]:
+    """Ask Google which flash models exist right now (newest stable first)."""
+    found = []
+    try:
+        r = requests.get(f"https://generativelanguage.googleapis.com/v1beta/models?key={key}&pageSize=200", timeout=30)
+        r.raise_for_status()
+        for m in r.json().get("models", []):
+            name = m.get("name", "").replace("models/", "")
+            if "generateContent" not in m.get("supportedGenerationMethods", []):
+                continue
+            mt = re.fullmatch(r"gemini-(\d+(?:\.\d+)?)-flash(-lite)?", name)
+            if mt:
+                found.append((-float(mt.group(1)), bool(mt.group(2)), name))
+    except Exception as exc:
+        print(f"[WARN] Gemini model list failed: {exc}")
+    names = [n for _, _, n in sorted(found)]
+    return (names[:3] or []) + ["gemini-flash-latest"]
+
+
 def call_gemini(prompt: str, key: str) -> str | None:
     if not key:
         return None
-    for model in ["gemini-2.5-flash", "gemini-2.0-flash"]:
+    for model in gemini_models(key):
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
         payload = {
             "system_instruction": {"parts": [{"text": SYSTEM_PROMPT}]},
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
         }
-        r = requests.post(url, json=payload, timeout=60)
-        if r.status_code in (429, 404, 503):
-            print(f"[WARN] Gemini {model} -> {r.status_code}")
+        r = requests.post(url, json=payload, timeout=90)
+        if not r.ok:
+            _err("Gemini", model, r)
             continue
-        r.raise_for_status()
         cands = r.json().get("candidates", [])
         if cands:
             parts = cands[0].get("content", {}).get("parts", [])
@@ -84,19 +106,51 @@ def call_gemini(prompt: str, key: str) -> str | None:
     return None
 
 
-def call_openai_style(url: str, key: str, model: str, prompt: str, json_mode: bool) -> str | None:
+def rank_models(ids: list[str], prefs: list[str], bad: list[str]) -> list[str]:
+    ids = [i for i in ids if not any(b in i.lower() for b in bad)]
+    def score(i: str) -> int:
+        for n, p in enumerate(prefs):
+            if p in i.lower():
+                return n
+        return len(prefs)
+    return sorted(ids, key=score)[:3]
+
+
+def call_openai_style(provider: str, base: str, key: str, prefs: list[str], prompt: str,
+                      free_only: bool = False) -> str | None:
     if not key:
         return None
-    payload = {
-        "model": model,
-        "messages": [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": prompt}],
-        "temperature": 0.2,
-    }
-    if json_mode:
-        payload["response_format"] = {"type": "json_object"}
-    r = requests.post(url, headers={"Authorization": f"Bearer {key}"}, json=payload, timeout=60)
-    r.raise_for_status()
-    return r.json()["choices"][0]["message"]["content"].strip()
+    headers = {"Authorization": f"Bearer {key}"}
+    lr = requests.get(f"{base}/models", headers=headers, timeout=30)
+    if not lr.ok:
+        _err(provider, "model-list", lr)
+        return None
+    ids = [m["id"] for m in lr.json().get("data", [])]
+    if free_only:
+        ids = [i for i in ids if i.endswith(":free")]
+    models = rank_models(ids, prefs, ["whisper", "guard", "tts", "embed", "vision", "image", "audio", "safeguard"])
+    for model in models:
+        for json_mode in (True, False):
+            payload = {
+                "model": model,
+                "messages": [{"role": "system", "content": SYSTEM_PROMPT}, {"role": "user", "content": prompt}],
+                "temperature": 0.2,
+            }
+            if json_mode:
+                payload["response_format"] = {"type": "json_object"}
+            r = requests.post(f"{base}/chat/completions", headers=headers, json=payload, timeout=90)
+            if r.ok:
+                try:
+                    text = r.json()["choices"][0]["message"]["content"].strip()
+                except Exception:
+                    break
+                if text:
+                    return text
+                break
+            _err(provider, model, r)
+            if r.status_code != 400:
+                break
+    return None
 
 
 def generate(item: dict) -> tuple[dict | None, str | None]:
@@ -104,11 +158,12 @@ def generate(item: dict) -> tuple[dict | None, str | None]:
     env = os.environ.get
     providers = [
         ("gemini", lambda: call_gemini(prompt, env("GEMINI_API_KEY", ""))),
-        ("groq", lambda: call_openai_style("https://api.groq.com/openai/v1/chat/completions",
-                                           env("GROQ_API_KEY", ""), "llama-3.3-70b-versatile", prompt, True)),
-        ("openrouter", lambda: call_openai_style("https://openrouter.ai/api/v1/chat/completions",
+        ("groq", lambda: call_openai_style("Groq", "https://api.groq.com/openai/v1", env("GROQ_API_KEY", ""),
+                                           ["llama-3.3-70b", "gpt-oss-120b", "70b", "gpt-oss-20b", "llama"], prompt)),
+        ("openrouter", lambda: call_openai_style("OpenRouter", "https://openrouter.ai/api/v1",
                                                  env("OPENROUTER_API_KEY", ""),
-                                                 "meta-llama/llama-3.3-70b-instruct:free", prompt, False)),
+                                                 ["llama-3.3-70b", "gpt-oss", "qwen", "gemma", "deepseek", "llama"],
+                                                 prompt, free_only=True)),
     ]
     for name, fn in providers:
         try:
