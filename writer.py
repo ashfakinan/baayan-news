@@ -47,7 +47,7 @@ def call_gemini(prompt: str, api_key: str) -> str | None:
             "generationConfig": {"temperature": 0.2},
         }
         resp = requests.post(url, json=payload, timeout=45)
-        if resp.status_code == 429 or resp.status_code == 404:
+        if resp.status_code in (429, 404):
             print(f"[WARN] Gemini model {model} returned {resp.status_code}, trying next...")
             continue
         resp.raise_for_status()
@@ -143,12 +143,15 @@ def main() -> None:
         source_data = json.load(f)
 
     items = source_data.get("items", [])
+    force_rewrite = os.environ.get("FORCE_REWRITE", "false").strip().lower() == "true"
     existing = load_existing_drafts(OUTPUT_PATH)
     by_url = {d.get("url"): d for d in existing if d.get("url")}
 
     for item in items:
         url = item.get("url", "")
-        if url in by_url:
+        if not url:
+            continue
+        if (url in by_url) and not force_rewrite:
             continue
         article_bn, provider = generate_bangla_article(item)
         if article_bn:
