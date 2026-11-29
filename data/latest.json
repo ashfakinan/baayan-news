@@ -1,46 +1,46 @@
 {
-  "collected_at": "2026-11-29T16:03:13.352556+00:00",
+  "collected_at": "2026-11-29T16:22:00.647251+00:00",
   "count": 4,
   "items": [
     {
-      "id": "5b29918183",
+      "id": "9e2509034c",
       "category": "Tech",
       "source": "The Verge",
-      "title": "The AO3 outage that threw the fanfic world into chaos",
-      "url": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
-      "published": "2026-11-29T08:00:00-05:00",
-      "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be breaking lately - Microsoft Outlook, iCloud, the nation's […]",
-      "score": 34.473374040722845
+      "title": "Iran reportedly used Starlink in war with US",
+      "url": "https://www.theverge.com/science/1045688/iran-starlink-war",
+      "published": "2026-11-29T11:07:29-05:00",
+      "summary": "According to The Washington Post, Iran used Starlink satellites to aid in strikes on American military bases across the Middle East during the early days of the war with the US. The incident reportedly \"enraged\" CEO Elon Musk, and SpaceX imposed strict identity-verification requirements to try to rein in abuse of the Starlink system. Those […]",
+      "score": 39.87913047105074
     },
     {
-      "id": "7bceaa832e",
+      "id": "c79375125d",
       "category": "Tech",
-      "source": "TechCrunch",
-      "title": "Iran reportedly used Starlink in military operations against U.S.",
-      "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "published": "Sat, 28 Nov 2026 22:28:01 +0000",
-      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "score": 29.206838615139326
+      "source": "The Verge",
+      "title": "Almost every great Black Friday deal is still available",
+      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
+      "published": "2026-11-28T19:29:18-05:00",
+      "summary": "Editor’s note: Black Friday may be over, but we’ve already started pooling our favorite Cyber Monday discounts ahead of tomorrow. For an updated list of deals, check out our most recent guide. Black Friday has passed, but that doesn’t mean you missed out. Far from it. Almost all of the same deals from yesterday are […]",
+      "score": 26.06093599749936
     },
     {
-      "id": "c84ab53bff",
+      "id": "38a03632ce",
       "category": "Sports",
       "source": "BBC Sport",
-      "title": "Insipid Scotland mauled by Argentina in Nations Championship closer",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw4gn5n5jk11o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 15:27:23 GMT",
-      "summary": "Gregor Townsend's side are well beaten at Twickenham as Scotland slump to dismal defeat inflicted by Argentina.",
-      "score": 36.701424397759965
+      "title": "Retiring MotoGP champion Marquez second in final race",
+      "url": "https://www.bbc.co.uk/sport/motorsport/articles/c32l5x5wnx2qo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 14:57:56 GMT",
+      "summary": "Retiring MotoGP champion Marc Marquez finishes second behind fellow Spaniard Raul Fernandez in the season-ending Valencia Grand Prix.",
+      "score": 35.29944524847799
     },
     {
-      "id": "55876c122f",
+      "id": "b82b09f729",
       "category": "Sports",
       "source": "BBC Sport",
-      "title": "'100% sure there was contact' - Bellingham denies diving",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 15:11:52 GMT",
-      "summary": "Jude Bellingham denies diving after he was sent off during Real Madrid's 2-1 defeat by Alaves in La Liga on Saturday.",
-      "score": 35.57211882876025
+      "title": "Scotland well beaten by Argentina in Nations Championship",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/c670280ryzdjo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 16:08:55 GMT",
+      "summary": "Watch highlights from Scotland's defeat by Argentina in the Nations Championship.",
+      "score": 34.890973017977345
     }
   ]
 }
