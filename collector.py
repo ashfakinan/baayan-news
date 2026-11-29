@@ -13,6 +13,7 @@ AI_FEEDS = [
 ]
 
 DATA_PATH = "data/seen.json"
+POOL_PATH = "data/pool_ai.json"
 MAX_PER_RUN = 5
 TITLE_SIMILARITY_THRESHOLD = 82
 
@@ -34,6 +35,33 @@ def save_seen(path: str, data: dict) -> None:
     data["seen_titles"] = data["seen_titles"][-2000:]
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
+
+
+def update_pool(path: str, new_items: list[dict]) -> None:
+    existing = []
+    if os.path.exists(path):
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                existing = json.load(f).get("items", [])
+        except Exception:
+            existing = []
+    by_url = {item.get("url"): item for item in existing if item.get("url")}
+    for item in new_items:
+        if item.get("url"):
+            by_url[item["url"]] = item
+    merged = list(by_url.values())[-10:]
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(
+            {
+                "updated_at": datetime.now(timezone.utc).isoformat(),
+                "count": len(merged),
+                "items": merged,
+            },
+            f,
+            ensure_ascii=False,
+            indent=2,
+        )
 
 
 def is_duplicate(url: str, title: str, seen: dict) -> bool:
@@ -98,6 +126,7 @@ def collect_ai_news() -> list[dict]:
         seen["seen_titles"].append(item["title"])
 
     save_seen(DATA_PATH, seen)
+    update_pool(POOL_PATH, selected)
     return selected
 
 
