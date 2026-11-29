@@ -12,7 +12,7 @@ permissions:
   contents: write
 
 jobs:
-  run-collector:
+  run-pipeline:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -29,10 +29,17 @@ jobs:
       - name: Run AI news collector
         run: python collector.py
 
+      - name: Generate Bangla drafts
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python writer.py
+
       - name: Commit updated data
         run: |
           git config user.name "baayan-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/seen.json data/latest_ai.json
-          git diff --staged --quiet || git commit -m "chore: collect AI news"
+          git add data/seen.json data/latest_ai.json data/drafts_bangla.json
+          git diff --staged --quiet || git commit -m "chore: collect AI news and write Bangla drafts"
           git push
