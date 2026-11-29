@@ -1,0 +1,51 @@
+{
+  "updated_at": "2026-11-29T07:04:20.894273+00:00",
+  "count": 5,
+  "items": [
+    {
+      "category": "Tech/AI",
+      "source": "OpenAI Blog",
+      "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+      "url": "https://openai.com/business/customer-stories/hebbia",
+      "published": "Fri, 20 Nov 2026 00:00:00 GMT",
+      "summary": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
+      "score": 14
+    },
+    {
+      "category": "Tech/AI",
+      "source": "Google AI Blog",
+      "title": "New Ask Maps features to help with holiday travel and prep",
+      "url": "https://blog.google/products-and-platforms/products/maps/ask-maps-holiday-travel-features-2026/",
+      "published": "Mon, 16 Nov 2026 14:00:00 +0000",
+      "summary": "tbd",
+      "score": 14
+    },
+    {
+      "category": "Tech/AI",
+      "source": "The Verge AI",
+      "title": "Amazon is reportedly in talks to end Muse AI shopping block",
+      "url": "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions",
+      "published": "2026-11-25T09:12:33-05:00",
+      "summary": "Amazon has held talks about letting Meta's Muse AI agent shop on its online marketplace, according to a report from Fortune. The discussions, which could end Amazon's block on Muse, reportedly center on the kinds of products the AI agent recommends and the potential impact on the ecommerce giant's advertising revenue. As reported by Fortune, [&#8230;]",
+      "score": 14
+    },
+    {
+      "category": "Tech/AI",
+      "source": "OpenAI Blog",
+      "title": "Richpanel helps companies automate 50% of support in 30 days",
+      "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+      "published": "Mon, 23 Nov 2026 08:00:00 GMT",
+      "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+      "score": 13
+    },
+    {
+      "category": "Tech/AI",
+      "source": "Google AI Blog",
+      "title": "Gemini Intelligence: New features, on more devices",
+      "url": "https://blog.google/products-and-platforms/platforms/android/gemini-intelligence-november-features-devices/",
+      "published": "Tue, 10 Nov 2026 19:00:00 +0000",
+      "summary": "A man speaks into a phone. Text on the screen reads 'Gemini Intelligence'",
+      "score": 13
+    }
+  ]
+}
