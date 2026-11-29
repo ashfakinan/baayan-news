@@ -1,86 +1,76 @@
 {
-  "collected_at": "2026-11-29T15:32:39.351678+00:00",
-  "count": 8,
+  "collected_at": "2026-11-29T15:50:59.352293+00:00",
+  "count": 7,
   "items": [
     {
-      "id": "765ab0a36b",
+      "id": "ab5e1d380a",
       "category": "AI",
       "source": "TechCrunch",
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "score": 29.228002273705272
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "score": 39.87539948529667
     },
     {
-      "id": "5abb7c7837",
-      "category": "AI",
+      "id": "ab5e1d380a",
+      "category": "Tech",
       "source": "TechCrunch",
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "published": "Sat, 28 Nov 2026 17:46:47 +0000",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "score": 28.117863398161198
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "score": 39.875322202344734
     },
     {
-      "id": "75abd9e9ab",
+      "id": "4c566d8e9b",
       "category": "Tech",
       "source": "The Verge",
-      "title": "The best Cyber Monday deals you can already shop",
-      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "published": "2026-11-29T10:14:23-05:00",
-      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]",
-      "score": 39.847835143274736
+      "title": "GTA VI’s Instagram clone is a time waster that’s worth your time",
+      "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
+      "published": "2026-11-29T09:00:00-05:00",
+      "summary": "I don't like Instagram. I haven't used my main account in years, and my friends know to text me their cute pet photos directly so I'll actually see them. I watch the Reels they send me using a side account I made in 2021 to post pictures of my Animal Crossing: New Horizons island. But […]",
+      "score": 36.075334103339245
     },
     {
-      "id": "34515dc04f",
-      "category": "Tech",
-      "source": "The Verge",
-      "title": "The best Cyber Monday deals on our favorite smart home gear",
-      "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
-      "published": "2026-11-29T09:50:36-05:00",
-      "summary": "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot […]",
-      "score": 38.649640681412485
-    },
-    {
-      "id": "224ca0e3af",
-      "category": "Business",
-      "source": "BBC",
-      "title": "Why solo dining is a rising self-care trend",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 14:37:52 GMT",
-      "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-      "score": 33.54350096182691
-    },
-    {
-      "id": "1fb67f66e9",
+      "id": "ab5e1d380a",
       "category": "Business",
       "source": "TechCrunch",
-      "title": "This new sports app is designed specifically for women’s sports",
-      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "published": "Sat, 28 Nov 2026 16:43:39 +0000",
-      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
-      "score": 27.59166529049476
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "score": 39.8752224844363
     },
     {
-      "id": "8b2675a274",
-      "category": "Sports",
-      "source": "BBC Sport",
-      "title": "Police at Man Utd training ground over fan protest",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 14:59:24 GMT",
-      "summary": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
-      "score": 37.72291015846862
+      "id": "ffc7af8ca8",
+      "category": "Business",
+      "source": "CNBC",
+      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
+      "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+      "published": "Fri, 27 Nov 2026 22:00:57 GMT",
+      "summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
+      "score": 18.08315080407593
     },
     {
-      "id": "6a29a05848",
+      "id": "35cdb5447d",
       "category": "Sports",
       "source": "BBC Sport",
-      "title": "England hold nerve to seal T20 series victory",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 12:48:26 GMT",
-      "summary": "Henry Crocombe holds his nerve at the death as England beat Australia by seven runs in a thrilling fourth T20 international to clinch the series 3-1 with one match to play.",
-      "score": 37.63152127805684
+      "title": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 15:43:50 GMT",
+      "summary": "Kiernan Dewsbury-Hall was Everton's shining light again but will make an appearance for England?",
+      "score": 39.94046868003077
+    },
+    {
+      "id": "53a57afce6",
+      "category": "Sports",
+      "source": "BBC Sport",
+      "title": "How fast-moving Crocombe slowed it down to seal series win",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 15:45:13 GMT",
+      "summary": "Henry Crocombe is living a year on fast-forward and by helping England seal a series win over Australia he showed he can take another day in his stride.",
+      "score": 38.95199643962913
     }
   ]
 }
