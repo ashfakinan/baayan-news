@@ -1,108 +1,134 @@
-"""Renders 1080x1080 news cards (current BAAYAN design) as JPEG for Facebook/Instagram."""
-import html
+"""Posts new cards to a Facebook Page and Instagram (Graph API).
+
+Needs secrets: FB_PAGE_TOKEN, FB_PAGE_ID (Facebook) and IG_USER_ID (Instagram).
+Missing values = that platform is skipped safely.
+"""
 import os
+import time
+from datetime import datetime, timezone
 
-from playwright.sync_api import sync_playwright
+import requests
 
-from common import CARDS_DIR, CATEGORY_LABELS, DRAFTS_PATH, load_json
+from common import DRAFTS_PATH, POSTED_PATH, load_json, now_iso, save_json
+
+GRAPH = "https://graph.facebook.com/v21.0"
+POSTS_PER_RUN = int(os.environ.get("POSTS_PER_RUN", "2"))
+MAX_AGE_HOURS = 24
+TAGS = {"Tech": "#টেক #Tech", "AI": "#এআই #AI", "Business": "#বিজনেস #Business", "Sports": "#স্পোর্টস #Sports"}
 
 
-def build_card_html(
-    category: str,
-    headline: str,
-    summary_line: str,
-    source: str,
-    status_label: str = "নিশ্চিত",
-    dark: bool = False,
-) -> str:
-    bg = "#1C2440" if dark else "#F8F6F2"
-    hl_color = "#FFFFFF" if dark else "#1C2440"
-    body_color = "rgba(255,255,255,0.68)" if dark else "#6B7280"
-    wm_color = "#FFFFFF" if dark else "#1C2440"
-    meta_color = "rgba(255,255,255,0.45)" if dark else "#9CA3AF"
-    border_color = "rgba(255,255,255,0.12)" if dark else "#E5E1D8"
-    symbol_color = "#FFFFFF" if dark else "#2B5FAA"
-    echo_opacity = "0.055" if dark else "0.07"
-    echo_pos = "left:-160px;top:-100px;" if dark else "right:-160px;bottom:-100px;"
+def caption(d: dict, with_link: bool) -> str:
+    lines = [d["headline"], ""]
+    if d.get("details"):
+        lines += [d["details"], ""]
+    if d.get("relevance"):
+        lines += [f"বাংলাদেশের জন্য: {d['relevance']}", ""]
+    lines += [f"স্ট্যাটাস: {d.get('status', 'নিশ্চিত')}", f"সূত্র: {d['source']}"]
+    if with_link:
+        lines.append(d["url"])
+    lines += ["", f"#BAAYAN #বয়ান {TAGS.get(d['category'], '')}"]
+    return "\n".join(lines)[:2000]
 
-    cat_safe = html.escape(category or "TECH/AI")
-    hl_safe = html.escape(headline or "বয়ান আপডেট")
-    sum_safe = html.escape(summary_line or "")
-    src_safe = html.escape(f"সূত্র: {source}" if source else "BAAYAN · বয়ান")
-    st_safe = html.escape(status_label)
 
-    lines = [
-        "<!DOCTYPE html>",
-        "<html lang=\"bn\">",
-        "<head>",
-        "<meta charset=\"UTF-8\">",
-        "<style>",
-        "@import url('https://fonts.googleapis.com/css2?family=Syne:wght@800&family=Bricolage+Grotesque:wght@400;500;600&family=Noto+Sans+Bengali:wght@400;600;700;800&display=swap');",
-        "*{box-sizing:border-box;margin:0;padding:0}",
-        "body{width:1080px;height:1080px;background:" + bg + ";font-family:'Noto Sans Bengali','Bricolage Grotesque',sans-serif;position:relative;overflow:hidden;padding:76px 82px;display:flex;flex-direction:column;justify-content:space-between}",
-        ".echo{position:absolute;" + echo_pos + "width:780px;opacity:" + echo_opacity + ";pointer-events:none}",
-        ".top-row{display:flex;justify-content:space-between;align-items:center;position:relative;z-index:2}",
-        ".left-tags{display:flex;align-items:center;gap:14px}",
-        ".cat-wrap{display:flex;align-items:center;gap:12px}",
-        ".cat-dot{width:14px;height:14px;border-radius:50%;background:#E8900A}",
-        ".cat-text{font-family:'Syne','Noto Sans Bengali',sans-serif;font-size:22px;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;color:#E8900A}",
-        ".status-pill{font-size:18px;font-weight:700;color:#2B5FAA;background:rgba(43,95,170,0.12);padding:6px 16px;border-radius:999px}",
-        ".middle{position:relative;z-index:2;display:flex;flex-direction:column;gap:32px;margin:auto 0}",
-        ".headline{font-size:62px;font-weight:800;line-height:1.22;color:" + hl_color + ";max-width:916px}",
-        ".summary{font-size:28px;font-weight:400;line-height:1.55;color:" + body_color + ";max-width:880px}",
-        ".bottom{position:relative;z-index:2;padding-top:28px;border-top:2px solid " + border_color + ";display:flex;justify-content:space-between;align-items:center}",
-        ".brand-row{display:flex;align-items:center;gap:14px}",
-        ".wm{font-family:'Syne','Noto Sans Bengali',sans-serif;font-size:24px;font-weight:800;letter-spacing:5px;color:" + wm_color + "}",
-        ".source{font-size:20px;font-weight:500;color:" + meta_color + "}",
-        "</style>",
-        "</head>",
-        "<body>",
-        "<svg class=\"echo\" viewBox=\"0 0 200 136\" fill=\"none\"><path d=\"M 8,124 A 92,92 0 0,1 76,33\" stroke=\"" + symbol_color + "\" stroke-width=\"7.5\" stroke-linecap=\"round\"/><path d=\"M 124,33 A 92,92 0 0,1 192,124\" stroke=\"" + symbol_color + "\" stroke-width=\"7.5\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"27\" r=\"13.5\" fill=\"" + symbol_color + "\"/></svg>",
-        "<div class=\"top-row\"><div class=\"left-tags\"><div class=\"cat-wrap\"><div class=\"cat-dot\"></div>",
-        "<div class=\"cat-text\">" + cat_safe + "</div></div><div class=\"status-pill\">" + st_safe + "</div></div>",
-        "<svg width=\"48\" viewBox=\"0 0 200 136\" fill=\"none\"><path d=\"M 8,124 A 92,92 0 0,1 76,33\" stroke=\"" + symbol_color + "\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M 124,33 A 92,92 0 0,1 192,124\" stroke=\"" + symbol_color + "\" stroke-width=\"10\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"27\" r=\"14\" fill=\"" + symbol_color + "\"/></svg></div>",
-        "<div class=\"middle\"><div class=\"headline\">" + hl_safe + "</div><div class=\"summary\">" + sum_safe + "</div></div>",
-        "<div class=\"bottom\"><div class=\"brand-row\"><svg width=\"34\" viewBox=\"0 0 200 136\" fill=\"none\"><path d=\"M 8,124 A 92,92 0 0,1 76,33\" stroke=\"" + symbol_color + "\" stroke-width=\"11\" stroke-linecap=\"round\"/><path d=\"M 124,33 A 92,92 0 0,1 192,124\" stroke=\"" + symbol_color + "\" stroke-width=\"11\" stroke-linecap=\"round\"/><circle cx=\"100\" cy=\"27\" r=\"15\" fill=\"" + symbol_color + "\"/></svg><span class=\"wm\">BAAYAN · বয়ান</span></div><span class=\"source\">" + src_safe + "</span></div>",
-        "</body>",
-        "</html>",
-    ]
-    return "\n".join(lines)
+def image_url(d: dict) -> str:
+    repo = os.environ["GITHUB_REPOSITORY"]
+    branch = os.environ.get("GITHUB_REF_NAME", "main")
+    return f"https://raw.githubusercontent.com/{repo}/{branch}/cards/{d['id']}.jpg"
+
+
+def wait_for_image(url: str) -> bool:
+    for _ in range(8):
+        try:
+            if requests.head(url, timeout=15).status_code == 200:
+                return True
+        except Exception:
+            pass
+        time.sleep(10)
+    return False
+
+
+def post_facebook(d: dict, url: str) -> bool:
+    r = requests.post(f"{GRAPH}/{os.environ['FB_PAGE_ID']}/photos", data={
+        "url": url, "caption": caption(d, True), "access_token": os.environ["FB_PAGE_TOKEN"]}, timeout=60)
+    if r.ok:
+        return True
+    print(f"[FB ERROR] {r.status_code} {r.text[:300]}")
+    return False
+
+
+def post_instagram(d: dict, url: str) -> bool:
+    token, ig = os.environ["FB_PAGE_TOKEN"], os.environ["IG_USER_ID"]
+    r = requests.post(f"{GRAPH}/{ig}/media", data={
+        "image_url": url, "caption": caption(d, False), "access_token": token}, timeout=60)
+    if not r.ok:
+        print(f"[IG ERROR create] {r.status_code} {r.text[:300]}")
+        return False
+    creation_id = r.json().get("id")
+    for _ in range(4):
+        time.sleep(6)
+        p = requests.post(f"{GRAPH}/{ig}/media_publish", data={
+            "creation_id": creation_id, "access_token": token}, timeout=60)
+        if p.ok:
+            return True
+        print(f"[IG publish retry] {p.status_code} {p.text[:200]}")
+    return False
+
+
+def is_fresh(d: dict) -> bool:
+    try:
+        created = datetime.fromisoformat(d["created_at"])
+        return (datetime.now(timezone.utc) - created).total_seconds() < MAX_AGE_HOURS * 3600
+    except Exception:
+        return False
+
+
+def pick(pending: list[dict]) -> list[dict]:
+    """Round-robin across categories so the feed stays varied."""
+    by_cat: dict[str, list[dict]] = {}
+    for d in sorted(pending, key=lambda x: x["created_at"], reverse=True):
+        by_cat.setdefault(d["category"], []).append(d)
+    out: list[dict] = []
+    while by_cat and len(out) < POSTS_PER_RUN:
+        for cat in list(by_cat):
+            if len(out) >= POSTS_PER_RUN:
+                break
+            out.append(by_cat[cat].pop(0))
+            if not by_cat[cat]:
+                del by_cat[cat]
+    return out
 
 
 def main() -> None:
-    os.makedirs(CARDS_DIR, exist_ok=True)
-    drafts = load_json(DRAFTS_PATH, {}).get("drafts", [])
-    keep = {f"{d['id']}.jpg" for d in drafts}
-
-    # remove cards of drafts that rolled off the list (keeps repo small)
-    for f in os.listdir(CARDS_DIR):
-        if f.endswith((".jpg", ".png")) and f not in keep:
-            os.remove(os.path.join(CARDS_DIR, f))
-
-    todo = [d for d in drafts if not os.path.exists(os.path.join(CARDS_DIR, f"{d['id']}.jpg"))]
-    if not todo:
-        print("No new cards to render.")
+    fb_on = bool(os.environ.get("FB_PAGE_TOKEN") and os.environ.get("FB_PAGE_ID"))
+    ig_on = bool(os.environ.get("FB_PAGE_TOKEN") and os.environ.get("IG_USER_ID"))
+    if not (fb_on or ig_on):
+        print("No Facebook/Instagram secrets set. Posting skipped.")
         return
 
-    with sync_playwright() as p:
-        browser = p.chromium.launch()
-        page = browser.new_page(viewport={"width": 1080, "height": 1080})
-        for d in todo:
-            summary = d["bullets"][0] if d.get("bullets") else ""
-            page_html = build_card_html(
-                category=CATEGORY_LABELS.get(d["category"], d["category"].upper()),
-                headline=d["headline"],
-                summary_line=summary,
-                source=d.get("source", ""),
-                status_label=d.get("status", "নিশ্চিত"),
-                dark=(int(d["id"], 16) % 2 == 0),
-            )
-            page.set_content(page_html, wait_until="networkidle")
-            page.wait_for_timeout(500)
-            out = os.path.join(CARDS_DIR, f"{d['id']}.jpg")
-            page.screenshot(path=out, type="jpeg", quality=92)
-            print(f"Rendered {out}")
-        browser.close()
+    drafts = load_json(DRAFTS_PATH, {}).get("drafts", [])
+    posted = load_json(POSTED_PATH, {})
+
+    def pending_for(d):
+        p = posted.get(d["id"], {})
+        return (fb_on and "fb" not in p) or (ig_on and "ig" not in p)
+
+    pending = [d for d in drafts if pending_for(d) and is_fresh(d)
+               and os.path.exists(f"cards/{d['id']}.jpg")]
+    for d in pick(pending):
+        url = image_url(d)
+        if not wait_for_image(url):
+            print(f"[SKIP] Image not public yet: {url}")
+            continue
+        rec = posted.setdefault(d["id"], {})
+        if fb_on and "fb" not in rec and post_facebook(d, url):
+            rec["fb"] = now_iso()
+        if ig_on and "ig" not in rec and post_instagram(d, url):
+            rec["ig"] = now_iso()
+        print(f"Posted: {d['headline'][:50]} -> {list(rec)}")
+
+    # keep state file small
+    ids = {d["id"] for d in drafts}
+    save_json(POSTED_PATH, {k: v for k, v in posted.items() if k in ids})
 
 
 if __name__ == "__main__":
