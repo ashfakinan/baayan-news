@@ -36,24 +36,30 @@ def build_user_prompt(item: dict) -> str:
 def call_gemini(prompt: str, api_key: str) -> str | None:
     if not api_key:
         return None
-    url = (
-        "https://generativelanguage.googleapis.com/v1beta/models/"
-        f"gemini-2.5-flash:generateContent?key={api_key}"
-    )
-    payload = {
-        "system_instruction": {"parts": [{"text": SYSTEM_PROMPT}]},
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {"temperature": 0.2},
-    }
-    resp = requests.post(url, json=payload, timeout=45)
-    resp.raise_for_status()
-    data = resp.json()
-    candidates = data.get("candidates", [])
-    if not candidates:
-        return None
-    parts = candidates[0].get("content", {}).get("parts", [])
-    text = "".join(p.get("text", "") for p in parts).strip()
-    return text or None
+    for model in ["gemini-2.5-flash", "gemini-2.0-flash"]:
+        url = (
+            "https://generativelanguage.googleapis.com/v1beta/models/"
+            f"{model}:generateContent?key={api_key}"
+        )
+        payload = {
+            "system_instruction": {"parts": [{"text": SYSTEM_PROMPT}]},
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0.2},
+        }
+        resp = requests.post(url, json=payload, timeout=45)
+        if resp.status_code == 429 or resp.status_code == 404:
+            print(f"[WARN] Gemini model {model} returned {resp.status_code}, trying next...")
+            continue
+        resp.raise_for_status()
+        data = resp.json()
+        candidates = data.get("candidates", [])
+        if not candidates:
+            continue
+        parts = candidates[0].get("content", {}).get("parts", [])
+        text = "".join(p.get("text", "") for p in parts).strip()
+        if text:
+            return text
+    return None
 
 
 def call_groq(prompt: str, api_key: str) -> str | None:
@@ -117,6 +123,17 @@ def generate_bangla_article(item: dict) -> tuple[str | None, str | None]:
     return None, None
 
 
+def load_existing_drafts(path: str) -> list[dict]:
+    if not os.path.exists(path):
+        return []
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return data.get("drafts", [])
+    except Exception:
+        return []
+
+
 def main() -> None:
     if not os.path.exists(INPUT_PATH):
         print(f"No input file at {INPUT_PATH}")
@@ -126,20 +143,25 @@ def main() -> None:
         source_data = json.load(f)
 
     items = source_data.get("items", [])
-    drafts = []
+    existing = load_existing_drafts(OUTPUT_PATH)
+    by_url = {d.get("url"): d for d in existing if d.get("url")}
 
     for item in items:
+        url = item.get("url", "")
+        if url in by_url:
+            continue
         article_bn, provider = generate_bangla_article(item)
         if article_bn:
-            drafts.append({
+            by_url[url] = {
                 "category": item.get("category", "Tech/AI"),
                 "source": item.get("source", ""),
-                "url": item.get("url", ""),
+                "url": url,
                 "title_en": item.get("title", ""),
                 "provider": provider,
                 "article_bn": article_bn,
-            })
+            }
 
+    drafts = list(by_url.values())[-25:]
     result = {
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "count": len(drafts),
@@ -148,7 +170,7 @@ def main() -> None:
     os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
     with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
-    print(f"Generated {len(drafts)} Bangla drafts.")
+    print(f"Total saved Bangla drafts: {len(drafts)}")
 
 
 if __name__ == "__main__":
