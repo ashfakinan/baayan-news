@@ -30,7 +30,10 @@ jobs:
           python-version: "3.11"
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: |
+          pip install -r requirements.txt
+          playwright install chromium
+          playwright install-deps chromium
 
       - name: Run AI news collector
         run: python collector.py
@@ -43,10 +46,13 @@ jobs:
           FORCE_REWRITE: ${{ inputs.force_rewrite || 'false' }}
         run: python writer.py
 
+      - name: Generate news cards
+        run: python card_generator.py
+
       - name: Commit updated data
         run: |
           git config user.name "baayan-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add data/seen.json data/latest_ai.json data/pool_ai.json data/drafts_bangla.json
-          git diff --staged --quiet || git commit -m "chore: collect AI news and write Bangla drafts"
+          git add data/seen.json data/latest_ai.json data/pool_ai.json data/drafts_bangla.json cards/
+          git diff --staged --quiet || git commit -m "chore: collect AI news, write drafts, and render cards"
           git push
