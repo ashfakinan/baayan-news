@@ -74,13 +74,18 @@ def gemini_models(key: str) -> list[str]:
             name = m.get("name", "").replace("models/", "")
             if "generateContent" not in m.get("supportedGenerationMethods", []):
                 continue
-            mt = re.fullmatch(r"gemini-(\d+(?:\.\d+)?)-flash(-lite)?", name)
+            mt = re.fullmatch(r"gemini-(\d+(?:\.\d+)?)-(?:flash|hydrogen)(-lite)?", name)
             if mt:
                 found.append((-float(mt.group(1)), bool(mt.group(2)), name))
     except Exception as exc:
         print(f"[WARN] Gemini model list failed: {exc}")
     names = [n for _, _, n in sorted(found)]
-    return (names[:3] or []) + ["gemini-flash-latest"]
+    # gemini-4-hydrogen (released Nov 2026) first, then newest discovered, then alias
+    out = []
+    for n in ["gemini-4-hydrogen"] + names[:3] + ["gemini-flash-latest"]:
+        if n not in out:
+            out.append(n)
+    return out
 
 
 def call_gemini(prompt: str, key: str) -> str | None:
