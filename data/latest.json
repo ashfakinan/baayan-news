@@ -1,86 +1,86 @@
 {
-  "collected_at": "2026-11-29T15:25:55.527512+00:00",
+  "collected_at": "2026-11-29T15:32:39.351678+00:00",
   "count": 8,
   "items": [
     {
-      "id": "82207b1291",
+      "id": "765ab0a36b",
       "category": "AI",
       "source": "TechCrunch",
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "published": "Sat, 28 Nov 2026 20:45:00 +0000",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "score": 34.65917035109467
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "published": "Sat, 28 Nov 2026 14:00:00 +0000",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "score": 29.228002273705272
     },
     {
-      "id": "73f44d865d",
+      "id": "5abb7c7837",
       "category": "AI",
-      "source": "The Verge",
-      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-      "published": "2026-11-28T13:54:58-05:00",
-      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
-      "score": 29.74221004433102
-    },
-    {
-      "id": "461d1f8664",
-      "category": "Tech",
       "source": "TechCrunch",
-      "title": "The best gadgets to gift the readers in your life this holiday season",
-      "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
-      "published": "Sun, 29 Nov 2026 15:04:15 +0000",
-      "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
-      "score": 39.819542576173944
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "published": "Sat, 28 Nov 2026 17:46:47 +0000",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "score": 28.117863398161198
     },
     {
-      "id": "9e2b6a818c",
+      "id": "75abd9e9ab",
       "category": "Tech",
       "source": "The Verge",
-      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
-      "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
-      "published": "2026-11-29T09:15:00-05:00",
-      "summary": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At the heart of […]",
-      "score": 39.40913273503383
+      "title": "The best Cyber Monday deals you can already shop",
+      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
+      "published": "2026-11-29T10:14:23-05:00",
+      "summary": "Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are […]",
+      "score": 39.847835143274736
     },
     {
-      "id": "69ed4b5a8b",
-      "category": "Business",
-      "source": "CNBC",
-      "title": "Netflix's gaming strategy is maturing. Will it pay off?",
-      "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
-      "published": "Sun, 29 Nov 2026 13:00:01 GMT",
-      "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
-      "score": 38.78419569078419
+      "id": "34515dc04f",
+      "category": "Tech",
+      "source": "The Verge",
+      "title": "The best Cyber Monday deals on our favorite smart home gear",
+      "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
+      "published": "2026-11-29T09:50:36-05:00",
+      "summary": "If you were in too much of a post-turkey haze to snap up some of the best smart home deals this weekend, I have good news: most of them are still going through Cyber Monday. Smart home is one of the best categories to shop around Black Friday/Cyber Monday, as this is traditionally when robot […]",
+      "score": 38.649640681412485
     },
     {
-      "id": "7e74daf136",
+      "id": "224ca0e3af",
       "category": "Business",
       "source": "BBC",
-      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
-      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 08:54:20 GMT",
-      "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
-      "score": 36.736863425539596
+      "title": "Why solo dining is a rising self-care trend",
+      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 14:37:52 GMT",
+      "summary": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
+      "score": 33.54350096182691
     },
     {
-      "id": "e3e62efaee",
+      "id": "1fb67f66e9",
+      "category": "Business",
+      "source": "TechCrunch",
+      "title": "This new sports app is designed specifically for women’s sports",
+      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+      "published": "Sat, 28 Nov 2026 16:43:39 +0000",
+      "summary": "A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.",
+      "score": 27.59166529049476
+    },
+    {
+      "id": "8b2675a274",
       "category": "Sports",
       "source": "BBC Sport",
-      "title": "Who had a game to forget? - player ratings for Everton v Liverpool",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 13:53:50 GMT",
-      "summary": "How Everton and Liverpool's players rated in their Premier League match",
-      "score": 39.232638924751015
+      "title": "Police at Man Utd training ground over fan protest",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 14:59:24 GMT",
+      "summary": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
+      "score": 37.72291015846862
     },
     {
-      "id": "202ebea966",
+      "id": "6a29a05848",
       "category": "Sports",
-      "source": "BBC Cricket",
-      "title": "Test Match Special Podcast",
-      "url": "https://www.bbc.co.uk/sounds/play/p0pqj4jt?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 14:45:00 GMT",
-      "summary": "Reaction from Harry Brook at the SCG where England win the T20 series down under.",
-      "score": 38.65899744712644
+      "source": "BBC Sport",
+      "title": "England hold nerve to seal T20 series victory",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 12:48:26 GMT",
+      "summary": "Henry Crocombe holds his nerve at the death as England beat Australia by seven runs in a thrilling fourth T20 international to clinch the series 3-1 with one match to play.",
+      "score": 37.63152127805684
     }
   ]
 }
