@@ -9,7 +9,12 @@
     "https://openai.com/business/customer-stories/clay-plugins-openai",
     "https://blog.google/innovation-and-ai/products/gemini-app/gemini-lower-memory-devices/",
     "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/",
-    "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
+    "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "https://openai.com/index/searching-for-distant-planets-with-astra",
+    "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
+    "https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/",
+    "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+    "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini"
   ],
   "seen_titles": [
     "GPT-6 models demonstrate intrinsic protein-design capabilities",
@@ -21,6 +26,11 @@
     "Clay helps sales teams win with Codex and ChatGPT",
     "The Gemini app is now available on lower-memory Android devices.",
     "Gemini Decisions API: Fast, calibrated multimodal decisions",
-    "Samsung is testing a feature that changes the angle of photos you’ve already taken"
+    "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "Searching for distant planets with Astra",
+    "A more tailored Google Search that’s uniquely yours",
+    "Put Gemini to work for you",
+    "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+    "Android’s DIY widgets are a bit of vibe-coding fun"
   ]
 }
