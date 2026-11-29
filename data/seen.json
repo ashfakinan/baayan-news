@@ -1,1 +1,22 @@
-{"seen_urls": [], "seen_titles": []}
+{
+  "seen_urls": [
+    "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+    "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+    "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+    "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+    "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+    "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&at_campaign=rss",
+    "https://www.bbc.co.uk/sounds/play/p0pqj4jt?at_medium=RSS&at_campaign=rss"
+  ],
+  "seen_titles": [
+    "Anthropic denies that Claude is ‘trained to sabotage work’",
+    "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+    "The best gadgets to gift the readers in your life this holiday season",
+    "The tech blogger’s portable espresso grinder of choice is on sale",
+    "Netflix's gaming strategy is maturing. Will it pay off?",
+    "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+    "Who had a game to forget? - player ratings for Everton v Liverpool",
+    "Test Match Special Podcast"
+  ]
+}

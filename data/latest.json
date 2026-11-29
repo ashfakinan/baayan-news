@@ -1,1 +1,86 @@
-{"items": []}
+{
+  "collected_at": "2026-11-29T15:25:55.527512+00:00",
+  "count": 8,
+  "items": [
+    {
+      "id": "82207b1291",
+      "category": "AI",
+      "source": "TechCrunch",
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "published": "Sat, 28 Nov 2026 20:45:00 +0000",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "score": 34.65917035109467
+    },
+    {
+      "id": "73f44d865d",
+      "category": "AI",
+      "source": "The Verge",
+      "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
+      "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+      "published": "2026-11-28T13:54:58-05:00",
+      "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move […]",
+      "score": 29.74221004433102
+    },
+    {
+      "id": "461d1f8664",
+      "category": "Tech",
+      "source": "TechCrunch",
+      "title": "The best gadgets to gift the readers in your life this holiday season",
+      "url": "https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/",
+      "published": "Sun, 29 Nov 2026 15:04:15 +0000",
+      "summary": "When it comes to gift shopping for the reader in your life, you can never go wrong with a book from their wish list. But if you want to think outside the pages, there are plenty of other gifts worth considering.",
+      "score": 39.819542576173944
+    },
+    {
+      "id": "9e2b6a818c",
+      "category": "Tech",
+      "source": "The Verge",
+      "title": "The tech blogger’s portable espresso grinder of choice is on sale",
+      "url": "https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026",
+      "published": "2026-11-29T09:15:00-05:00",
+      "summary": "After more than a decade of covering tech events fueled by crappy hotel coffee, last year I finally said “Enough of this.” I seriously considered shipping a whole espresso machine to my hotel in Vegas for CES until I came to my senses and found something more practical: travel espresso gear. At the heart of […]",
+      "score": 39.40913273503383
+    },
+    {
+      "id": "69ed4b5a8b",
+      "category": "Business",
+      "source": "CNBC",
+      "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+      "url": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "published": "Sun, 29 Nov 2026 13:00:01 GMT",
+      "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+      "score": 38.78419569078419
+    },
+    {
+      "id": "7e74daf136",
+      "category": "Business",
+      "source": "BBC",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 08:54:20 GMT",
+      "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+      "score": 36.736863425539596
+    },
+    {
+      "id": "e3e62efaee",
+      "category": "Sports",
+      "source": "BBC Sport",
+      "title": "Who had a game to forget? - player ratings for Everton v Liverpool",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 13:53:50 GMT",
+      "summary": "How Everton and Liverpool's players rated in their Premier League match",
+      "score": 39.232638924751015
+    },
+    {
+      "id": "202ebea966",
+      "category": "Sports",
+      "source": "BBC Cricket",
+      "title": "Test Match Special Podcast",
+      "url": "https://www.bbc.co.uk/sounds/play/p0pqj4jt?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 14:45:00 GMT",
+      "summary": "Reaction from Harry Brook at the SCG where England win the T20 series down under.",
+      "score": 38.65899744712644
+    }
+  ]
+}
