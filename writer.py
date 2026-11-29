@@ -4,6 +4,7 @@ from datetime import datetime, timezone
 import requests
 
 INPUT_PATH = "data/latest_ai.json"
+POOL_PATH = "data/pool_ai.json"
 OUTPUT_PATH = "data/drafts_bangla.json"
 
 SYSTEM_PROMPT = """You are a neutral, factual Bangla news writer for BAAYAN (বয়ান), a news platform for young Bangladeshis.
@@ -134,16 +135,22 @@ def load_existing_drafts(path: str) -> list[dict]:
         return []
 
 
+def load_items_from_file(path: str) -> list[dict]:
+    if not os.path.exists(path):
+        return []
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            return json.load(f).get("items", [])
+    except Exception:
+        return []
+
+
 def main() -> None:
-    if not os.path.exists(INPUT_PATH):
-        print(f"No input file at {INPUT_PATH}")
-        return
-
-    with open(INPUT_PATH, "r", encoding="utf-8") as f:
-        source_data = json.load(f)
-
-    items = source_data.get("items", [])
     force_rewrite = os.environ.get("FORCE_REWRITE", "false").strip().lower() == "true"
+    items = load_items_from_file(INPUT_PATH)
+    if not items and force_rewrite:
+        items = load_items_from_file(POOL_PATH)
+
     existing = load_existing_drafts(OUTPUT_PATH)
     by_url = {d.get("url"): d for d in existing if d.get("url")}
 
