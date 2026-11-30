@@ -5,36 +5,110 @@ import re
 
 import requests
 
-from common import DRAFTS_PATH, LATEST_PATH, load_json, now_iso, save_json
+from common import DRAFTS_PATH, LATEST_PATH, QUESTIONS, load_json, now_iso, save_json
 
-RELEVANCE_HINT = {
-    "AI": "এই খবর বাংলাদেশের শিক্ষার্থী বা তরুণদের জন্য কী অর্থ বহন করে, এবং নিরাপদ ব্যবহারের দিক",
-    "Tech": "এই খবর বাংলাদেশের তরুণ ব্যবহারকারীদের জন্য কী অর্থ বহন করে",
-    "Business": "এই খবর বাংলাদেশের তরুণ উদ্যোক্তা বা পাঠকদের জন্য কী অর্থ বহন করতে পারে",
-    "Sports": "বাংলাদেশের দর্শকদের জন্য প্রাসঙ্গিক দিক (বাংলাদেশ সংশ্লিষ্ট না হলে খালি রাখুন)",
+GEMINI_TIMEOUT = 40
+OTHER_TIMEOUT = 60
+
+# Hard limits (characters). Small slack over the prompt limits; over this = rejected, next provider tries.
+LIMITS = {"headline": 80, "explainer": 135, "hook": 70, "answer": 115}
+
+FOCUS = {
+    "AI": "what it means for a normal person (price, job, phone, money, safe use). Explain jargon.",
+    "Tech": "what it means for a normal person (price, job, phone, money). Explain jargon.",
+    "Business": "what it means for a normal person (price, job, money). Explain jargon.",
+    "Sports": "the stakes: table position, what the result changes, or who the player/club is.",
+    "Jobs": "which roles or skills are affected and what it means for Bangladeshis. Do not invent a Bangladesh link; if none is in the input, describe the roles only.",
 }
 
-SYSTEM_PROMPT = """You are a neutral, factual Bangla news writer for BAAYAN (বয়ান), a news platform for young Bangladeshis.
-Strict rules:
-- Use ONLY facts in the input. Never invent facts, numbers, dates, quotes or details.
-- Natural, neutral Bangla in your own words. No hype, no bias, no clickbait, no opinions.
-- Keep common English tech words (AI, chip, startup) as they are.
-- If the input is a rumor, report or prediction, say so clearly in the text.
-Return ONLY valid JSON with these keys:
-{"headline": "Bangla headline, max 80 characters",
- "bullets": ["short Bangla line", "short Bangla line", "short Bangla line"],
- "details": "2-4 Bangla sentences, strictly from the input",
- "relevance": "1-2 Bangla sentences as asked, grounded only in the input; empty string if no honest connection"}"""
+SYSTEM_PROMPT = """You are the writer for BAAYAN (বয়ান), a neutral news page for young Bangladeshis who know nothing about the topic. Write in simple, natural Bangla.
 
-RUMOR_WORDS = ["rumor", "rumour", "reportedly", "leak", "report says", "reports say",
-               "expected to", "could", "may ", "might", "plans to", "in talks", "sources"]
+RULES
+- Use ONLY facts in the input (title, summary, source). Never invent facts, numbers, dates, names or quotes. If background is not in the input, do not add it.
+- Neutral and fact-first. No hype, no opinion, no clickbait, no emotional words, no framing by nationality or religion.
+- Keep popular English words as spoken (AI, chip, startup, app). If another technical term is unavoidable, explain it in a few words.
+- If the input is a rumor, plan, report or prediction, say so plainly (e.g. "এখনো নিশ্চিত নয়", "প্রতিবেদন অনুযায়ী").
+- No question marks and no emojis in headline or explainer.
+
+FIELDS AND HARD LIMITS (count characters; shorter is better)
+- headline: max 70. Full story in plain words: [who] + [did what] + [number/effect that matters].
+- explainer: max 120. One or two short statements. Must NOT repeat the headline. Say what it means for a normal person, following the explainer focus given in the input.
+- hook: max 60. One curiosity question. Not clickbait; the story must answer it.
+- answers: exactly 3 strings, max 100 each, plain Bangla, answering the 3 questions given in the input, in order.
+  If the input does not say what happens next, write "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+
+Return ONLY valid JSON:
+{"headline": "...", "explainer": "...", "hook": "...", "answers": ["...", "...", "..."]}
+
+GOOD EXAMPLES (style only; never reuse their facts)
+
+Tech input: "Samsung says new phone gets 7 years of software updates"
+{"headline": "স্যামসাং নতুন ফোনে ৭ বছর সফটওয়্যার আপডেট দেবে",
+ "explainer": "অর্থাৎ ফোনটি ৭ বছর নিরাপদ থাকবে, ঘন ঘন ফোন বদলাতে হবে না।",
+ "hook": "একটা ফোন কত বছর চালানো যায়?",
+ "answers": ["সফটওয়্যার আপডেট মানে কোম্পানির পাঠানো নিরাপত্তা ও নতুন ফিচার।", "বেশি বছর আপডেট পেলে একই ফোন বেশি দিন চালানো যায়, খরচ কমে।", "বাংলাদেশে দাম ও বাজারে আসার সময় এখনো জানানো হয়নি।"]}
+
+Sports (match) input: "City beat Arsenal 2-1, go top of table"
+{"headline": "সিটি ২-১ গোলে আর্সেনালকে হারিয়ে লিগের শীর্ষে",
+ "explainer": "এই জয়ে সিটি ৬৮ পয়েন্ট নিয়ে এক নম্বরে, আর্সেনাল নেমে গেছে দুইয়ে।",
+ "hook": "লিগের শীর্ষে কে বসল?",
+ "answers": ["সিটি ২-১ গোলে আর্সেনালকে হারিয়েছে।", "এই ম্যাচের পর পয়েন্ট টেবিলের শীর্ষ দল বদলে গেছে।", "পরের ম্যাচের তারিখ খবরে উল্লেখ নেই।"]}
+
+Sports (transfer) input: "Liverpool in talks to sign midfielder Jones"
+{"headline": "লিভারপুল মিডফিল্ডার জোন্সকে কিনতে আলোচনায়",
+ "explainer": "মিডফিল্ডার মানে মাঝমাঠের খেলোয়াড়। ক্লাব এখনো কিছু ঘোষণা করেনি।",
+ "hook": "জোন্স কি সত্যিই লিভারপুলে যাচ্ছেন?",
+ "answers": ["লিভারপুল জোন্সকে কেনার জন্য কথা বলছে বলে খবরে এসেছে।", "চুক্তি হলে ক্লাবের মাঝমাঠে নতুন খেলোয়াড় যোগ হবে।", "ক্লাবের ঘোষণা না আসা পর্যন্ত খবরটি নিশ্চিত নয়।"]}
+
+BAD EXAMPLES (never write like this)
+- Business: headline "বিশাল ধাক্কা! শেয়ারবাজারে ধস", explainer "শেয়ারবাজারে ধস নেমেছে।"
+  Wrong: hype word, headline has no number or cause, explainer repeats the headline.
+- Tech: explainer "নতুন LLM-এ MoE আর্কিটেকচার ব্যবহার হয়েছে।"
+  Wrong: jargon unexplained, says nothing about what it means for a normal person.
+- Sports transfer: headline "রোনালদোকে নিয়ে বড় খবর! ক্লাব বদল নিশ্চিত"
+  Wrong: clickbait, calls a rumor confirmed, no official announcement in the input."""
+
+# ---------- status (decided by code, not AI) ----------
+RUMOR_WORDS = ["rumor", "rumour", "reportedly", "leak", "leaked", "in talks", "close to", "set to",
+               "expected to", "sources say", "tipped", "linked with", "plans to", "could", "may ", "might"]
+OFFICIAL_WORDS = ["official", "officially", "announce", "announces", "announced", "completes",
+                  "completed", "confirm", "confirms", "confirmed", "unveil", "unveils"]
+TRANSFER_RE = re.compile(r"\b(transfer|sign|signs|signing|signed|loan|joins?|move|bid)\b")
+LIVE_RE = re.compile(r"\b(live|injury|injured|ruled out|doubt|breaking)\b")
+RESULT_RE = re.compile(r"\d+\s*[-–]\s*\d+|\b(beat|beats|wins|defeat|defeats|draw|draws)\b")
+FIRST_PARTY = {"OpenAI", "Google AI", "Anthropic"}  # company's own announcement
+TRUSTED_RESULTS = {"BBC Sport", "BBC Cricket", "BBC Football", "ESPN"}
 
 
+def status_for(item: dict) -> str:
+    title = f" {item['title'].lower()} "
+    blob = f"{title} {item.get('summary', '')[:300].lower()} "
+    cat = item["category"]
+
+    if any(w in title for w in RUMOR_WORDS):
+        return "অনিশ্চিত"
+    if cat == "Sports" and TRANSFER_RE.search(title):
+        official = any(w in blob for w in OFFICIAL_WORDS)
+        return "নিশ্চিত" if official else "অনিশ্চিত"
+    if cat == "Sports" and LIVE_RE.search(title):
+        return "আপডেট চলছে"
+    if item.get("sources_count", 1) >= 2:
+        return "নিশ্চিত"
+    if cat == "Sports" and RESULT_RE.search(title) and item["source"] in TRUSTED_RESULTS:
+        return "নিশ্চিত"
+    if item["source"] in FIRST_PARTY:
+        return "নিশ্চিত"
+    return "আপডেট চলছে"
+
+
+# ---------- prompt / parsing ----------
 def build_prompt(item: dict) -> str:
+    qs = QUESTIONS.get(item["category"], QUESTIONS["Tech"])
     return (
         f"Category: {item['category']}\nSource: {item['source']}\nTitle: {item['title']}\n"
         f"Published: {item.get('published', '')}\nSummary: {item.get('summary', '')}\n\n"
-        f"relevance field should cover: {RELEVANCE_HINT[item['category']]}"
+        f"explainer focus: {FOCUS.get(item['category'], FOCUS['Tech'])}\n"
+        f"answers must answer these 3 questions in order: {' / '.join(qs)}"
     )
 
 
@@ -48,16 +122,23 @@ def parse_json(text: str) -> dict | None:
         d = json.loads(m.group(0))
     except Exception:
         return None
-    bullets = [str(b).strip() for b in d.get("bullets", []) if str(b).strip()][:3]
     headline = str(d.get("headline", "")).strip()
-    if not headline or not bullets:
+    explainer = str(d.get("explainer", "")).strip()
+    hook = str(d.get("hook", "")).strip()
+    raw = d.get("answers", [])
+    answers = [str(a).strip() for a in raw if str(a).strip()] if isinstance(raw, list) else []
+    if not headline or not explainer or not hook or len(answers) < 3:
+        print("[WARN] Draft rejected: missing field")
         return None
-    return {
-        "headline": headline[:100],
-        "bullets": bullets,
-        "details": str(d.get("details", "")).strip(),
-        "relevance": str(d.get("relevance", "")).strip(),
-    }
+    answers = answers[:3]
+    if (len(headline) > LIMITS["headline"] or len(explainer) > LIMITS["explainer"]
+            or len(hook) > LIMITS["hook"] or any(len(a) > LIMITS["answer"] for a in answers)):
+        print(f"[WARN] Draft rejected: too long (h={len(headline)} e={len(explainer)} k={len(hook)})")
+        return None
+    if headline in explainer:
+        print("[WARN] Draft rejected: explainer repeats headline")
+        return None
+    return {"headline": headline, "explainer": explainer, "hook": hook, "answers": answers}
 
 
 def _err(provider: str, model: str, r) -> None:
@@ -80,7 +161,6 @@ def gemini_models(key: str) -> list[str]:
     except Exception as exc:
         print(f"[WARN] Gemini model list failed: {exc}")
     names = [n for _, _, n in sorted(found)]
-    # gemini-4-hydrogen (released Nov 2026) first, then newest discovered, then alias
     out = []
     for n in ["gemini-4-hydrogen"] + names[:3] + ["gemini-flash-latest"]:
         if n not in out:
@@ -91,14 +171,18 @@ def gemini_models(key: str) -> list[str]:
 def call_gemini(prompt: str, key: str) -> str | None:
     if not key:
         return None
-    for model in gemini_models(key):
+    for model in gemini_models(key)[:2]:  # only 2 tries so runs stay fast
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
         payload = {
             "system_instruction": {"parts": [{"text": SYSTEM_PROMPT}]},
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
         }
-        r = requests.post(url, json=payload, timeout=90)
+        try:
+            r = requests.post(url, json=payload, timeout=GEMINI_TIMEOUT)
+        except Exception as exc:
+            print(f"[WARN] Gemini {model} -> {exc}")
+            continue
         if not r.ok:
             _err("Gemini", model, r)
             continue
@@ -113,6 +197,7 @@ def call_gemini(prompt: str, key: str) -> str | None:
 
 def rank_models(ids: list[str], prefs: list[str], bad: list[str]) -> list[str]:
     ids = [i for i in ids if not any(b in i.lower() for b in bad)]
+
     def score(i: str) -> int:
         for n, p in enumerate(prefs):
             if p in i.lower():
@@ -143,7 +228,11 @@ def call_openai_style(provider: str, base: str, key: str, prefs: list[str], prom
             }
             if json_mode:
                 payload["response_format"] = {"type": "json_object"}
-            r = requests.post(f"{base}/chat/completions", headers=headers, json=payload, timeout=90)
+            try:
+                r = requests.post(f"{base}/chat/completions", headers=headers, json=payload, timeout=OTHER_TIMEOUT)
+            except Exception as exc:
+                print(f"[WARN] {provider} {model} -> {exc}")
+                break
             if r.ok:
                 try:
                     text = r.json()["choices"][0]["message"]["content"].strip()
@@ -180,11 +269,6 @@ def generate(item: dict) -> tuple[dict | None, str | None]:
     return None, None
 
 
-def status_for(item: dict) -> str:
-    low = f" {item['title'].lower()} "
-    return "অনিশ্চিত" if any(w in low for w in RUMOR_WORDS) else "নিশ্চিত"
-
-
 def main() -> None:
     items = load_json(LATEST_PATH, {}).get("items", [])
     drafts = load_json(DRAFTS_PATH, {}).get("drafts", [])
@@ -204,6 +288,7 @@ def main() -> None:
             "url": item["url"],
             "title_en": item["title"],
             "status": status_for(item),
+            "sources_count": item.get("sources_count", 1),
             "provider": provider,
             "created_at": now_iso(),
             **parsed,
