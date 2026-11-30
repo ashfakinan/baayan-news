@@ -1,86 +1,86 @@
 {
-  "collected_at": "2026-11-30T08:15:59.623093+00:00",
+  "collected_at": "2026-11-30T08:28:50.895125+00:00",
   "count": 6,
   "items": [
     {
-      "id": "71f888891a",
+      "id": "e3e992f8d6",
+      "category": "Tech",
+      "source": "TechCrunch",
+      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "published": "Sun, 29 Nov 2026 19:46:59 +0000",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "score": 29.651220916012925,
+      "sources": [
+        "TechCrunch"
+      ],
+      "sources_count": 1
+    },
+    {
+      "id": "f2b641fe5b",
       "category": "Tech",
       "source": "The Verge",
-      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
-      "published": "2026-11-29T16:01:01-05:00",
-      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]",
-      "score": 32.37539657718605,
+      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
+      "published": "2026-11-29T15:00:00-05:00",
+      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, […]",
+      "score": 28.75969857384761,
       "sources": [
         "The Verge"
       ],
       "sources_count": 1
     },
     {
-      "id": "ca1651dd82",
-      "category": "Tech",
-      "source": "The Verge",
-      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
-      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
-      "published": "2026-11-29T15:30:00-05:00",
-      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t […]",
-      "score": 31.116924323307146,
-      "sources": [
-        "The Verge"
-      ],
-      "sources_count": 1
-    },
-    {
-      "id": "1686515cb4",
+      "id": "85d0506543",
       "category": "Business",
       "source": "BBC",
-      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
-      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 06:02:15 GMT",
-      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
-      "score": 37.88562092125416,
+      "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 00:02:13 GMT",
+      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+      "score": 33.77813571506076,
       "sources": [
         "BBC"
       ],
       "sources_count": 1
     },
     {
-      "id": "9ff5b767d9",
+      "id": "7c217d3a78",
       "category": "Business",
       "source": "BBC",
-      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
-      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 06:07:45 GMT",
-      "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
-      "score": 34.93145419001579,
+      "title": "What's a tax code? And why you should check yours",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 00:01:31 GMT",
+      "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
+      "score": 32.77230235278606,
       "sources": [
         "BBC"
       ],
       "sources_count": 1
     },
     {
-      "id": "4c45f1498a",
+      "id": "46d0a8cd90",
       "category": "Sports",
       "source": "BBC Sport",
-      "title": "Flop or fly? How did Nations Championship fare in debut year?",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 07:52:13 GMT",
-      "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
-      "score": 37.801945846213236,
+      "title": "Trio shortlisted for Young Sports Personality of the Year",
+      "url": "https://www.bbc.co.uk/sport/articles/cqx2x73znn7do?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 08:15:28 GMT",
+      "summary": "Erin Boothman, Mia Brookes and Filip Nowacki are shortlisted for BBC Young Sports Personality of the Year.",
+      "score": 36.888518318467675,
       "sources": [
         "BBC"
       ],
       "sources_count": 1
     },
     {
-      "id": "eeaa7a009f",
+      "id": "ff93d61e22",
       "category": "Sports",
-      "source": "BBC Football",
-      "title": "Brazil legend Neymar passes 500 career goals",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 08:07:46 GMT",
-      "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
-      "score": 34.93145810017983,
+      "source": "BBC Sport",
+      "title": "In-form McBurnie leading 'surprise package' Hull's rise",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 07:37:15 GMT",
+      "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
+      "score": 31.570045985778172,
       "sources": [
         "BBC"
       ],

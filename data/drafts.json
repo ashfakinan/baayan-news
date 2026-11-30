@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T08:18:45.349596+00:00",
-  "count": 44,
+  "generated_at": "2026-11-30T08:33:52.310388+00:00",
+  "count": 49,
   "drafts": [
     {
       "id": "765ab0a36b",
@@ -797,6 +797,101 @@
       "answers": [
         "সান্তোসের ৩-২ গোলের জয়ে নেইমার ২ গোল করে ক্যারিয়ারে ৫০০ গোল ছাড়িয়েছেন।",
         "তিনি জানান, উইঙ্গার বা মাঝমাঠের খেলোয়াড় হিসেবে ৫০০ গোল করা সহজ কাজ নয়।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "e3e992f8d6",
+      "category": "Tech",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "title_en": "SpaceX denies that Starlink was used by Iranian military against U.S.",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "created_at": "2026-11-30T08:29:35.119084+00:00",
+      "headline": "SpaceX ইরানীয় সামরিক বাহিনীর ইউ.এস. বিরুদ্ধে Starlink ব্যবহার অস্বীকার",
+      "explainer": "Starlink হল SpaceX-র স্যাটেলাইট‑ইন্টারনেট, অস্বীকারের ফলে সাধারণ ব্যবহারকারীর দাম, ফোন বা চাকরিতে সরাসরি কোনো পরিবর্তন জানানো হয়নি।",
+      "hook": "Starlink কি ইরানীয় সামরিকের হাতে পড়েছে?",
+      "answers": [
+        "এটা কী? SpaceX বলছে Starlink ইরানীয় সামরিক বাহিনী ইউ.এস. বিরুদ্ধে ব্যবহার করেনি।",
+        "আমার কী লাভ-ক্ষতি? এই অস্বীকারের ফলে দাম, ফোন বা চাকরিতে কোনো প্রভাব উল্লেখ করা হয়নি।",
+        "এখন কী হবে? এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "85d0506543",
+      "category": "Business",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
+      "title_en": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "openrouter",
+      "created_at": "2026-11-30T08:31:41.764312+00:00",
+      "headline": "গরিব পরিবারের গ্র্যাজুয়েটরা বছরে £৬,০০০ কম আয় করেন",
+      "explainer": "Resolution Foundation নামের গবেষণা প্রতিষ্ঠানের হিসাব। গরিব পরিবারের সন্তানরা বিশ্ববিদ্যালয় পাস করেও কম বেতন পান।",
+      "hook": "বিশ্ববিদ্যালয় পাস করেও কি সবাই সমান বেতন পান?",
+      "answers": [
+        "Resolution Foundation বলছে, গরিব পরিবারের গ্র্যাজুয়েটরা বছরে £৬,০০০ কম আয় করেন।",
+        "গরিব পরিবারের গ্র্যাজুয়েটদের বেতন ১০ বছর পরে প্রায় ১৩% কম, মানে আয়ের লোকসান।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "7c217d3a78",
+      "category": "Business",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
+      "title_en": "What's a tax code? And why you should check yours",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "openrouter",
+      "created_at": "2026-11-30T08:33:12.531804+00:00",
+      "headline": "লক্ষ লক্ষ মানুষ ফেব্রুয়ারি থেকে ডিজিটালি tax code পাবেন",
+      "explainer": "tax code মানে করের হিসাবের কোড। এটি ডিজিটালি আসবে, ডাকে নয়।",
+      "hook": "ফেব্রুয়ারি থেকে tax code কি ডাকে আসবে না?",
+      "answers": [
+        "tax code মানে করের হিসাবের কোড।",
+        "লাভ-ক্ষতির কথা খবরে নেই; tax code ডিজিটালি আসবে।",
+        "ফেব্রুয়ারি থেকে লক্ষ লক্ষ মানুষ ডিজিটালি tax code পাবেন।"
+      ]
+    },
+    {
+      "id": "46d0a8cd90",
+      "category": "Sports",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/articles/cqx2x73znn7do?at_medium=RSS&at_campaign=rss",
+      "title_en": "Trio shortlisted for Young Sports Personality of the Year",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "gemini",
+      "created_at": "2026-11-30T08:33:29.748806+00:00",
+      "headline": "BBC Young Sports Personality of the Year-এর তালিকায় ৩ জন",
+      "explainer": "তালিকায় আছেন Erin Boothman, Mia Brookes ও Filip Nowacki। এটি BBC-র একটি তরুণ ক্রীড়া পুরস্কার।",
+      "hook": "BBC-র এই পুরস্কারের তালিকায় কারা আছেন?",
+      "answers": [
+        "BBC Young Sports Personality of the Year-এর সংক্ষিপ্ত তালিকায় ৩ জন স্থান পেয়েছেন।",
+        "Erin Boothman, Mia Brookes ও Filip Nowacki BBC-র এই পুরস্কারের জন্য মনোনীত হয়েছেন।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "ff93d61e22",
+      "category": "Sports",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
+      "title_en": "In-form McBurnie leading 'surprise package' Hull's rise",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "gemini",
+      "created_at": "2026-11-30T08:33:52.310368+00:00",
+      "headline": "Oli McBurnie-র গোলে Premier League টেবিলে এগোচ্ছে Hull City",
+      "explainer": "ফর্মে ফেরা খেলোয়াড় Oli McBurnie রোববার আবারও গোল করেছেন। BBC Sport Hull City-কে লিগের অন্যতম চমক হিসেবে দেখছে।",
+      "hook": "Premier League-এ Hull City-কে এগিয়ে নিচ্ছেন কে?",
+      "answers": [
+        "রোববার Oli McBurnie আবার গোল করেছেন, এতে Hull City Premier League টেবিলে আরও ওপরে উঠেছে।",
+        "Oli McBurnie-র ফর্মে ফেরায় Hull City লিগ টেবিলে ধারাবাহিকভাবে ওপরে উঠছে।",
         "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
       ]
     }
