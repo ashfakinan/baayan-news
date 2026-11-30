@@ -1,151 +1,7 @@
 {
-  "generated_at": "2026-11-30T12:40:50.160915+00:00",
+  "generated_at": "2026-11-30T21:13:05.828567+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "34515dc04f",
-      "category": "Tech",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1043912/best-smart-home-deals-black-friday",
-      "title_en": "The best Cyber Monday deals on our favorite smart home gear",
-      "status": "নিশ্চিত",
-      "provider": "gemini",
-      "created_at": "2026-11-29T15:37:15.453209+00:00",
-      "headline": "সাইবার মানডেতে স্মার্ট হোম ডিভাইসে মূল্যছাড়ের সুযোগ",
-      "bullets": [
-        "ব্ল্যাক ফ্রাইডে উইকএন্ডের পরও স্মার্ট হোম ডিভাইসে অফার চালু রয়েছে।",
-        "সাইবার মানডে পর্যন্ত রোবট ভ্যাকিউমসহ বিভিন্ন ডিভাইসে বিশেষ ছাড় মিলছে।",
-        "স্মার্ট হোম ক্যাটাগরির পণ্য কেনাকাটার জন্য এটি অন্যতম সেরা সময়।"
-      ],
-      "details": "ব্ল্যাক ফ্রাইডে উইকএন্ড পার হওয়ার পরও সাইবার মানডে পর্যন্ত অধিকাংশ স্মার্ট হোম ডিভাইসের ওপর বিশেষ মূল্যছাড় অব্যাহত রয়েছে। রোবট ভ্যাকিউমসহ নানা ধরনের স্মার্ট হোম ডিভাইস কেনার জন্য ব্ল্যাক ফ্রাইডে ও সাইবার মানডের এই সময়টিকে অন্যতম সেরা সুযোগ হিসেবে ধরা হয়।",
-      "relevance": ""
-    },
-    {
-      "id": "224ca0e3af",
-      "category": "Business",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss",
-      "title_en": "Why solo dining is a rising self-care trend",
-      "status": "নিশ্চিত",
-      "provider": "gemini",
-      "created_at": "2026-11-29T15:37:30.183393+00:00",
-      "headline": "একাকী রেস্তোরাঁয় খাওয়ার প্রবণতা বা 'সোলো ডাইনিং' কেন বাড়ছে",
-      "bullets": [
-        "রেস্তোরাঁয় একা খাওয়ার বিষয়টিকে আত্মপরিচর্যা বা সেলফ-কেয়ার হিসেবে দেখা হচ্ছে।",
-        "ক্যাথরিন স্মিথ একাকী খাবার খাওয়াকে ক্ষমতায়ন হিসেবে মনে করেন।",
-        "রেস্তোরাঁ ব্যবসায় একাকী ব্যক্তির জন্য টেবিল বুকিংয়ের প্রবণতা বৃদ্ধি পাচ্ছে।"
-      ],
-      "details": "রেস্তোরাঁয় একা বসে খাবার খাওয়া বা 'সোলো ডাইনিং' বর্তমানে আত্মপরিচর্যার একটি নতুন প্রবণতা হিসেবে উঠে আসছে। ক্যাথরিন স্মিথ জানান, একা রেস্তোরাঁয় বসে খাওয়ার এই অভিজ্ঞতা তাঁর কাছে ক্ষমতায়ন বা আত্মবিশ্বাসের মতো মনে হয়। একা টেবিল বুক করার এই অভ্যাসটি গ্রাহকদের মধ্যে ধীরে ধীরে জনপ্রিয়তা পাচ্ছে।",
-      "relevance": ""
-    },
-    {
-      "id": "1fb67f66e9",
-      "category": "Business",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
-      "title_en": "This new sports app is designed specifically for women’s sports",
-      "status": "নিশ্চিত",
-      "provider": "groq",
-      "created_at": "2026-11-29T15:39:02.188759+00:00",
-      "headline": "মহিলাদের ক্রীড়া জন্য নতুন স্পোর্টস অ্যাপ চালু",
-      "bullets": [
-        "নতুন স্পোর্টস অ্যাপ প্রকাশিত",
-        "বিশেষভাবে মহিলাদের ক্রীড়া লক্ষ্য",
-        "বাস্তব‑টাকার জুয়া নেই"
-      ],
-      "details": "একটি নতুন স্পোর্টস অ্যাপ মহিলাদের ক্রীড়া কেন্দ্রিকভাবে তৈরি করা হয়েছে। এই অ্যাপটি ভক্তদের মহিলাদের ক্রীড়া সঙ্গে যুক্ত করার পদ্ধতি পরিবর্তন করার লক্ষ্য রাখে, এবং এতে বাস্তব‑টাকার জুয়া অন্তর্ভুক্ত নয়।",
-      "relevance": "বাংলাদেশের তরুণ উদ্যোক্তাদের জন্য এটি দেখায় যে লিঙ্গ‑নির্দিষ্ট ক্রীড়া সেবা দিয়ে নতুন ব্যবসা মডেল গড়া সম্ভব। জুয়া না করে ফ্যান সম্পৃক্ততা বাড়ানোর ধারণা স্থানীয় বাজারে অনুরূপ উদ্যোগের সুযোগ সৃষ্টি করতে পারে।"
-    },
-    {
-      "id": "8b2675a274",
-      "category": "Sports",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
-      "title_en": "Police at Man Utd training ground over fan protest",
-      "status": "নিশ্চিত",
-      "provider": "groq",
-      "created_at": "2026-11-29T15:40:33.955549+00:00",
-      "headline": "ম্যানচেস্টার ইউনাইটেডের প্রশিক্ষণ মাঠে ফ্যান প্রতিবাদে পুলিশ উপস্থিত",
-      "bullets": [
-        "ম্যানচেস্টার ইউনাইটেডের ক্যারিংটন প্রশিক্ষণ মাঠে প্রতিবাদ",
-        "ফ্যানদের প্রতিবাদ শান্তিপূর্ণভাবে শেষ",
-        "পুলিশ ঘটনাস্থলে উপস্থিত"
-      ],
-      "details": "বিবিএস স্পোর্টসের রিপোর্ট অনুযায়ী, ম্যানচেস্টার ইউনাইটেডের ক্যারিংটন প্রশিক্ষণ মাঠে ফ্যানদের প্রতিবাদ ঘটেছে। পুলিশ জানিয়েছে যে প্রতিবাদটি শান্তিপূর্ণভাবে শেষ হয়েছে।",
-      "relevance": ""
-    },
-    {
-      "id": "6a29a05848",
-      "category": "Sports",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss",
-      "title_en": "England hold nerve to seal T20 series victory",
-      "status": "নিশ্চিত",
-      "provider": "gemini",
-      "created_at": "2026-11-29T15:42:00.931342+00:00",
-      "headline": "অস্ট্রেলিয়াকে ৭ রানে হারিয়ে টি-টোয়েন্টি সিরিজ জিতল ইংল্যান্ড",
-      "bullets": [
-        "চতুর্থ টি-টোয়েন্টিতে অস্ট্রেলিয়াকে ৭ রানে হারিয়েছে ইংল্যান্ড",
-        "এক ম্যাচ বাকি থাকতেই ৩-১ ব্যবধানে সিরিজ জয় ইংল্যান্ডের",
-        "শেষ ওভারে বোলিংয়ে ইংল্যান্ডের জয় নিশ্চিত করেন হেনরি ক্রোকম্ব"
-      ],
-      "details": "রোমাঞ্চকর চতুর্থ টি-টোয়েন্টি আন্তর্জাতিক ম্যাচে অস্ট্রেলিয়াকে ৭ রানে হারিয়েছে ইংল্যান্ড। শেষ মুহূর্তে চমৎকার বোলিং করে দলের জয় নিশ্চিত করেন হেনরি ক্রোকম্ব। এই জয়ের মাধ্যমে এক ম্যাচ বাকি থাকতেই সিরিজে ৩-১ ব্যবধানে এগিয়ে গিয়ে জয় সুনিশ্চিত করল ইংল্যান্ড।",
-      "relevance": ""
-    },
-    {
-      "id": "ab5e1d380a",
-      "category": "AI",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "title_en": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "status": "নিশ্চিত",
-      "provider": "gemini",
-      "created_at": "2026-11-29T15:51:14.458190+00:00",
-      "headline": "লাভবল ও রেপলিটের ভারতীয় প্রতিদ্বন্দ্বী এআই স্টার্টআপ রকেট বন্ধ হচ্ছে",
-      "bullets": [
-        "আক্সেল ও সেলসফোর্স ভেঞ্চারস সমর্থিত এআই স্টার্টআপ রকেট বন্ধ হয়ে যাচ্ছে।",
-        "প্ল্যাটফর্মটি মূলত লাভবল ও রেপলিটের প্রতিদ্বন্দ্বী হিসেবে কাজ করছিল।",
-        "বিনিয়োগকারীরা প্রস্তাবিত ফান্ডিং বাতিল করায় এই পরিস্থিতি তৈরি হয়েছে।"
-      ],
-      "details": "লাভবল এবং রেপলিটের ভারতীয় প্রতিদ্বন্দ্বী এআই স্টার্টআপ রকেট তাদের কার্যক্রম বন্ধের ঘোষণা দিয়েছে। আক্সেল এবং সেলসফোর্স ভেঞ্চারসের মতো প্রতিষ্ঠানের অর্থায়ন থাকা সত্ত্বেও এই সিদ্ধান্ত নিতে হয়েছে। কোম্পানিটি জানিয়েছে, বিনিয়োগকারীরা একটি পরিকল্পিত ফান্ডিং রাউন্ড বাতিল করার পর তাদের কাছে মাত্র কয়েক মাসের পরিচালন খরচ বা রানওয়ে অবশিষ্ট ছিল।",
-      "relevance": ""
-    },
-    {
-      "id": "ab5e1d380a",
-      "category": "Tech",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "title_en": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-      "status": "নিশ্চিত",
-      "provider": "groq",
-      "created_at": "2026-11-29T15:53:10.933470+00:00",
-      "headline": "ইন্ডিয়ার স্টার্টআপ রকেট বন্ধ, তহবিলের অভাবে",
-      "bullets": [
-        "রকেট, লভেবল ও রেপ্লিটের প্রতিদ্বন্দ্বী, বন্ধ হচ্ছে।",
-        "অ্যাক্সেল ও সেলসফোর্স ভেঞ্চারসের সমর্থন পেয়েছিল।",
-        "বিনিয়োগকারীরা পরিকল্পিত তহবিল রাউন্ড বাতিলের ফলে মাত্র কয়েক মাসের রুনওয়ে বাকি।"
-      ],
-      "details": "রকেট, লভেবল এবং রেপ্লিটের ইন্ডিয়ান প্রতিদ্বন্দ্বী, বন্ধ হওয়ার সিদ্ধান্ত নিয়েছে। কোম্পানিটি অ্যাক্সেল এবং সেলসফোর্স ভেঞ্চারসের সমর্থন পেয়েছিল। রকেট জানিয়েছে যে বিনিয়োগকারীরা পরিকল্পিত তহবিল রাউন্ড বাতিল করার ফলে তাদের কাছে মাত্র কয়েক মাসের রুনওয়ে বাকি রয়েছে।",
-      "relevance": "এটি দক্ষিণ এশিয়ার স্টার্টআপ ইকোসিস্টেমে তহবিলের অনিশ্চয়তা প্রকাশ করে, যা বাংলাদেশের তরুণ উদ্যোক্তা ও ডেভেলপারদের জন্য বিনিয়োগের ঝুঁকি ও সুযোগ সম্পর্কে সতর্কতা প্রদান করতে পারে। এধরনের ঘটনা স্থানীয় প্রযুক্তি উদ্যোগের জন্য বিকল্প তহবিলের উৎস অনুসন্ধানের প্রয়োজনীয়তা তুলে ধরে।"
-    },
-    {
-      "id": "4c566d8e9b",
-      "category": "Tech",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/games/1043287/gta-6-instagram-snapmatic-doomscrolling-memes-quests",
-      "title_en": "GTA VI’s Instagram clone is a time waster that’s worth your time",
-      "status": "নিশ্চিত",
-      "provider": "gemini",
-      "created_at": "2026-11-29T15:53:24.202482+00:00",
-      "headline": "GTA VI-এর ইনস্টাগ্রাম ক্লোন ফিচার নিয়ে প্রতিবেদন",
-      "bullets": [
-        "লেখক তার মূল Instagram অ্যাকাউন্ট বহু বছর ধরে ব্যবহার করেন না",
-        "বন্ধুদের পাঠানো Reels দেখতে তিনি ২০২১ সালের একটি সাইড অ্যাকাউন্ট ব্যবহার করেন",
-        "প্রতিবেদনে GTA VI গেমের ইনস্টাগ্রাম সদৃশ ফিচার নিয়ে আলোচনা করা হয়েছে"
-      ],
-      "details": "দ্য ভার্জের একটি প্রতিবেদনে লেখক তার Instagram ব্যবহারের ব্যক্তিগত অভ্যাসের কথা তুলে ধরেছেন। তিনি জানান যে তিনি তার মূল অ্যাকাউন্ট দীর্ঘদিন ব্যবহার করেন না এবং বন্ধুদের পাঠানো Reels দেখতে একটি সাইড অ্যাকাউন্ট ব্যবহার করেন। প্রতিবেদনে GTA VI গেমের ভেতর থাকা ইনস্টাগ্রামের মতো একটি ফিচারের কথা উল্লেখ করা হয়েছে।",
-      "relevance": ""
-    },
     {
       "id": "ab5e1d380a",
       "category": "Business",
@@ -1141,6 +997,190 @@
         "U-17 World Cup-এর ২১তম আসর চলছে Qatar-এ। ৪৮ দল থেকে ৩২ দল knockout পর্বে উঠেছে।",
         "Knockout মানে হারলেই বিদায়, তাই এই ৩২ দলের প্রতিটি ম্যাচই এখন নির্ণায়ক।",
         "এরপর কী হবে বা কোন দল কার বিপক্ষে খেলবে, তা খবরে জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "8aca65860e",
+      "category": "AI",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "title_en": "How agents are reshaping software engineering",
+      "status": "নিশ্চিত",
+      "sources_count": 1,
+      "provider": "groq",
+      "created_at": "2026-11-30T21:09:25.389270+00:00",
+      "headline": "Agents-কে সফটওয়্যার ইঞ্জিনিয়ারিং পুনর্গঠন করছে",
+      "bullets": [
+        "Agents মানে স্বয়ংক্রিয় প্রোগ্রাম যা নির্দিষ্ট কাজ করে।",
+        "লেখায় এজেন্টগুলো সফটওয়্যার ইঞ্জিনিয়ারিং বদলাচ্ছে।",
+        "এ বিষয়ে এখনো বিস্তারিত জানানো হয়নি।"
+      ],
+      "hook": "এজেন্টগুলো কীভাবে সফটওয়্যার ডেভেলপমেন্ট বদলাবে?",
+      "answers": [
+        "এটি এজেন্ট (স্বয়ংক্রিয় প্রোগ্রাম) কীভাবে সফটওয়্যার ইঞ্জিনিয়ারিং পরিবর্তন করছে তা নিয়ে একটি রিপোর্ট।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "3eadcaf1ef",
+      "category": "AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "title_en": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "openrouter",
+      "created_at": "2026-11-30T21:09:48.368259+00:00",
+      "headline": "OpenAI-র নতুন model ১৮০৮ সালের sketchbook-এর রহস্য ভেদ করেছে",
+      "bullets": [
+        "OpenAI-র নতুন model মানে AI-র কাজ করার নতুন পদ্ধতি।",
+        "এটি ১৮০৮ সালের sketchbook-এর লেখক খুঁজে বের করেছে।",
+        "দাম, চাকরি, ফোন বা টাকার প্রভাব নিয়ে খবরে কিছু নেই।"
+      ],
+      "hook": "OpenAI-র নতুন model ১৮০৮ সালের রহস্য কীভাবে ভাঙল?",
+      "answers": [
+        "OpenAI-র নতুন model ১৮০৮ সালের এক sketchbook-এর নামহীন লেখককে শনাক্ত করেছে।",
+        "দাম, চাকরি, ফোন বা টাকার লাভ-ক্ষতির তথ্য খবরে নেই।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "751a33812e",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/technology/news/digital-security-economic-imperative-4336861",
+      "title_en": "Digital security is an economic imperative",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "gemini",
+      "created_at": "2026-11-30T21:10:18.745853+00:00",
+      "headline": "The Daily Star বলেছে অর্থনীতির জন্য Digital security জরুরি",
+      "bullets": [
+        "Digital security মানে অনলাইন ব্যবস্থা নিরাপদ রাখা।",
+        "প্রতিদিনের অর্থনীতি Digital system-এর ওপর নির্ভরশীল।",
+        "সিস্টেম অচল বা অনিরাপদ হলে আর্থিক কাজ চালু রাখা কঠিন।"
+      ],
+      "hook": "Digital system অচল হলে আমাদের অর্থনীতির কী হবে?",
+      "answers": [
+        "The Daily Star-এর এই লেখায় বলা হয়েছে, প্রতিদিনের অর্থনীতির জন্য Digital security খুব জরুরি।",
+        "নির্ভরশীল Digital system অচল বা অনিরাপদ হলে আমাদের দৈনন্দিন আর্থিক কাজ ব্যাহত হতে পারে।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "369c25fbb6",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/technology/news/changan-launches-locally-made-cs75-pro-unveils-electric-nevo-q05-4335886",
+      "title_en": "Changan launches locally made CS75 Pro, unveils electric Nevo Q05",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "openrouter",
+      "created_at": "2026-11-30T21:10:52.627396+00:00",
+      "headline": "Changan বাংলাদেশে তৈরি CS75 Pro লঞ্চ, EV Nevo Q05 উন্মোচন করল",
+      "bullets": [
+        "EV মানে ইলেকট্রিক গাড়ি।",
+        "CS75 Pro-এ মোট সাতটি আসন রয়েছে।",
+        "Nevo Q05-এর দাম বা বিক্রির সময় জানানো হয়নি।"
+      ],
+      "hook": "Changan কী দুটি নতুন গাড়ি দেখাল?",
+      "answers": [
+        "এটা Changan-এর দুটি নতুন গাড়ি: বাংলাদেশে তৈরি CS75 Pro এবং EV Nevo Q05।",
+        "দাম, চাকরি বা খরচের কোনো তথ্য খবরে নেই।",
+        "Nevo Q05 এখনো উন্মোচন করা হয়েছে; কখন বিক্রি হবে তা জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "56fc1d06f0",
+      "category": "Business",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/economy/news/bangladesh-faces-south-asias-worst-food-insecurity-4337121",
+      "title_en": "Bangladesh faces South Asia’s worst food insecurity",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "openrouter",
+      "created_at": "2026-11-30T21:12:18.257594+00:00",
+      "headline": "বাংলাদেশে ১৮.১ মিলিয়ন মানুষ খাদ্য অনিরাপত্তায় থাকতে পারে",
+      "bullets": [
+        "Food insecurity মানে খাদ্যের অভাবে জীবন কঠিন হওয়া।",
+        "South Asia-তে সবচেয়ে বেশি ১৮.১ মিলিয়ন মানুষ খাদ্যাভাবে।",
+        "সেপ্টেম্বর-ডিসেম্বর ২০২৬-এ দাম বা চাকরির প্রভাব খবরে নেই।"
+      ],
+      "hook": "বাংলাদেশে খাদ্যাভাব কত বড়?",
+      "answers": [
+        "World Bank বলছে বাংলাদেশে South Asia-তে সবচেয়ে বেশি ১৮.১ মিলিয়ন মানুষ খাদ্য অনিরাপত্তায় থাকতে পারে।",
+        "খাদ্যাভাবে দাম, চাকরি বা আয়ের প্রভাবের কথা খবরে বলা নেই।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "3b2f330b3b",
+      "category": "Business",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/economy/news/ctg-port-urges-stakeholders-ensure-24-hour-operations-4337131",
+      "title_en": "Ctg port urges stakeholders to ensure 24-hour operations",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "created_at": "2026-11-30T21:12:22.216397+00:00",
+      "headline": "Ctg port ২৪ ঘণ্টা চালু করতে স্টেকহোল্ডারদের অনুরোধ",
+      "bullets": [
+        "Stakeholders মানে পোর্টে জড়িত সব সংস্থা ও এজেন্ট।",
+        "পোর্ট ও কাস্টমস ২৪ ঘণ্টা চালু করতে বলছে।",
+        "দ্রুত পণ্য পৌঁছাবে, দেরি কমে, ট্রাফিক জ্যাম কমে।"
+      ],
+      "hook": "পোর্টে ২৪ ঘণ্টা চালু হলে আমাদের কেন সুবিধা হবে?",
+      "answers": [
+        "এটা চট্টগ্রাম বন্দর ও কাস্টমস কর্তৃপক্ষের স্টেকহোল্ডারদের ২৪ ঘণ্টা কাজ করার অনুরোধ।",
+        "দ্রুত পণ্য ডেলিভারি ও কম ট্রাফিক জ্যাম আমাদের পণ্য কেনার সময় ও দাম কমাতে পারে।",
+        "স্টেকহোল্ডারদের এখন সমন্বয় করে রাউন্ড‑দ্য‑ক্লক অপারেশন শুরু করতে বলা হয়েছে।"
+      ]
+    },
+    {
+      "id": "471ebc40d4",
+      "category": "Sports",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/cricket/news/last-chance-impress-proteas-turn-bangladesh-odis-world-cup-auditions-4336971",
+      "title_en": "'Last chance to impress': Proteas turn to Bangladesh ODIs for World Cup auditions",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "openrouter",
+      "created_at": "2026-11-30T21:12:43.815275+00:00",
+      "headline": "South Africa বাংলাদেশের বিপক্ষে ৩ ম্যাচের ODI-তে World Cup অডিশন",
+      "bullets": [
+        "ODI মানে এক দিনে খেলা আন্তর্জাতিক ক্রিকেট।",
+        "মঙ্গলবার KuGumpo City-তে সিরিজ শুরু হবে।",
+        "World Cup দলে থাকার সুযোগ মিলবে কিছু খেলোয়াড়ের।"
+      ],
+      "hook": "ODI সিরিজ কেন World Cup অডিশন হয়ে উঠল?",
+      "answers": [
+        "South Africa বাংলাদেশের বিপক্ষে ৩ ম্যাচের ODI সিরিজ শুরু করছে।",
+        "কিছু খেলোয়াড় পরের বছরের World Cup দলে জায়গা পেতে সুযোগ খুঁজছেন।",
+        "সিরিজের প্রথম ম্যাচ মঙ্গলবার KuGumpo City-তে হবে।"
+      ]
+    },
+    {
+      "id": "9ce2db19ae",
+      "category": "Sports",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/football/news/bangladesh-ready-big-game-against-singapore-says-mare-4336956",
+      "title_en": "Bangladesh ready for ‘big game’ against Singapore, says Mare",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "openrouter",
+      "created_at": "2026-11-30T21:13:05.828531+00:00",
+      "headline": "Bangladesh Singapore-এর বিপক্ষে বড় ম্যাচের জন্য প্রস্তুত, বললেন Mare",
+      "bullets": [
+        "Mare ম্যাচের আগে দলের ওপর আস্থা জানিয়েছেন।",
+        "Singapore-এ কয়েকজন ফুটবলার Japan, US, Australia-তে খেলেন।",
+        "ম্যাচের ফল কী বদলাবে, তা খবরে বলা হয়নি।"
+      ],
+      "hook": "Bangladesh-এর সামনে Singapore কতটা কঠিন প্রতিপক্ষ?",
+      "answers": [
+        "ম্যাচের আগে Mare বলেছেন, Bangladesh-এর প্রস্তুতি আছে এবং তিনি দলের ওপর আস্থা রাখেন।",
+        "Mare বলেছেন Singapore-এর দল ভালো, কয়েকজন ফুটবলার Japan, the United States ও Australia-তে খেলেন।",
+        "ম্যাচটি কবে, কোথায় এবং কোন টুর্নামেন্টের তা খবরে নেই। ফল কী বদলাবে, তাও বলা হয়নি।"
       ]
     }
   ]

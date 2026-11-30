@@ -1,16 +1,44 @@
 {
-  "collected_at": "2026-11-30T12:37:53.249987+00:00",
-  "count": 6,
+  "collected_at": "2026-11-30T21:09:13.280641+00:00",
+  "count": 8,
   "items": [
     {
-      "id": "bb071eb360",
+      "id": "8aca65860e",
+      "category": "AI",
+      "source": "Google AI",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "published": "Mon, 30 Nov 2026 17:00:00 +0000",
+      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+      "score": 45.9236524494489,
+      "sources": [
+        "Google AI"
+      ],
+      "sources_count": 1
+    },
+    {
+      "id": "3eadcaf1ef",
+      "category": "AI",
+      "source": "TechCrunch",
+      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
+      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "published": "Mon, 30 Nov 2026 20:09:28 +0000",
+      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
+      "score": 43.50250004251798,
+      "sources": [
+        "TechCrunch"
+      ],
+      "sources_count": 1
+    },
+    {
+      "id": "751a33812e",
       "category": "Tech",
       "source": "The Daily Star",
-      "title": "Bangladeshi student attends GitHub Universe 2026 through Campus Experts programme",
-      "url": "https://www.thedailystar.net/news/technology/news/bangladeshi-student-attends-github-universe-2026-through-campus-experts-programme-4336711",
-      "published": "Mon, 30 Nov 26 15:23:44 +0600",
-      "summary": "A Bangladeshi student has visited GitHub's San Francisco headquarters and attended GitHub Universe 2026, the company's annual developer event, through its GitHub Campus Experts programme.",
-      "score": 78.38242690516843,
+      "title": "Digital security is an economic imperative",
+      "url": "https://www.thedailystar.net/news/technology/news/digital-security-economic-imperative-4336861",
+      "published": "Mon, 30 Nov 26 18:56:25 +0600",
+      "summary": "How much of our everyday economic activity could continue if the digital systems we increasingly take for granted were to fail or become compromised?",
+      "score": 79.89347976648145,
       "sources": [
         "The Daily Star"
       ],
@@ -24,63 +52,63 @@
       "url": "https://www.thedailystar.net/news/technology/news/changan-launches-locally-made-cs75-pro-unveils-electric-nevo-q05-4335886",
       "published": "Sun, 29 Nov 26 17:44:52 +0600",
       "summary": "Chinese automaker Changan has launched the CS75 Pro, a seven-seater sport utility vehicle (SUV) manufactured in Bangladesh, and unveiled its new EV, Nevo Q05.",
-      "score": 68.55853784408833,
+      "score": 63.297229626741675,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1
     },
     {
-      "id": "ca7a594bde",
+      "id": "56fc1d06f0",
       "category": "Business",
       "source": "The Daily Star",
-      "title": "Daffodil Computers to form subsidiary to run ICT projects",
-      "url": "https://www.thedailystar.net/business/news/daffodil-computers-form-subsidiary-run-ict-projects-4336766",
-      "published": "Mon, 30 Nov 26 16:06:51 +0600",
-      "summary": "The board also approved a proposal to move the projects' assets, investments, rights, infrastructure and facilities to the subsidiary",
-      "score": 77.7417005259792,
+      "title": "Bangladesh faces South Asia’s worst food insecurity",
+      "url": "https://www.thedailystar.net/business/economy/news/bangladesh-faces-south-asias-worst-food-insecurity-4337121",
+      "published": "Tue, 01 Dec 26 00:00:00 +0600",
+      "summary": "Bangladesh is facing the sharpest food security pressures in South Asia, with an estimated 18.1 million people expected to experience acute food insecurity during the September-December 2026 lean season, according to the World Bank.",
+      "score": 78.42328770991828,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1
     },
     {
-      "id": "cff2bf11f4",
+      "id": "3b2f330b3b",
       "category": "Business",
       "source": "The Daily Star",
-      "title": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
-      "url": "https://www.thedailystar.net/business/news/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-providers-4336676",
-      "published": "Mon, 30 Nov 26 13:44:10 +0600",
-      "summary": "Big European and Asian banks are set to increase spending on data repatriation by ‌51 percent per year to an average of $196 million each by 2029",
-      "score": 77.55267263773415,
+      "title": "Ctg port urges stakeholders to ensure 24-hour operations",
+      "url": "https://www.thedailystar.net/business/economy/news/ctg-port-urges-stakeholders-ensure-24-hour-operations-4337131",
+      "published": "Tue, 01 Dec 26 00:00:00 +0600",
+      "summary": "Chattogram port and customs authorities have urged the stakeholders, including clearing and forwarding agents, banks, shipping agents and other port users, to coordinate their round-the-clock operations to speed up cargo delivery and ease congestion.",
+      "score": 77.42328764375713,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1
     },
     {
-      "id": "2d5a7aaa61",
+      "id": "471ebc40d4",
       "category": "Sports",
       "source": "The Daily Star",
-      "title": "Five-crore consolation for Pakistan Shaheens, and the end of 'Rising Stars'",
-      "url": "https://www.thedailystar.net/sports/cricket/news/five-crore-consolation-pakistan-shaheens-and-the-end-rising-stars-4336736",
-      "published": "Mon, 30 Nov 26 15:36:39 +0600",
-      "summary": "Speaking after the presentation ceremony, Naqvi announced a PKR 5 crore cash reward for the runners-up, saying their unbeaten run to the final, which included knocking out Bangladesh A in Friday's semi-final, deserved recognition despite the disappointment.",
-      "score": 75.48968828075462,
+      "title": "'Last chance to impress': Proteas turn to Bangladesh ODIs for World Cup auditions",
+      "url": "https://www.thedailystar.net/sports/cricket/news/last-chance-impress-proteas-turn-bangladesh-odis-world-cup-auditions-4336971",
+      "published": "Mon, 30 Nov 26 20:39:40 +0600",
+      "summary": "South Africa begin a three-match home one-day international series against Bangladesh in KuGumpo City, formerly East London, on Tuesday with several players auditioning for places in the squad for next year’s World Cup.",
+      "score": 80.75372033682135,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1
     },
     {
-      "id": "45ccf954d3",
+      "id": "9ce2db19ae",
       "category": "Sports",
       "source": "The Daily Star",
-      "title": "Future stars emerge, stakes rise as U-17 World Cup enters round of 32",
-      "url": "https://www.thedailystar.net/sports/football/news/future-stars-emerge-stakes-rise-u-17-world-cup-enters-round-32-4336526",
-      "published": "Mon, 30 Nov 26 10:39:47 +0600",
-      "summary": "The 21st edition of the tournament, being held in Qatar for the second consecutive year, started with 48 teams, but the field has now been reduced to 32. The 12 group winners and runners-up, alongside the eight best third-placed teams, have secured their places in the first knockout round.",
-      "score": 73.01579923831754,
+      "title": "Bangladesh ready for ‘big game’ against Singapore, says Mare",
+      "url": "https://www.thedailystar.net/sports/football/news/bangladesh-ready-big-game-against-singapore-says-mare-4336956",
+      "published": "Mon, 30 Nov 26 20:31:45 +0600",
+      "summary": "Speaking ahead of the match, Mare expressed confidence in his players but also acknowledged the quality of the Singapore side, who have several footballers playing in Japan, the United States and Australia.",
+      "score": 77.68774816284576,
       "sources": [
         "The Daily Star"
       ],
