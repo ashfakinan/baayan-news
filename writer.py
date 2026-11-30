@@ -5,7 +5,7 @@ import re
 
 import requests
 
-from common import DRAFTS_PATH, LATEST_PATH, QUESTIONS, load_json, now_iso, save_json
+from common import DRAFTS_PATH, LATEST_PATH, QUESTIONS, SEEN_PATH, load_json, now_iso, save_json
 
 GEMINI_TIMEOUT = 40
 OTHER_TIMEOUT = 60
@@ -77,11 +77,13 @@ BAD EXAMPLES (never write like this)
   Wrong: guesses effects that the input does not state."""
 
 # ---------- status (decided by code, not AI) ----------
-RUMOR_WORDS = ["rumor", "rumour", "reportedly", "leak", "leaked", "in talks", "close to", "set to",
-               "expected to", "sources say", "tipped", "linked with", "plans to", "could", "may ", "might"]
+RUMOR_RE = re.compile(
+    r"\b(rumou?rs?|reportedly|leaks?|leaked|in talks|close to|set to|expected to|sources say|"
+    r"tipped|linked with|plans to|could|might)\b", re.I)
+MAY_RE = re.compile(r"\bmay\b")  # lowercase only, so the month "May" is not a rumor word
 OFFICIAL_WORDS = ["official", "officially", "announce", "announces", "announced", "completes",
                   "completed", "confirm", "confirms", "confirmed", "unveil", "unveils"]
-TRANSFER_RE = re.compile(r"\b(transfer|sign|signs|signing|signed|loan|joins?|move|bid)\b")
+TRANSFER_RE = re.compile(r"\b(transfer|signing|signed|loan|joins?)\b|\bsigns?\b(?!\s+of\b)")
 LIVE_RE = re.compile(r"\b(live|injury|injured|ruled out|doubt|breaking)\b")
 RESULT_RE = re.compile(r"\d+\s*[-–]\s*\d+|\b(beat|beats|wins|defeat|defeats|draw|draws)\b")
 FIRST_PARTY = {"OpenAI", "Google AI", "Anthropic"}  # company's own announcement
@@ -93,7 +95,7 @@ def status_for(item: dict) -> str:
     blob = f"{title} {item.get('summary', '')[:300].lower()} "
     cat = item["category"]
 
-    if any(w in title for w in RUMOR_WORDS):
+    if RUMOR_RE.search(item["title"]) or MAY_RE.search(item["title"]):
         return "অনিশ্চিত"
     if cat == "Sports" and TRANSFER_RE.search(title):
         official = any(w in blob for w in OFFICIAL_WORDS)
@@ -277,6 +279,14 @@ def generate(item: dict) -> tuple[dict | None, str | None]:
     return None, None
 
 
+def release_seen(item: dict) -> None:
+    """Draft failed: un-mark the story as seen so the collector can pick it up again next run."""
+    seen = load_json(SEEN_PATH, {"seen_urls": [], "seen_titles": []})
+    seen["seen_urls"] = [u for u in seen.get("seen_urls", []) if u != item["url"]]
+    seen["seen_titles"] = [t for t in seen.get("seen_titles", []) if t != item["title"]]
+    save_json(SEEN_PATH, seen)
+
+
 def main() -> None:
     items = load_json(LATEST_PATH, {}).get("items", [])
     drafts = load_json(DRAFTS_PATH, {}).get("drafts", [])
@@ -287,7 +297,8 @@ def main() -> None:
             continue
         parsed, provider = generate(item)
         if not parsed:
-            print(f"[SKIP] No draft for: {item['title'][:60]}")
+            print(f"[SKIP] No draft for: {item['title'][:60]} (will retry next run)")
+            release_seen(item)
             continue
         drafts.append({
             "id": item["id"],
