@@ -9,20 +9,28 @@ from datetime import datetime, timezone
 
 import requests
 
-from common import DRAFTS_PATH, POSTED_PATH, load_json, now_iso, save_json
+from common import DRAFTS_PATH, POSTED_PATH, QUESTIONS, load_json, now_iso, save_json
 
 GRAPH = "https://graph.facebook.com/v21.0"
 POSTS_PER_RUN = int(os.environ.get("POSTS_PER_RUN", "2"))
 MAX_AGE_HOURS = 24
-TAGS = {"Tech": "#টেক #Tech", "AI": "#এআই #AI", "Business": "#বিজনেস #Business", "Sports": "#স্পোর্টস #Sports"}
+TAGS = {"Tech": "#টেক #Tech", "AI": "#এআই #AI", "Business": "#বিজনেস #Business",
+        "Sports": "#স্পোর্টস #Sports", "Jobs": "#চাকরি #Jobs"}
 
 
 def caption(d: dict, with_link: bool) -> str:
-    lines = [d["headline"], ""]
-    if d.get("details"):
-        lines += [d["details"], ""]
-    if d.get("relevance"):
-        lines += [f"বাংলাদেশের জন্য: {d['relevance']}", ""]
+    answers = d.get("answers") or []
+    if len(answers) == 3:
+        qs = QUESTIONS.get(d["category"], QUESTIONS["Tech"])
+        lines = [d.get("hook") or d["headline"], ""]
+        for q, a in zip(qs, answers):
+            lines += [q, a, ""]
+    else:  # old drafts
+        lines = [d["headline"], ""]
+        if d.get("details"):
+            lines += [d["details"], ""]
+        if d.get("relevance"):
+            lines += [f"বাংলাদেশের জন্য: {d['relevance']}", ""]
     lines += [f"স্ট্যাটাস: {d.get('status', 'নিশ্চিত')}", f"সূত্র: {d['source']}"]
     if with_link:
         lines.append(d["url"])
