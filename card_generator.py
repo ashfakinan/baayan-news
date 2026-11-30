@@ -16,9 +16,11 @@ body{width:1080px;height:1080px;background:%BG%;font-family:'Noto Sans Bengali',
 .tags{display:flex;align-items:center;gap:14px}
 .dot{width:14px;height:14px;border-radius:50%;background:#E8900A}
 .cat{font-family:'Syne','Noto Sans Bengali',sans-serif;font-size:22px;font-weight:800;letter-spacing:0.08em;color:#E8900A;margin-left:-2px}
-.pill{font-size:18px;font-weight:700;color:#2B5FAA;background:rgba(43,95,170,0.12);padding:6px 16px;border-radius:999px}
-.middle{position:relative;z-index:2;display:flex;flex-direction:column;gap:36px;margin:auto 0}
-.headline{font-size:54px;font-weight:800;line-height:1.25;color:%HL%;max-width:916px}
+.pill{font-size:18px;font-weight:700;color:%PILL_C%;background:%PILL_BG%;padding:6px 16px;border-radius:999px}
+.middle{position:relative;z-index:2;display:flex;flex-direction:column;gap:34px;margin:auto 0}
+.headline{font-size:58px;font-weight:800;line-height:1.28;color:%HL%;max-width:916px}
+.explainer{font-size:38px;font-weight:500;line-height:1.5;color:%FACT%;max-width:900px}
+.nudge{font-size:22px;font-weight:700;color:#E8900A}
 .facts{display:flex;flex-direction:column;gap:20px;max-width:900px}
 .fact{display:flex;gap:18px;font-size:31px;font-weight:500;line-height:1.5;color:%FACT%}
 .fact:before{content:'';flex:none;width:12px;height:12px;border-radius:50%;background:#E8900A;margin-top:18px}
@@ -29,7 +31,7 @@ body{width:1080px;height:1080px;background:%BG%;font-family:'Noto Sans Bengali',
 </style></head><body>
 %ECHO_SVG%
 <div class="top"><div class="tags"><div class="dot"></div><div class="cat">%CAT%</div><div class="pill">%STATUS%</div></div>%LOGO48%</div>
-<div class="middle"><div class="headline">%HEADLINE%</div><div class="facts">%FACTS%</div></div>
+<div class="middle"><div class="headline">%HEADLINE%</div>%BODY%</div>
 <div class="bottom"><div class="brand">%LOGO34%<span class="wm">BAAYAN · বয়ান</span></div><span class="source">%SOURCE%</span></div>
 </body></html>"""
 
@@ -43,12 +45,19 @@ def logo(width: int, color: str, stroke: float, dot: float) -> str:
     )
 
 
-def build_card_html(category, headline, bullets, source, status_label="নিশ্চিত", dark=False) -> str:
+def build_card_html(category, headline, explainer, bullets, source, status_label="নিশ্চিত", dark=False) -> str:
     sym = "#FFFFFF" if dark else "#2B5FAA"
-    facts = "".join(
-        f'<div class="fact">{html.escape(b if len(b) <= 120 else b[:117] + "…")}</div>'
-        for b in (bullets or [])[:3]
-    )
+    if explainer:
+        body = (
+            f'<div class="explainer">{html.escape(explainer)}</div>'
+            f'<div class="nudge">বিস্তারিত ক্যাপশনে</div>'
+        )
+    else:  # old drafts without explainer keep the old bullet layout
+        facts = "".join(
+            f'<div class="fact">{html.escape(b if len(b) <= 120 else b[:117] + "…")}</div>'
+            for b in (bullets or [])[:3]
+        )
+        body = f'<div class="facts">{facts}</div>'
     echo = logo(780, sym, 7.5, 13.5).replace('width="780"', 'class="echo"')
     values = {
         "%BG%": "#1C2440" if dark else "#F8F6F2",
@@ -57,6 +66,8 @@ def build_card_html(category, headline, bullets, source, status_label="নিশ
         "%WM%": "#FFFFFF" if dark else "#1C2440",
         "%META%": "rgba(255,255,255,0.45)" if dark else "#9CA3AF",
         "%BORDER%": "rgba(255,255,255,0.12)" if dark else "#E5E1D8",
+        "%PILL_C%": "#FFFFFF" if dark else "#2B5FAA",
+        "%PILL_BG%": "rgba(255,255,255,0.18)" if dark else "rgba(43,95,170,0.12)",
         "%ECHO_OP%": "0.055" if dark else "0.07",
         "%ECHO_POS%": "left:-160px;top:-100px;" if dark else "right:-160px;bottom:-100px;",
         "%ECHO_SVG%": echo,
@@ -65,7 +76,7 @@ def build_card_html(category, headline, bullets, source, status_label="নিশ
         "%CAT%": html.escape(category or "NEWS"),
         "%STATUS%": html.escape(status_label),
         "%HEADLINE%": html.escape(headline or "বয়ান আপডেট"),
-        "%FACTS%": facts,
+        "%BODY%": body,
         "%SOURCE%": html.escape(f"সূত্র: {source}" if source else "BAAYAN · বয়ান"),
     }
     out = TEMPLATE
@@ -96,6 +107,7 @@ def main() -> None:
             page_html = build_card_html(
                 category=CATEGORY_LABELS.get(d["category"], d["category"].upper()),
                 headline=d["headline"],
+                explainer=d.get("explainer", ""),
                 bullets=d.get("bullets", []),
                 source=d.get("source", ""),
                 status_label=d.get("status", "নিশ্চিত"),
