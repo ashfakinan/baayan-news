@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T11:56:43.735125+00:00",
-  "count": 54,
+  "generated_at": "2026-11-30T12:29:33.394608+00:00",
+  "count": 59,
   "drafts": [
     {
       "id": "765ab0a36b",
@@ -987,6 +987,121 @@
       "answers": [
         "49ers-র Kyle Juszczyk বলছেন Seahawks-র কিছু খেলোয়াড় তার স্ত্রীর প্রতি অপমানজনক মন্তব্য করেছেন।",
         "ব্যক্তিগত অপমানের অভিযোগ খেলোয়াড়ের আচরণ ও দলীয় সম্পর্কের ওপর প্রভাব ফেলতে পারে।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "495cc1c44e",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/technology/news/amazon-launches-new-ai-native-tools-aws-quick-4336706",
+      "title_en": "Amazon launches new AI-native tools for AWS Quick",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "openrouter",
+      "created_at": "2026-11-30T12:27:45.429570+00:00",
+      "headline": "Amazon AWS Quick-এ মানুষ ও AI একসাথে কাজ করার টুলস দিল",
+      "bullets": [
+        "Amazon নতুন আপডেট দিয়েছে AWS Quick-এ।",
+        "AI agent মানে কাজে সাহায্য করা AI সহযোগী।",
+        "দাম, চাকরি, ফোন বা টাকায় প্রভাব এখনো জানানো হয়নি।"
+      ],
+      "hook": "Amazon কেন AWS Quick-এ নতুন AI টুলস দিল?",
+      "answers": [
+        "Amazon AWS Quick-এ নতুন AI টুলস এসেছে, যা মানুষ ও AI সহযোগীকে একসাথে কাজে সাহায্য করার জন্য।",
+        "দাম, চাকরি বা টাকার সরাসরি লাভ-ক্ষতির তথ্য এখনো নেই।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "e4e41a4aee",
+      "category": "Business",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/news/student-banking-accounts-50-year-amid-policy-initiatives-4336756",
+      "title_en": "Student banking accounts up 50% in a year amid policy initiatives",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "created_at": "2026-11-30T12:29:23.001242+00:00",
+      "headline": "ছাত্রদের ব্যাংক অ্যাকাউন্ট এক বছরে ৫০% বাড়ে, শহরে ৫৬.৪৪%",
+      "bullets": [
+        "ছাত্রদের ব্যাংক অ্যাকাউন্ট ৫০% বৃদ্ধি পেয়েছে।",
+        "শহুরে ছাত্ররা মোটের ৫৬.৪৪% অ্যাকাউন্ট রাখে।",
+        "বৃদ্ধি ছাত্রদের আর্থিক সেবা ব্যবহার বাড়ার ইঙ্গিত।"
+      ],
+      "hook": "কেন ছাত্রদের ব্যাংক অ্যাকাউন্ট এত দ্রুত বাড়ছে?",
+      "answers": [
+        "এটি ছাত্রদের ব্যাংকিং অ্যাকাউন্টের সংখ্যা এক বছরে ৫০% বাড়া এবং শহুরে ছাত্রদের ৫৬.৪৪% অংশীদারিত্ব।",
+        "আপনার সরাসরি কোনো লাভ-ক্ষতি উল্লেখ নেই; এটি ছাত্রদের ব্যাংক ব্যবহার বাড়ার তথ্য।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "2f8627ee00",
+      "category": "Business",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/news/emerging-markets-will-overtake-developed-economies-2034-report-says-4336681",
+      "title_en": "Emerging markets will overtake developed economies by 2034, report says",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "created_at": "2026-11-30T12:29:27.773292+00:00",
+      "headline": "উদীয়মান বাজার ২০৩৪ সালে উন্নত অর্থনীতিকে ছাড়িয়ে যাবে, শেয়ার ৫৩%",
+      "bullets": [
+        "উদীয়মান অর্থনীতির বিশ্বে অংশ ৩৯% থেকে ৫৩% বাড়বে।",
+        "শেয়ার বাড়লে ২০৩৪ সালে উন্নত অর্থনীতিকে ছাড়িয়ে যাবে।",
+        "এটি বিশ্ব অর্থনীতির গঠন পরিবর্তন নির্দেশ করে।"
+      ],
+      "hook": "উদীয়মান বাজারের শেয়ার বাড়লে আমাদের জীবনে কী পরিবর্তন?",
+      "answers": [
+        "এটি একটি প্রতিবেদন যা বলে ২০৩৪ সালে উদীয়মান অর্থনীতির বিশ্বে অংশ ৩৯% থেকে ৫৩% বাড়বে।",
+        "প্রতিবেদন আপনার আয়, চাকরি বা দামের উপর সরাসরি প্রভাব বলে না, তাই এখনো লাভ-ক্ষতি জানানো হয়নি।",
+        "প্রতিবেদন অনুযায়ী ২০৩৪ পর্যন্ত এই শেয়ার বৃদ্ধি ঘটবে; অন্য কোনো পদক্ষেপ বা সময়সূচি এখনো জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "c10bc1e845",
+      "category": "Sports",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/cricket/news/2022-revisited-how-shakibs-change-heart-changed-bangladeshs-south-africa-story-4336761",
+      "title_en": "2022 revisited: How Shakib's change of heart changed Bangladesh's South Africa story",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "created_at": "2026-11-30T12:29:30.959621+00:00",
+      "headline": "শাকিবের সিদ্ধান্তে বাংলাদেশ ২-১ জিতে দক্ষিণ আফ্রিকায় প্রথম ODI সিরিজ জয়",
+      "bullets": [
+        "বাংলাদেশ ২-১ স্কোরে দক্ষিণ আফ্রিকায় সিরিজ জিতেছে।",
+        "এটি দক্ষিণ আফ্রিকায় বাংলাদেশ প্রথম দ্বিপাক্ষিক ODI সিরিজ জয়।",
+        "শাকিবের পরিবর্তিত মনোভাব ফলাফলে ভূমিকা রাখে।"
+      ],
+      "hook": "শাকিবের সিদ্ধান্ত কীভাবে জয়ের পথে নিয়ে গেল?",
+      "answers": [
+        "বাংলাদেশ দক্ষিণ আফ্রিকায় ২-১ স্কোরে সিরিজ জিতে প্রথম দ্বিপাক্ষিক ODI সিরিজ জয় অর্জন করেছে।",
+        "কঠিন শর্তে এবং শক্তিশালী প্রতিপক্ষের বিরুদ্ধে প্রথম জয় হওয়ায় এটি টিমের জন্য গুরুত্বপূর্ণ।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "996cd7272e",
+      "category": "Sports",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/cricket/news/jansen-retires-ipl-prioritise-mental-health-4336816",
+      "title_en": "Jansen retires from IPL to prioritise mental health",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "created_at": "2026-11-30T12:29:33.394582+00:00",
+      "headline": "Jansen-কে ২৬ বছর বয়সে IPL থেকে অবসর নিলেন, Punjab Kings ২০২৭-এ রাখবে",
+      "bullets": [
+        "Jansen-কে IPL থেকে অবসর নিলেন।",
+        "Punjab Kings ২০২৭-এ রাখবে, ২০২৫-এ $830,000 দিয়ে কিনেছিল।",
+        "মানসিক স্বাস্থ্যকে অগ্রাধিকার দিয়ে খেলোয়াড়ের সিদ্ধান্ত।"
+      ],
+      "hook": "কেন Jansen-কে IPL থেকে অবসর নিতে হলো?",
+      "answers": [
+        "Jansen-কে ২৬ বছর বয়সে IPL থেকে অবসর নিলেন।",
+        "মানসিক স্বাস্থ্যকে অগ্রাধিকার দেওয়ার কারণে এই সিদ্ধান্ত গুরুত্বপূর্ণ।",
         "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
       ]
     }

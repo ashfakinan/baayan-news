@@ -1,88 +1,88 @@
 {
-  "collected_at": "2026-11-30T11:53:55.933165+00:00",
+  "collected_at": "2026-11-30T12:27:04.899755+00:00",
   "count": 6,
   "items": [
     {
-      "id": "3eeadb75bc",
+      "id": "495cc1c44e",
       "category": "Tech",
-      "source": "The Verge",
-      "title": "Apple’s trusty USB-C EarPods are half off during Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1046222/apple-usbc-earpods-wired-earbuds-cyber-monday-deal-sale",
-      "published": "2026-11-30T06:15:00-05:00",
-      "summary": "Not all great gifts cost a ton of money. If you know someone constantly plagued by dead (or misplaced) wireless earbuds, snag them a pair of wired USB-C Apple EarPods while they’re down to just $9.99 (originally $19.99) at Best Buy. Already one of the best values in audio thanks to their pretty solid sound […]",
-      "score": 42.675698693096635,
+      "source": "The Daily Star",
+      "title": "Amazon launches new AI-native tools for AWS Quick",
+      "url": "https://www.thedailystar.net/news/technology/news/amazon-launches-new-ai-native-tools-aws-quick-4336706",
+      "published": "Mon, 30 Nov 26 15:15:48 +0600",
+      "summary": "Amazon has announced a set of updates to AWS Quick, its workplace AI platform, aimed at letting people and AI agents work together on everyday tasks, according to the company's announcement.",
+      "score": 81.40610062261422,
       "sources": [
-        "The Verge"
+        "The Daily Star"
       ],
       "sources_count": 1
     },
     {
-      "id": "6576c78dc7",
+      "id": "bb071eb360",
       "category": "Tech",
-      "source": "The Verge",
-      "title": "US county court is now paper-only following cybersecurity incident",
-      "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
-      "published": "2026-11-30T05:35:46-05:00",
-      "summary": "The Cook County Circuit Court clerk's office is temporarily switching to paper-only operations after a cybersecurity incident knocked its case management system offline. The move to manually process \"all case types\" is in effect from Monday November 30th, according to a notice released by the court, and will continue until the database issues are resolved. […]",
-      "score": 41.3487541758683,
+      "source": "The Daily Star",
+      "title": "Bangladeshi student attends GitHub Universe 2026 through Campus Experts programme",
+      "url": "https://www.thedailystar.net/news/technology/news/bangladeshi-student-attends-github-universe-2026-through-campus-experts-programme-4336711",
+      "published": "Mon, 30 Nov 26 15:23:44 +0600",
+      "summary": "A Bangladeshi student has visited GitHub's San Francisco headquarters and attended GitHub Universe 2026, the company's annual developer event, through its GitHub Campus Experts programme.",
+      "score": 78.47221179829704,
       "sources": [
-        "The Verge"
+        "The Daily Star"
       ],
       "sources_count": 1
     },
     {
-      "id": "72d697f951",
+      "id": "e4e41a4aee",
       "category": "Business",
-      "source": "BBC",
-      "title": "Should I fix my energy bill? Four things to consider as prices soar",
-      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 10:13:20 GMT",
-      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-      "score": 38.161764589713684,
+      "source": "The Daily Star",
+      "title": "Student banking accounts up 50% in a year amid policy initiatives",
+      "url": "https://www.thedailystar.net/business/news/student-banking-accounts-50-year-amid-policy-initiatives-4336756",
+      "published": "Mon, 30 Nov 26 15:57:04 +0600",
+      "summary": "Urban students held 56.44 percent of the total accounts, while rural students accounted for the remaining",
+      "score": 80.74995500226815,
       "sources": [
-        "BBC"
+        "The Daily Star"
       ],
       "sources_count": 1
     },
     {
-      "id": "2f4eae0f11",
+      "id": "2f8627ee00",
       "category": "Business",
-      "source": "BBC",
-      "title": "Some Scots in higher council tax bands to get £100 energy payment",
-      "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 10:10:09 GMT",
-      "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
-      "score": 33.135236745244924,
+      "source": "The Daily Star",
+      "title": "Emerging markets will overtake developed economies by 2034, report says",
+      "url": "https://www.thedailystar.net/business/news/emerging-markets-will-overtake-developed-economies-2034-report-says-4336681",
+      "published": "Mon, 30 Nov 26 14:25:15 +0600",
+      "summary": "Emerging economies overall are expected to see their share rise to 53 percent from 39 percent",
+      "score": 78.98481606635782,
       "sources": [
-        "BBC"
+        "The Daily Star"
       ],
       "sources_count": 1
     },
     {
-      "id": "7a48d4ae38",
+      "id": "c10bc1e845",
       "category": "Sports",
-      "source": "BBC Sport",
-      "title": "Jordie Barrett named world player of the year",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c81dv0xnpl7wo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 11:03:16 GMT",
-      "summary": "New Zealand centre Jordie Barrett is named World Rugby's men's 15s player of the year.",
-      "score": 34.57782619956467,
+      "source": "The Daily Star",
+      "title": "2022 revisited: How Shakib's change of heart changed Bangladesh's South Africa story",
+      "url": "https://www.thedailystar.net/sports/cricket/news/2022-revisited-how-shakibs-change-heart-changed-bangladeshs-south-africa-story-4336761",
+      "published": "Mon, 30 Nov 26 16:04:05 +0600",
+      "summary": "Bangladesh had not only won the series 2-1 but had also achieved something they had never managed before: a bilateral ODI series victory in South Africa. It was a landmark result against a formidable opponent, in conditions where the Tigers had traditionally struggled.",
+      "score": 80.80834790183438,
       "sources": [
-        "BBC"
+        "The Daily Star"
       ],
       "sources_count": 1
     },
     {
-      "id": "5039e53680",
+      "id": "996cd7272e",
       "category": "Sports",
-      "source": "BBC Sport",
-      "title": "Seattle crossed line with wife insults - Juszczyk",
-      "url": "https://www.bbc.co.uk/sport/american-football/articles/cqx2el3ez0rdo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 11:47:02 GMT",
-      "summary": "San Francisco 49ers full-back Kyle Juszczyk says some Seattle Seahawks players \"crossed the line\" with derogatory comments about his wife.",
-      "score": 29.942548210753333,
+      "source": "The Daily Star",
+      "title": "Jansen retires from IPL to prioritise mental health",
+      "url": "https://www.thedailystar.net/sports/cricket/news/jansen-retires-ipl-prioritise-mental-health-4336816",
+      "published": "Mon, 30 Nov 26 17:05:14 +0600",
+      "summary": "The 26-year-old was retained by Punjab Kings for the 2027 edition of the lucrative Twenty20 tournament after being bought by the franchise for $830,000 ahead of the 2025 season.",
+      "score": 78.31793129652739,
       "sources": [
-        "BBC"
+        "The Daily Star"
       ],
       "sources_count": 1
     }
