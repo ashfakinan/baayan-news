@@ -1,86 +1,76 @@
 {
-  "collected_at": "2026-11-29T22:37:58.623038+00:00",
-  "count": 8,
+  "collected_at": "2026-11-30T07:48:53.946749+00:00",
+  "count": 7,
   "items": [
     {
-      "id": "cc89761acf",
+      "id": "bffeba8e8f",
       "category": "AI",
       "source": "TechCrunch",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "published": "Sun, 29 Nov 2026 21:54:57 +0000",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "score": 39.64180422931909
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "published": "Sun, 29 Nov 2026 21:29:31 +0000",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "score": 33.838680264353755
     },
     {
-      "id": "5e8e56494b",
-      "category": "AI",
-      "source": "The Verge",
-      "title": "Jensen Huang scheduled to testify before Congress this week",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-      "published": "2026-11-29T16:43:48-05:00",
-      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different House committees, including the intelligence and foreign affairs committees, will sit Huang down […]",
-      "score": 39.548860693242816
-    },
-    {
-      "id": "cc89761acf",
+      "id": "d7763e4cda",
       "category": "Tech",
       "source": "TechCrunch",
-      "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "published": "Sun, 29 Nov 2026 21:54:57 +0000",
-      "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
-      "score": 39.641728674703174
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "published": "Mon, 30 Nov 2026 00:00:00 +0000",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "score": 36.09267237212923
     },
     {
-      "id": "a77f363508",
+      "id": "fdd9c437c1",
       "category": "Tech",
-      "source": "The Verge",
-      "title": "RuneScape breached, dev says change your password ASAP",
-      "url": "https://www.theverge.com/tech/1045947/runescape-breach",
-      "published": "2026-11-29T15:02:26-05:00",
-      "summary": "RuneScape and Old School RuneScape went offline Saturday after developer Jagex detected unauthorized access to its systems. It later confirmed a breach that exposed millions of player email addresses and potentially hashed passwords and authenticator information. Service has been restored, and Jagex is recommending that all players immediately change their passwords. While it's very difficult […]",
-      "score": 38.704097774095004
+      "source": "Ars Technica",
+      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
+      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
+      "published": "Sun, 29 Nov 2026 18:23:27 +0000",
+      "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
+      "score": 33.28807529664702
     },
     {
-      "id": "609d3a62e0",
+      "id": "d7763e4cda",
       "category": "Business",
       "source": "TechCrunch",
-      "title": "Is the newsletter business slowing down?",
-      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
-      "published": "Sun, 29 Nov 2026 20:20:12 +0000",
-      "summary": "Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.",
-      "score": 38.85202578170432
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "published": "Mon, 30 Nov 2026 00:00:00 +0000",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "score": 40.09259586844179
     },
     {
-      "id": "89439e6919",
+      "id": "349066f1f7",
       "category": "Business",
       "source": "BBC",
-      "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
-      "url": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 28 Nov 2026 01:12:28 GMT",
-      "summary": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
-      "score": 16.28764116585255
+      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 07:22:31 GMT",
+      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
+      "score": 39.780258512894314
     },
     {
-      "id": "7072681263",
+      "id": "d65b484e43",
       "category": "Sports",
       "source": "BBC Sport",
-      "title": "Watch: Match of the Day",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035186?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 00:01:59 GMT",
-      "summary": "On a big Sunday of Premier League action, Arsenal face Manchester City.",
-      "score": 40.0
+      "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 06:28:29 GMT",
+      "summary": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
+      "score": 38.32993064105511
     },
     {
-      "id": "c3580a3cab",
+      "id": "88b5df2f74",
       "category": "Sports",
       "source": "BBC Sport",
-      "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 20:44:18 GMT",
-      "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
-      "score": 38.05280467983749
+      "title": "France beat Springboks to win Nations Championship in all-time classic",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 19:20:51 GMT",
+      "summary": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham.",
+      "score": 35.76631951159901
     }
   ]
 }
