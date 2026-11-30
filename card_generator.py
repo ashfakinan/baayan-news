@@ -21,8 +21,8 @@ body{width:1080px;height:1080px;background:%BG%;font-family:'Noto Sans Bengali',
 .headline{font-size:58px;font-weight:800;line-height:1.28;color:%HL%;max-width:916px}
 .explainer{font-size:38px;font-weight:500;line-height:1.5;color:%FACT%;max-width:900px}
 .nudge{font-size:22px;font-weight:700;color:#E8900A}
-.facts{display:flex;flex-direction:column;gap:20px;max-width:900px}
-.fact{display:flex;gap:18px;font-size:31px;font-weight:500;line-height:1.5;color:%FACT%}
+.facts{display:flex;flex-direction:column;gap:22px;max-width:900px}
+.fact{display:flex;gap:18px;font-size:34px;font-weight:500;line-height:1.5;color:%FACT%}
 .fact:before{content:'';flex:none;width:12px;height:12px;border-radius:50%;background:#E8900A;margin-top:18px}
 .bottom{position:relative;z-index:2;padding-top:28px;border-top:2px solid %BORDER%;display:flex;justify-content:space-between;align-items:center}
 .brand{display:flex;align-items:center;gap:14px}
@@ -47,17 +47,17 @@ def logo(width: int, color: str, stroke: float, dot: float) -> str:
 
 def build_card_html(category, headline, explainer, bullets, source, status_label="নিশ্চিত", dark=False) -> str:
     sym = "#FFFFFF" if dark else "#2B5FAA"
-    if explainer:
+    if bullets:
+        facts = "".join(
+            f'<div class="fact">{html.escape(x if len(x) <= 120 else x[:117] + "…")}</div>'
+            for x in bullets[:3]
+        )
+        body = f'<div class="facts">{facts}</div><div class="nudge">বিস্তারিত ক্যাপশনে</div>'
+    else:  # old drafts with only an explainer
         body = (
             f'<div class="explainer">{html.escape(explainer)}</div>'
             f'<div class="nudge">বিস্তারিত ক্যাপশনে</div>'
         )
-    else:  # old drafts without explainer keep the old bullet layout
-        facts = "".join(
-            f'<div class="fact">{html.escape(b if len(b) <= 120 else b[:117] + "…")}</div>'
-            for b in (bullets or [])[:3]
-        )
-        body = f'<div class="facts">{facts}</div>'
     echo = logo(780, sym, 7.5, 13.5).replace('width="780"', 'class="echo"')
     values = {
         "%BG%": "#1C2440" if dark else "#F8F6F2",
