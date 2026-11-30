@@ -1,21 +1,7 @@
 {
-  "collected_at": "2026-11-30T12:27:04.899755+00:00",
+  "collected_at": "2026-11-30T12:37:53.249987+00:00",
   "count": 6,
   "items": [
-    {
-      "id": "495cc1c44e",
-      "category": "Tech",
-      "source": "The Daily Star",
-      "title": "Amazon launches new AI-native tools for AWS Quick",
-      "url": "https://www.thedailystar.net/news/technology/news/amazon-launches-new-ai-native-tools-aws-quick-4336706",
-      "published": "Mon, 30 Nov 26 15:15:48 +0600",
-      "summary": "Amazon has announced a set of updates to AWS Quick, its workplace AI platform, aimed at letting people and AI agents work together on everyday tasks, according to the company's announcement.",
-      "score": 81.40610062261422,
-      "sources": [
-        "The Daily Star"
-      ],
-      "sources_count": 1
-    },
     {
       "id": "bb071eb360",
       "category": "Tech",
@@ -24,63 +10,77 @@
       "url": "https://www.thedailystar.net/news/technology/news/bangladeshi-student-attends-github-universe-2026-through-campus-experts-programme-4336711",
       "published": "Mon, 30 Nov 26 15:23:44 +0600",
       "summary": "A Bangladeshi student has visited GitHub's San Francisco headquarters and attended GitHub Universe 2026, the company's annual developer event, through its GitHub Campus Experts programme.",
-      "score": 78.47221179829704,
+      "score": 78.38242690516843,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1
     },
     {
-      "id": "e4e41a4aee",
+      "id": "369c25fbb6",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "title": "Changan launches locally made CS75 Pro, unveils electric Nevo Q05",
+      "url": "https://www.thedailystar.net/news/technology/news/changan-launches-locally-made-cs75-pro-unveils-electric-nevo-q05-4335886",
+      "published": "Sun, 29 Nov 26 17:44:52 +0600",
+      "summary": "Chinese automaker Changan has launched the CS75 Pro, a seven-seater sport utility vehicle (SUV) manufactured in Bangladesh, and unveiled its new EV, Nevo Q05.",
+      "score": 68.55853784408833,
+      "sources": [
+        "The Daily Star"
+      ],
+      "sources_count": 1
+    },
+    {
+      "id": "ca7a594bde",
       "category": "Business",
       "source": "The Daily Star",
-      "title": "Student banking accounts up 50% in a year amid policy initiatives",
-      "url": "https://www.thedailystar.net/business/news/student-banking-accounts-50-year-amid-policy-initiatives-4336756",
-      "published": "Mon, 30 Nov 26 15:57:04 +0600",
-      "summary": "Urban students held 56.44 percent of the total accounts, while rural students accounted for the remaining",
-      "score": 80.74995500226815,
+      "title": "Daffodil Computers to form subsidiary to run ICT projects",
+      "url": "https://www.thedailystar.net/business/news/daffodil-computers-form-subsidiary-run-ict-projects-4336766",
+      "published": "Mon, 30 Nov 26 16:06:51 +0600",
+      "summary": "The board also approved a proposal to move the projects' assets, investments, rights, infrastructure and facilities to the subsidiary",
+      "score": 77.7417005259792,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1
     },
     {
-      "id": "2f8627ee00",
+      "id": "cff2bf11f4",
       "category": "Business",
       "source": "The Daily Star",
-      "title": "Emerging markets will overtake developed economies by 2034, report says",
-      "url": "https://www.thedailystar.net/business/news/emerging-markets-will-overtake-developed-economies-2034-report-says-4336681",
-      "published": "Mon, 30 Nov 26 14:25:15 +0600",
-      "summary": "Emerging economies overall are expected to see their share rise to 53 percent from 39 percent",
-      "score": 78.98481606635782,
+      "title": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
+      "url": "https://www.thedailystar.net/business/news/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-providers-4336676",
+      "published": "Mon, 30 Nov 26 13:44:10 +0600",
+      "summary": "Big European and Asian banks are set to increase spending on data repatriation by ‌51 percent per year to an average of $196 million each by 2029",
+      "score": 77.55267263773415,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1
     },
     {
-      "id": "c10bc1e845",
+      "id": "2d5a7aaa61",
       "category": "Sports",
       "source": "The Daily Star",
-      "title": "2022 revisited: How Shakib's change of heart changed Bangladesh's South Africa story",
-      "url": "https://www.thedailystar.net/sports/cricket/news/2022-revisited-how-shakibs-change-heart-changed-bangladeshs-south-africa-story-4336761",
-      "published": "Mon, 30 Nov 26 16:04:05 +0600",
-      "summary": "Bangladesh had not only won the series 2-1 but had also achieved something they had never managed before: a bilateral ODI series victory in South Africa. It was a landmark result against a formidable opponent, in conditions where the Tigers had traditionally struggled.",
-      "score": 80.80834790183438,
+      "title": "Five-crore consolation for Pakistan Shaheens, and the end of 'Rising Stars'",
+      "url": "https://www.thedailystar.net/sports/cricket/news/five-crore-consolation-pakistan-shaheens-and-the-end-rising-stars-4336736",
+      "published": "Mon, 30 Nov 26 15:36:39 +0600",
+      "summary": "Speaking after the presentation ceremony, Naqvi announced a PKR 5 crore cash reward for the runners-up, saying their unbeaten run to the final, which included knocking out Bangladesh A in Friday's semi-final, deserved recognition despite the disappointment.",
+      "score": 75.48968828075462,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1
     },
     {
-      "id": "996cd7272e",
+      "id": "45ccf954d3",
       "category": "Sports",
       "source": "The Daily Star",
-      "title": "Jansen retires from IPL to prioritise mental health",
-      "url": "https://www.thedailystar.net/sports/cricket/news/jansen-retires-ipl-prioritise-mental-health-4336816",
-      "published": "Mon, 30 Nov 26 17:05:14 +0600",
-      "summary": "The 26-year-old was retained by Punjab Kings for the 2027 edition of the lucrative Twenty20 tournament after being bought by the franchise for $830,000 ahead of the 2025 season.",
-      "score": 78.31793129652739,
+      "title": "Future stars emerge, stakes rise as U-17 World Cup enters round of 32",
+      "url": "https://www.thedailystar.net/sports/football/news/future-stars-emerge-stakes-rise-u-17-world-cup-enters-round-32-4336526",
+      "published": "Mon, 30 Nov 26 10:39:47 +0600",
+      "summary": "The 21st edition of the tournament, being held in Qatar for the second consecutive year, started with 48 teams, but the field has now been reduced to 32. The 12 group winners and runners-up, alongside the eight best third-placed teams, have secured their places in the first knockout round.",
+      "score": 73.01579923831754,
       "sources": [
         "The Daily Star"
       ],

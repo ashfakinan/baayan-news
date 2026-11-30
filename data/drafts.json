@@ -1,61 +1,7 @@
 {
-  "generated_at": "2026-11-30T12:29:33.394608+00:00",
-  "count": 59,
+  "generated_at": "2026-11-30T12:40:50.160915+00:00",
+  "count": 60,
   "drafts": [
-    {
-      "id": "765ab0a36b",
-      "category": "AI",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "title_en": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "status": "নিশ্চিত",
-      "provider": "gemini",
-      "created_at": "2026-11-29T15:33:55.862628+00:00",
-      "headline": "জাপানের শিল্প প্রতিযোগিতা বাড়াবে ছাকানা এআই-এর নিজস্ব মডেল",
-      "bullets": [
-        "জাপানের নিজস্ব AI মডেল নিয়ে কাজ করছে ছাকানা এআই।",
-        "মডেলগুলো শুধু জাতীয় নিরাপত্তা নয়, দেশের শিল্প প্রতিযোগিতা বাড়াতে তৈরি।",
-        "স্থানীয়ভাবে সক্ষম AI প্রযুক্তি তৈরি করাই প্রতিষ্ঠানটির মূল লক্ষ্য।"
-      ],
-      "details": "জাপানের প্রযুক্তি প্রতিষ্ঠান ছাকানা এআই নিজেদের তৈরি AI মডেলের মাধ্যমে দেশের শিল্প প্রতিযোগিতা শক্তিশালী করার লক্ষ্য নির্ধারণ করেছে। প্রতিষ্ঠানটির প্রধান নির্বাহী কর্মকর্তা (সিইও) জানিয়েছেন, তাদের এই উদ্যোগ কেবল জাপানের জাতীয় নিরাপত্তার জন্য গুরুত্বপূর্ণ নয়। মূলত স্থানীয়ভাবে উৎপাদিত এসব মডেল দেশের সামগ্রিক শিল্প খাতকে বৈশ্বিক বাজারে আরও শক্তিশালী ও প্রতিযোগিতামূলক করে তুলবে।",
-      "relevance": ""
-    },
-    {
-      "id": "5abb7c7837",
-      "category": "AI",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "title_en": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "status": "নিশ্চিত",
-      "provider": "groq",
-      "created_at": "2026-11-29T15:35:30.731063+00:00",
-      "headline": "OpenAI, Apple-র আইনি বিরোধে OpenAI নতুন কাউন্টারসুট দায়ের",
-      "bullets": [
-        "Apple গ্রীষ্মে OpenAI-কে মামলা করেছে",
-        "OpenAI Apple-কে ‘অবৈধভাবে বিক্রেতাদের চাপ দেওয়া’ অভিযোগে কাউন্টারসুট দায়ের করেছে",
-        "মামলাটি AI ও টেক শিল্পের আইনি সংঘর্ষকে তুলে ধরে"
-      ],
-      "details": "Apple গ্রীষ্মে OpenAI-কে মামলা করেছে। OpenAI এখন Apple-কে ‘অবৈধভাবে বিক্রেতাদের চাপ দেওয়া’ অভিযোগে একটি কাউন্টারসুট দায়ের করেছে। এই মামলাটি উভয় কোম্পানির মধ্যে আইনি বিরোধের অংশ।",
-      "relevance": "এই আইনি বিরোধ AI প্রযুক্তির ব্যবহারের নীতি ও নিরাপত্তা সম্পর্কে সচেতনতা বাড়াতে পারে, তাই বাংলাদেশের শিক্ষার্থী ও তরুণদের AI সেবা ব্যবহার করার সময় নিরাপদ ব্যবহার ও সম্ভাব্য প্রভাব সম্পর্কে জানার প্রয়োজন।"
-    },
-    {
-      "id": "75abd9e9ab",
-      "category": "Tech",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas",
-      "title_en": "The best Cyber Monday deals you can already shop",
-      "status": "নিশ্চিত",
-      "provider": "groq",
-      "created_at": "2026-11-29T15:37:06.832452+00:00",
-      "headline": "সাইবার মান্ডে শপিং ডিল: ছুটির আগে সঞ্চয়ের শেষ সুযোগ",
-      "bullets": [
-        "সাইবার মান্ডে শপিং এখনই শুরু",
-        "ব্ল্যাক ফ্রাইডে পর থেকে ডিলের পরিবর্তন কম",
-        "প্রিয় পণ্য ও গ্যাজেটের উপর বড় সঞ্চয়"
-      ],
-      "details": "সাইবার মান্ডে শীঘ্রই আসছে, যা ছুটির আগে পণ্য ও গ্যাজেটের উপর সঞ্চয়ের শেষ সুযোগ প্রদান করে। দ্য ভার্জের দল ব্ল্যাক ফ্রাইডে থেকে ডিল পর্যবেক্ষণ করে এবং জানিয়েছে যে বেশিরভাগ ডিলের পরিস্থিতি তেমন পরিবর্তন হয়নি।",
-      "relevance": "এই তথ্য বাংলাদেশের তরুণ ব্যবহারকারীদের অনলাইন শপিং ও ছুটির মৌসুমে সঞ্চয়ের সম্ভাবনা সম্পর্কে জানাতে পারে।"
-    },
     {
       "id": "34515dc04f",
       "category": "Tech",
@@ -1103,6 +1049,98 @@
         "Jansen-কে ২৬ বছর বয়সে IPL থেকে অবসর নিলেন।",
         "মানসিক স্বাস্থ্যকে অগ্রাধিকার দেওয়ার কারণে এই সিদ্ধান্ত গুরুত্বপূর্ণ।",
         "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "bb071eb360",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/technology/news/bangladeshi-student-attends-github-universe-2026-through-campus-experts-programme-4336711",
+      "title_en": "Bangladeshi student attends GitHub Universe 2026 through Campus Experts programme",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "openrouter",
+      "created_at": "2026-11-30T12:38:38.229154+00:00",
+      "headline": "বাংলাদেশি শিক্ষার্থী Campus Experts-এ GitHub Universe 2026-এ গেলেন",
+      "bullets": [
+        "Campus Experts মানে শিক্ষার্থীদের GitHub কর্মসূচি।",
+        "GitHub Universe 2026 হলো GitHub-এর বার্ষিক developer event।",
+        "কর্মসূচিতে যোগ দেওয়ার নিয়ম খবরে জানানো হয়নি।"
+      ],
+      "hook": "বাংলাদেশি শিক্ষার্থী GitHub-এর সদর দপ্তরে গেলেন কীভাবে?",
+      "answers": [
+        "GitHub-এর Campus Experts কর্মসূচায় এক বাংলাদেশি শিক্ষার্থী GitHub Universe 2026-এ গেছেন।",
+        "খবরে এতে শিক্ষার্থীদের কোনো সরাসরি লাভ-ক্ষতির কথা বলা হয়নি।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "cff2bf11f4",
+      "category": "Business",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/news/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-providers-4336676",
+      "title_en": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "openrouter",
+      "created_at": "2026-11-30T12:39:56.361272+00:00",
+      "headline": "ইউরোপ, এশিয়ার ব্যাংক ডেটা ফেরাতে খরচ বাড়াবে ৫১%",
+      "bullets": [
+        "Data repatriation মানে ডেটা নিজের দেশে ফিরিয়ে আনা।",
+        "বার্ষিক খরচ বাড়বে ৫১%, ২০২৯ সালে গড়ে ১৯৬ মিলিয়ন ডলার।",
+        "দাম বা চাকরিতে প্রভাব খবরে বলা হয়নি।"
+      ],
+      "hook": "ব্যাংকগুলো কেন ডেটা ফিরিয়ে আনছে?",
+      "answers": [
+        "ইউরোপ ও এশিয়ার বড় ব্যাংক ডেটা ফেরাতে খরচ বাড়াবে; US provider-এর উপর নির্ভরতা কমাতেই এটা।",
+        "খবরে সাধারণ মানুষের দাম, চাকরি বা টাকার লাভ-ক্ষতির তথ্য নেই।",
+        "প্রতিবেদন অনুযায়ী ব্যাংকগুলো ২০২৯ সালের মধ্যে খরচ বাড়াবে।"
+      ]
+    },
+    {
+      "id": "2d5a7aaa61",
+      "category": "Sports",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/cricket/news/five-crore-consolation-pakistan-shaheens-and-the-end-rising-stars-4336736",
+      "title_en": "Five-crore consolation for Pakistan Shaheens, and the end of 'Rising Stars'",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "openrouter",
+      "created_at": "2026-11-30T12:40:31.635519+00:00",
+      "headline": "Naqvi Pakistan Shaheens-কে দেবেন PKR ৫ কোটি পুরস্কার",
+      "bullets": [
+        "PKR মানে পাকিস্তানের মুদ্রা।",
+        "Pakistan Shaheens ফাইনালে উঠেছিল অপরাজিত হয়ে।",
+        "সেমিফাইনালে তারা Bangladesh A-কে হারিয়েছিল।"
+      ],
+      "hook": "Pakistan Shaheens-কে কেন পুরস্কার দেওয়া হলো?",
+      "answers": [
+        "Naqvi Pakistan Shaheens-কে রানার্স-আপ হিসেবে PKR ৫ কোটি নগদ পুরস্কার দেওয়ার ঘোষণা করেছেন।",
+        "এটি অপরাজিত ফাইনাল যাত্রা ও Bangladesh A-কে হারানোর স্বীকৃতি।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "45ccf954d3",
+      "category": "Sports",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/football/news/future-stars-emerge-stakes-rise-u-17-world-cup-enters-round-32-4336526",
+      "title_en": "Future stars emerge, stakes rise as U-17 World Cup enters round of 32",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "openrouter",
+      "created_at": "2026-11-30T12:40:50.160882+00:00",
+      "headline": "U-17 World Cup-এ ৪৮ থেকে ৩২ দলে নেমেছে knockout পর্ব",
+      "bullets": [
+        "Knockout round মানে যে পর্বে হারলেই দল বিদায় নেয়।",
+        "৪৮ দলের মধ্যে ৩২ দল প্রথম knockout পর্বে উঠেছে।",
+        "১২ গ্রুপ জয়ী ও দ্বিতীয় দল, সঙ্গে ৮ সেরা তৃতীয় দল উঠেছে।"
+      ],
+      "hook": "U-17 World Cup-এর পরের ধাপ কোন ৩২ দলের?",
+      "answers": [
+        "U-17 World Cup-এর ২১তম আসর চলছে Qatar-এ। ৪৮ দল থেকে ৩২ দল knockout পর্বে উঠেছে।",
+        "Knockout মানে হারলেই বিদায়, তাই এই ৩২ দলের প্রতিটি ম্যাচই এখন নির্ণায়ক।",
+        "এরপর কী হবে বা কোন দল কার বিপক্ষে খেলবে, তা খবরে জানানো হয়নি।"
       ]
     }
   ]
