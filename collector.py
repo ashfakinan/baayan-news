@@ -53,11 +53,30 @@ KEYWORDS = {
 JOBS_REQUIRED = ["layoff", "lay off", "laid off", "job", "hiring", "hires", "workforce", "redundan",
                  "recruit", "salary", "unemployment", "fired", "staff cuts", "employees"]
 
+# Titles we never want (videos, reviews, shopping deals, horoscopes)
+JUNK_RE = re.compile(
+    r"^(watch|listen|review|quiz|podcast|gallery|video)\s*:"
+    r"|\b(best|top)\b.*\bdeals?\b|\bcoupons?\b|\bgift guide\b|\bhoroscope\b",
+    re.I,
+)
+
+# Business stories must show a business/money signal in title or summary
+BUSINESS_REQUIRED = [
+    "profit", "revenue", "sales", "shares", "stock", "market", "invest", "fund", "raises", "billion",
+    "million", "$", "£", "€", "inflation", "interest rate", "tax", "econom", "bank", "ipo", "acquir",
+    "merger", "earnings", "price", "startup", "ceo", "trade", "tariff", "gdp", "layoff", "debt",
+    "loan", "bitcoin", "crypto", "profit",
+]
+
+STOP = set("""the and for with from that this has have are was were will its his her their not but into over
+after before about than more new says say said launch launches launched announces announced reportedly report
+reports best how why what who can could may get gets now just first all out one two you your our been also amid
+watch week today again still very over under between during against while""".split())
+
 MAX_PER_CATEGORY = {"Jobs": 1}  # others use DEFAULT_MAX
 DEFAULT_MAX = 2
 MAX_AGE_HOURS = 48
-TITLE_SIMILARITY = 82
-SOURCE_MATCH = 68  # lower bar: same story, different wording
+TITLE_SIMILARITY = 92  # near-identical titles only; reworded copies are caught by same_story()
 UA = "Mozilla/5.0 (compatible; BaayanBot/1.0)"
 
 
@@ -78,12 +97,33 @@ def pub(source: str) -> str:
     return "BBC" if source.startswith("BBC") else source
 
 
+def story_tokens(title: str) -> set[str]:
+    """Meaningful words of a title: no stop words, no tiny words (numbers are kept)."""
+    toks = re.findall(r"[a-z0-9]+", title.lower())
+    return {t for t in toks if t not in STOP and (len(t) >= 3 or t.isdigit())}
+
+
+def same_story(a: set[str], b: set[str]) -> bool:
+    """Same story = at least 3 shared meaningful words and 60% of the shorter title. Numbers must not clash."""
+    if not a or not b:
+        return False
+    shared = a & b
+    if len(shared) < 3 or len(shared) / min(len(a), len(b)) < 0.6:
+        return False
+    na = {t for t in a if t.isdigit()}
+    nb = {t for t in b if t.isdigit()}
+    if na and nb and not (na & nb):
+        return False
+    return True
+
+
 def is_duplicate(url: str, title: str, seen: dict, extra_titles: list[str]) -> bool:
     t = " ".join(title.lower().split())
     if not url or not t or url in seen["seen_urls"]:
         return True
+    toks = story_tokens(title)
     for old in seen["seen_titles"][-400:] + extra_titles:
-        if fuzz.token_sort_ratio(t, old.lower()) >= TITLE_SIMILARITY:
+        if fuzz.token_sort_ratio(t, old.lower()) >= TITLE_SIMILARITY or same_story(toks, story_tokens(old)):
             return True
     return False
 
@@ -97,8 +137,8 @@ def score(category: str, title: str, age: float | None, idx: int) -> float:
 
 
 def count_sources(title: str, pool: list[tuple[str, str]]) -> list[str]:
-    t = title.lower()
-    return sorted({p for p, pt in pool if fuzz.token_sort_ratio(t, pt) >= SOURCE_MATCH})
+    toks = story_tokens(title)
+    return sorted({p for p, pt in pool if same_story(toks, story_tokens(pt))})
 
 
 def collect() -> list[dict]:
@@ -123,6 +163,12 @@ def collect() -> list[dict]:
                         continue
                     if title:
                         pool.append((pub(source), title.lower()))
+                    if JUNK_RE.search(title):
+                        continue
+                    if category == "Business":
+                        blob = f"{title} {summary}".lower()
+                        if not any(w in blob for w in BUSINESS_REQUIRED):
+                            continue
                     if category == "Jobs":
                         blob = f"{title} {summary}".lower()
                         if not any(w in blob for w in JOBS_REQUIRED):
@@ -155,7 +201,9 @@ def collect() -> list[dict]:
             taken = selected + picked
             if any(c["url"] == s["url"] for s in taken):
                 continue
-            if any(fuzz.token_sort_ratio(c["title"].lower(), s["title"].lower()) >= TITLE_SIMILARITY for s in taken):
+            ct = story_tokens(c["title"])
+            if any(fuzz.token_sort_ratio(c["title"].lower(), s["title"].lower()) >= TITLE_SIMILARITY
+                   or same_story(ct, story_tokens(s["title"])) for s in taken):
                 continue
             c["sources"] = count_sources(c["title"], pool)
             c["sources_count"] = max(1, len(c["sources"]))
