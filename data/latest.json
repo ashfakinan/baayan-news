@@ -1,76 +1,90 @@
 {
-  "collected_at": "2026-11-30T07:48:53.946749+00:00",
-  "count": 7,
+  "collected_at": "2026-11-30T08:15:59.623093+00:00",
+  "count": 6,
   "items": [
     {
-      "id": "bffeba8e8f",
-      "category": "AI",
-      "source": "TechCrunch",
-      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-      "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
-      "published": "Sun, 29 Nov 2026 21:29:31 +0000",
-      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
-      "score": 33.838680264353755
-    },
-    {
-      "id": "d7763e4cda",
+      "id": "71f888891a",
       "category": "Tech",
-      "source": "TechCrunch",
-      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "published": "Mon, 30 Nov 2026 00:00:00 +0000",
-      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
-      "score": 36.09267237212923
+      "source": "The Verge",
+      "title": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
+      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
+      "published": "2026-11-29T16:01:01-05:00",
+      "summary": "I won't lie, I do feel like this weekend's pick is cheating. I did recommend it when it dropped in May in a Bandcamp Friday thread. But for those who missed it - go listen to Theft World by Lip Critic. Their 2024 album, Hex Dealer, is a chaotic mashup of dance music, hardcore noise […]",
+      "score": 32.37539657718605,
+      "sources": [
+        "The Verge"
+      ],
+      "sources_count": 1
     },
     {
-      "id": "fdd9c437c1",
+      "id": "ca1651dd82",
       "category": "Tech",
-      "source": "Ars Technica",
-      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
-      "published": "Sun, 29 Nov 2026 18:23:27 +0000",
-      "summary": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
-      "score": 33.28807529664702
+      "source": "The Verge",
+      "title": "My Frame TV died on Black Friday, so I bought a Hisense instead",
+      "url": "https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday",
+      "published": "2026-11-29T15:30:00-05:00",
+      "summary": "It was 4PM on Black Friday. I’d just prepped two towering plates of Thanksgiving leftovers for me and my husband, Brian, and was about to sit down on the couch to watch Florida and Florida State battle it out at the start of college football rivalry weekend. Only the TV wouldn’t turn on. This isn’t […]",
+      "score": 31.116924323307146,
+      "sources": [
+        "The Verge"
+      ],
+      "sources_count": 1
     },
     {
-      "id": "d7763e4cda",
-      "category": "Business",
-      "source": "TechCrunch",
-      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "published": "Mon, 30 Nov 2026 00:00:00 +0000",
-      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
-      "score": 40.09259586844179
-    },
-    {
-      "id": "349066f1f7",
+      "id": "1686515cb4",
       "category": "Business",
       "source": "BBC",
-      "title": "Chancellor to advise households to fix energy prices ahead of January increase",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 07:22:31 GMT",
-      "summary": "John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.",
-      "score": 39.780258512894314
+      "title": "Three questions facing Nvidia's Jensen Huang as he appears before Congress",
+      "url": "https://www.bbc.co.uk/news/articles/c6174w90yr4eo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 06:02:15 GMT",
+      "summary": "The reinstated boss of the AI chipmaking company will be grilled by US lawmakers behind closed doors.",
+      "score": 37.88562092125416,
+      "sources": [
+        "BBC"
+      ],
+      "sources_count": 1
     },
     {
-      "id": "d65b484e43",
-      "category": "Sports",
-      "source": "BBC Sport",
-      "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 06:28:29 GMT",
-      "summary": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
-      "score": 38.32993064105511
+      "id": "9ff5b767d9",
+      "category": "Business",
+      "source": "BBC",
+      "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+      "url": "https://www.bbc.co.uk/news/articles/cm9d75xx5x33o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 06:07:45 GMT",
+      "summary": "It can be difficult for businesses to call out suspected use of AI in refund claims, experts say.",
+      "score": 34.93145419001579,
+      "sources": [
+        "BBC"
+      ],
+      "sources_count": 1
     },
     {
-      "id": "88b5df2f74",
+      "id": "4c45f1498a",
       "category": "Sports",
       "source": "BBC Sport",
-      "title": "France beat Springboks to win Nations Championship in all-time classic",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 19:20:51 GMT",
-      "summary": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham.",
-      "score": 35.76631951159901
+      "title": "Flop or fly? How did Nations Championship fare in debut year?",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw8dvrq9q032o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 07:52:13 GMT",
+      "summary": "The Nations Championship's first year was marked by a new structure and a fantastic final.",
+      "score": 37.801945846213236,
+      "sources": [
+        "BBC"
+      ],
+      "sources_count": 1
+    },
+    {
+      "id": "eeaa7a009f",
+      "category": "Sports",
+      "source": "BBC Football",
+      "title": "Brazil legend Neymar passes 500 career goals",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 08:07:46 GMT",
+      "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+      "score": 34.93145810017983,
+      "sources": [
+        "BBC"
+      ],
+      "sources_count": 1
     }
   ]
 }
