@@ -1,86 +1,86 @@
 {
-  "collected_at": "2026-11-30T08:28:50.895125+00:00",
+  "collected_at": "2026-11-30T11:53:55.933165+00:00",
   "count": 6,
   "items": [
     {
-      "id": "e3e992f8d6",
-      "category": "Tech",
-      "source": "TechCrunch",
-      "title": "SpaceX denies that Starlink was used by Iranian military against U.S.",
-      "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
-      "published": "Sun, 29 Nov 2026 19:46:59 +0000",
-      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
-      "score": 29.651220916012925,
-      "sources": [
-        "TechCrunch"
-      ],
-      "sources_count": 1
-    },
-    {
-      "id": "f2b641fe5b",
+      "id": "3eeadb75bc",
       "category": "Tech",
       "source": "The Verge",
-      "title": "Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday",
-      "url": "https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale",
-      "published": "2026-11-29T15:00:00-05:00",
-      "summary": "Every audio review I do, I stream music with Qobuz. And for Cyber Monday, there are deals for up to 20 percent off on streaming gift cards and up to 60 percent off on selected album downloads. As always, you can also try out the streaming service free for 30 days. So what is Qobuz, […]",
-      "score": 28.75969857384761,
+      "title": "Apple’s trusty USB-C EarPods are half off during Cyber Monday",
+      "url": "https://www.theverge.com/gadgets/1046222/apple-usbc-earpods-wired-earbuds-cyber-monday-deal-sale",
+      "published": "2026-11-30T06:15:00-05:00",
+      "summary": "Not all great gifts cost a ton of money. If you know someone constantly plagued by dead (or misplaced) wireless earbuds, snag them a pair of wired USB-C Apple EarPods while they’re down to just $9.99 (originally $19.99) at Best Buy. Already one of the best values in audio thanks to their pretty solid sound […]",
+      "score": 42.675698693096635,
       "sources": [
         "The Verge"
       ],
       "sources_count": 1
     },
     {
-      "id": "85d0506543",
+      "id": "6576c78dc7",
+      "category": "Tech",
+      "source": "The Verge",
+      "title": "US county court is now paper-only following cybersecurity incident",
+      "url": "https://www.theverge.com/tech/1046182/cyberattack-cook-county-court-paper-only-filings",
+      "published": "2026-11-30T05:35:46-05:00",
+      "summary": "The Cook County Circuit Court clerk's office is temporarily switching to paper-only operations after a cybersecurity incident knocked its case management system offline. The move to manually process \"all case types\" is in effect from Monday November 30th, according to a notice released by the court, and will continue until the database issues are resolved. […]",
+      "score": 41.3487541758683,
+      "sources": [
+        "The Verge"
+      ],
+      "sources_count": 1
+    },
+    {
+      "id": "72d697f951",
       "category": "Business",
       "source": "BBC",
-      "title": "Graduates from poor backgrounds earn £6,000 a year less over their careers, think tank says",
-      "url": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 00:02:13 GMT",
-      "summary": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
-      "score": 33.77813571506076,
+      "title": "Should I fix my energy bill? Four things to consider as prices soar",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 10:13:20 GMT",
+      "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
+      "score": 38.161764589713684,
       "sources": [
         "BBC"
       ],
       "sources_count": 1
     },
     {
-      "id": "7c217d3a78",
+      "id": "2f4eae0f11",
       "category": "Business",
       "source": "BBC",
-      "title": "What's a tax code? And why you should check yours",
-      "url": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 00:01:31 GMT",
-      "summary": "Millions of people will receive their tax code digitally rather than through the post from February.",
-      "score": 32.77230235278606,
+      "title": "Some Scots in higher council tax bands to get £100 energy payment",
+      "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 10:10:09 GMT",
+      "summary": "The support is to be passed on to lower-income households in council tax bands E to H, John Swinney says.",
+      "score": 33.135236745244924,
       "sources": [
         "BBC"
       ],
       "sources_count": 1
     },
     {
-      "id": "46d0a8cd90",
+      "id": "7a48d4ae38",
       "category": "Sports",
       "source": "BBC Sport",
-      "title": "Trio shortlisted for Young Sports Personality of the Year",
-      "url": "https://www.bbc.co.uk/sport/articles/cqx2x73znn7do?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 08:15:28 GMT",
-      "summary": "Erin Boothman, Mia Brookes and Filip Nowacki are shortlisted for BBC Young Sports Personality of the Year.",
-      "score": 36.888518318467675,
+      "title": "Jordie Barrett named world player of the year",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c81dv0xnpl7wo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 11:03:16 GMT",
+      "summary": "New Zealand centre Jordie Barrett is named World Rugby's men's 15s player of the year.",
+      "score": 34.57782619956467,
       "sources": [
         "BBC"
       ],
       "sources_count": 1
     },
     {
-      "id": "ff93d61e22",
+      "id": "5039e53680",
       "category": "Sports",
       "source": "BBC Sport",
-      "title": "In-form McBurnie leading 'surprise package' Hull's rise",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 07:37:15 GMT",
-      "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
-      "score": 31.570045985778172,
+      "title": "Seattle crossed line with wife insults - Juszczyk",
+      "url": "https://www.bbc.co.uk/sport/american-football/articles/cqx2el3ez0rdo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 11:47:02 GMT",
+      "summary": "San Francisco 49ers full-back Kyle Juszczyk says some Seattle Seahawks players \"crossed the line\" with derogatory comments about his wife.",
+      "score": 29.942548210753333,
       "sources": [
         "BBC"
       ],

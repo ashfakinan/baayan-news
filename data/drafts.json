@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T08:33:52.310388+00:00",
-  "count": 49,
+  "generated_at": "2026-11-30T11:56:43.735125+00:00",
+  "count": 54,
   "drafts": [
     {
       "id": "765ab0a36b",
@@ -892,6 +892,101 @@
       "answers": [
         "রোববার Oli McBurnie আবার গোল করেছেন, এতে Hull City Premier League টেবিলে আরও ওপরে উঠেছে।",
         "Oli McBurnie-র ফর্মে ফেরায় Hull City লিগ টেবিলে ধারাবাহিকভাবে ওপরে উঠছে।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "3eeadb75bc",
+      "category": "Tech",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1046222/apple-usbc-earpods-wired-earbuds-cyber-monday-deal-sale",
+      "title_en": "Apple’s trusty USB-C EarPods are half off during Cyber Monday",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "created_at": "2026-11-30T11:54:08.368598+00:00",
+      "headline": "Apple USB‑C EarPods সাইবার সোমবারে $9.99-এ অর্ধেক দামে",
+      "explainer": "EarPods এখন $9.99-এ, পুরনো $19.99, তাই USB‑C ফোনে সস্তা ও টেকসই অডিও পেতে পারবেন; ওয়্যারড হওয়ায় ব্যাটারি শেষের ঝামেলা নেই।",
+      "hook": "কেন ওয়্যারড EarPods এখন অর্ধেক দামে?",
+      "answers": [
+        "এটি Apple-র USB‑C কানেকশনযুক্ত ওয়্যারড EarPods, যা Best Buy-তে বিক্রি হচ্ছে।",
+        "মূল্য $19.99 থেকে কমে $9.99, অর্ধেক দামে কিনে টাকা সাশ্রয়; ওয়্যারড হওয়ায় ব্যাটারি শেষের ঝামেলা নেই।",
+        "এখনই Best Buy থেকে $9.99-এ কিনে আপনার USB‑C ফোনে ব্যবহার করতে পারবেন।"
+      ]
+    },
+    {
+      "id": "72d697f951",
+      "category": "Business",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
+      "title_en": "Should I fix my energy bill? Four things to consider as prices soar",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "created_at": "2026-11-30T11:54:58.877925+00:00",
+      "headline": "গৃহস্থালি বিদ্যুৎ-গ্যাস বিল বাড়বে, সাশ্রয়ের জন্য ৪টি টিপস",
+      "explainer": "বিল বাড়লে মাসিক খরচ বাড়বে; সাশ্রয়ের জন্য ব্যবহার কমানো, পরিকল্পনা করা ইত্যাদি করা যায়",
+      "hook": "বিল বাড়লে কীভাবে টাকা বাঁচাবেন?",
+      "answers": [
+        "এটি গৃহস্থালি বিদ্যুৎ ও গ্যাসের বিল বাড়ার সম্ভাবনা সম্পর্কে তথ্য।",
+        "বিল বাড়লে আপনার মাসিক খরচ বাড়বে; তবে সাশ্রয়ের উপায় অনুসরণ করলে খরচ কমানো সম্ভব।",
+        "বিল বাড়বে, তবে খরচ কমাতে চারটি টিপস অনুসরণ করা যেতে পারে।"
+      ]
+    },
+    {
+      "id": "2f4eae0f11",
+      "category": "Business",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvrlg20ynn38o?at_medium=RSS&at_campaign=rss",
+      "title_en": "Some Scots in higher council tax bands to get £100 energy payment",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "created_at": "2026-11-30T11:55:31.253310+00:00",
+      "headline": "Scotland-র উচ্চ council tax band-এ পরিবারগুলোকে £100 এনার্জি পেমেন্ট",
+      "explainer": "উচ্চ council tax band (E‑H)‑এর নিম্ন‑আয়ের পরিবারগুলোকে সরকার £100 এনার্জি পেমেন্ট দিচ্ছে, যা তাদের বিদ্যুৎ‑গ্যাস বিল কমাবে।",
+      "hook": "£100 পেমেন্ট আপনার এনার্জি বিল কমাতে কতটা সাহায্য করবে?",
+      "answers": [
+        "এটি হল স্কটল্যান্ডের উচ্চ council tax band (E‑H)‑এর নিম্ন‑আয়ের পরিবারগুলোকে দেওয়া £100 এনার্জি পেমেন্ট।",
+        "আপনি যদি এই ব্যান্ডের নিম্ন‑আয়ের পরিবারে থাকেন, তবে £100 পাবেন, যা এনার্জি বিল কমাতে সাহায্য করবে।",
+        "John Swinney অনুযায়ী, সরকার এই পেমেন্টটি দ্রুতই উপযুক্ত পরিবারগুলোকে প্রদান করবে।"
+      ]
+    },
+    {
+      "id": "7a48d4ae38",
+      "category": "Sports",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c81dv0xnpl7wo?at_medium=RSS&at_campaign=rss",
+      "title_en": "Jordie Barrett named world player of the year",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "created_at": "2026-11-30T11:55:47.771206+00:00",
+      "headline": "Jordie Barrett-কে World Rugby পুরুষ ১৫s প্লেয়ার অফ দ্য ইয়ার ঘোষিত",
+      "explainer": "এতে Jordie Barrett-কে বিশ্বের সেরা পুরুষ ১৫s রাগবি খেলোয়াড় হিসেবে স্বীকৃতি দেয়, যা নিউজিল্যান্ডের রাগবি গর্ব বাড়ায়।",
+      "hook": "কোন রাগবি খেলোয়াড়কে বিশ্বসেরা বলা হয়েছে?",
+      "answers": [
+        "নিউজিল্যান্ডের সেন্টার Jordie Barrett-কে World Rugby পুরুষ ১৫s প্লেয়ার অফ দ্য ইয়ার হিসেবে নামকরণ করা হয়েছে।",
+        "এটি তার ব্যক্তিগত সাফল্য এবং নিউজিল্যান্ডের রাগবি শক্তি তুলে ধরে।",
+        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
+      ]
+    },
+    {
+      "id": "5039e53680",
+      "category": "Sports",
+      "source": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/american-football/articles/cqx2el3ez0rdo?at_medium=RSS&at_campaign=rss",
+      "title_en": "Seattle crossed line with wife insults - Juszczyk",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "created_at": "2026-11-30T11:56:43.735079+00:00",
+      "headline": "49ers-র Kyle Juszczyk, Seahawks-র মন্তব্যে আপত্তি জানালেন",
+      "explainer": "49ers-র full-back Kyle Juszczyk বলছেন Seattle Seahawks-র কিছু খেলোয়াড় তার স্ত্রীর প্রতি অপমানজনক মন্তব্য করেছেন।",
+      "hook": "Seahawks-র খেলোয়াড়রা কী বলেছিল?",
+      "answers": [
+        "49ers-র Kyle Juszczyk বলছেন Seahawks-র কিছু খেলোয়াড় তার স্ত্রীর প্রতি অপমানজনক মন্তব্য করেছেন।",
+        "ব্যক্তিগত অপমানের অভিযোগ খেলোয়াড়ের আচরণ ও দলীয় সম্পর্কের ওপর প্রভাব ফেলতে পারে।",
         "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
       ]
     }
