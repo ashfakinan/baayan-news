@@ -11,7 +11,7 @@ GEMINI_TIMEOUT = 40
 OTHER_TIMEOUT = 60
 
 # Hard limits (characters). Small slack over the prompt limits; over this = rejected, next provider tries.
-LIMITS = {"headline": 80, "bullet": 62, "hook": 70, "answer": 115}
+LIMITS = {"headline": 80, "bullet": 68, "hook": 70, "answer": 115}
 
 FOCUS = {
     "AI": "what it means for a normal person (price, job, phone, money, safe use). Explain jargon.",
@@ -31,13 +31,19 @@ RULES
 - Attach Bangla endings to English names with a hyphen: Nvidia-র, Jensen Huang-কে, Arsenal-কে.
 - Only Bangladesh-related names stay in Bangla: বাংলাদেশ, ঢাকা, বাংলাদেশ ক্রিকেট দল, etc.
 - Keep popular English words as spoken (AI, chip, startup, app). If another technical term is unavoidable, explain it in a few words.
+- EXPLAIN THE KEY TERM. If the story uses a term a 16-year-old may not know (emerging market, inflation, IPO, valuation, tariff, chip, etc.), explain it in one short plain sentence. This is a general definition only: never add story facts, examples or numbers that are not in the input. Keep the term in English, then explain: "Emerging market মানে ...".
+- Headline numbers must say what they are a number of (for example "বিশ্ব অর্থনীতির ৫৩%", not just "৫৩%").
 - If the input mentions Bangladesh (price, service, company, players), say so clearly. Never invent a Bangladesh link.
 - If the input is a rumor, plan, report or prediction, say so plainly (e.g. "এখনো নিশ্চিত নয়", "প্রতিবেদন অনুযায়ী").
 - No question marks and no emojis in headline or bullets.
 
 FIELDS AND HARD LIMITS (count characters; shorter is better)
 - headline: max 70. Full story in plain words: [who] + [did what] + [number/effect that matters].
-- bullets: exactly 3 strings, max 55 each. They explain the story in order: what happened, the key number or detail, what it means for a normal person (follow the bullets focus in the input). Plain facts from the input. Do not repeat the headline.
+- bullets: exactly 3 strings, max 60 each. Every bullet must add NEW information. Never say the same thing twice.
+  Bullet 1: if the story has a hard term, explain it in plain words (see EXPLAIN THE KEY TERM); otherwise say what happened.
+  Bullet 2: the key number or fact, and what it is a number of or what it means.
+  Bullet 3: why it matters to a normal reader, but only as far as the input supports it. If the input gives no effect, state the next plain fact from the input (who, when, what is still unknown). No filler like "এটি পরিবর্তন নির্দেশ করে".
+  Follow the bullets focus in the input. Do not repeat the headline.
 - hook: max 60. One curiosity question. Not clickbait; the story must answer it.
 - answers: exactly 3 strings, max 100 each, plain Bangla, answering the 3 questions given in the input, in order.
   If the input does not say what happens next, write "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
@@ -65,6 +71,12 @@ Sports (transfer) input: "Liverpool in talks to sign midfielder Jones"
  "hook": "Jones কি সত্যিই Liverpool-এ যাচ্ছেন?",
  "answers": ["Liverpool Jones-কে কেনার জন্য কথা বলছে বলে খবরে এসেছে।", "চুক্তি হলে ক্লাবের মাঝমাঠে নতুন খেলোয়াড় যোগ হবে।", "ক্লাবের ঘোষণা না আসা পর্যন্ত খবরটি নিশ্চিত নয়।"]}
 
+Business input: "Emerging markets to overtake developed economies by 2034, report says"
+{"headline": "২০৩৪ সালে Emerging market হবে বিশ্ব অর্থনীতির ৫৩%",
+ "bullets": ["Emerging market মানে দ্রুত বাড়তে থাকা অর্থনীতি।", "বিশ্ব অর্থনীতিতে এদের অংশ ৩৯% থেকে ৫৩% হবে।", "প্রতিবেদন অনুযায়ী উন্নত দেশগুলোকে ছাড়িয়ে যাবে।"],
+ "hook": "কোন দেশগুলো অর্থনীতিতে এগিয়ে যাচ্ছে?",
+ "answers": ["একটি প্রতিবেদন বলছে দ্রুত বাড়তে থাকা অর্থনীতিগুলো ২০৩৪ সালে এগিয়ে যাবে।", "প্রতিবেদনে বিশ্ব অর্থনীতিতে এদের অংশ বাড়ার কথা বলা হয়েছে।", "এরপর কী হবে, তা নিয়ে প্রতিবেদনে কিছু জানানো হয়নি।"]}
+
 BAD EXAMPLES (never write like this)
 - Business: headline "বিশাল ধাক্কা! শেয়ারবাজারে ধস", bullets ["শেয়ারবাজারে ধস নেমেছে।", ...]
   Wrong: hype word, headline has no number or cause, bullet repeats the headline.
@@ -74,6 +86,8 @@ BAD EXAMPLES (never write like this)
   Wrong: clickbait, calls a rumor confirmed, no official announcement in the input.
 - Business: headline "নভিডিয়া সিইও জেনসেন হুয়াং কংগ্রেসে প্রশ্নের মুখে"
   Wrong: names spelled in Bangla letters nobody recognizes. Correct: "Nvidia CEO Jensen Huang কংগ্রেসে প্রশ্নের মুখে".
+- Business: bullets ["অর্থনীতির অংশ ৩৯% থেকে ৫৩% বাড়বে।", "শেয়ার বাড়লে উন্নত অর্থনীতিকে ছাড়িয়ে যাবে।", "এটি বিশ্ব অর্থনীতির গঠন পরিবর্তন নির্দেশ করে।"]
+  Wrong: hard term never explained, bullets 1 and 2 say the same thing, bullet 3 is empty filler.
 - Business: bullet "এতে দাম ও চাকরিতে প্রভাব পড়তে পারে।"
   Wrong: guesses effects that the input does not state."""
 
