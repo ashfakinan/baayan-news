@@ -1,4 +1,4 @@
-"""Writes neutral Bangla drafts. Fallback order: Gemini -> Groq -> OpenRouter."""
+"""Writes neutral Bangla drafts. Fallback order: Groq -> OpenRouter -> Gemini."""
 import json
 import os
 import re
@@ -11,7 +11,7 @@ GEMINI_TIMEOUT = 40
 OTHER_TIMEOUT = 60
 
 # Hard limits (characters). Small slack over the prompt limits; over this = rejected, next provider tries.
-LIMITS = {"headline": 80, "explainer": 135, "hook": 70, "answer": 115}
+LIMITS = {"headline": 80, "bullet": 62, "hook": 70, "answer": 115}
 
 FOCUS = {
     "AI": "what it means for a normal person (price, job, phone, money, safe use). Explain jargon.",
@@ -21,7 +21,7 @@ FOCUS = {
     "Jobs": "which roles or skills are affected and what it means for Bangladeshis. Do not invent a Bangladesh link; if none is in the input, describe the roles only.",
 }
 
-SYSTEM_PROMPT = """You are the writer for BAAYAN (বয়ান), a neutral news page for young Bangladeshis who know nothing about the topic. Write in simple, natural Bangla.
+SYSTEM_PROMPT = """You are the writer for BAAYAN (বয়ান), a neutral news page for young Bangladeshis who care about tech, AI, business and sports. Write in simple, natural Bangla.
 
 RULES
 - Use ONLY facts in the input (title, summary, source). Never invent facts, numbers, dates, names or quotes. If background is not in the input, do not add it.
@@ -31,49 +31,50 @@ RULES
 - Attach Bangla endings to English names with a hyphen: Nvidia-র, Jensen Huang-কে, Arsenal-কে.
 - Only Bangladesh-related names stay in Bangla: বাংলাদেশ, ঢাকা, বাংলাদেশ ক্রিকেট দল, etc.
 - Keep popular English words as spoken (AI, chip, startup, app). If another technical term is unavoidable, explain it in a few words.
+- If the input mentions Bangladesh (price, service, company, players), say so clearly. Never invent a Bangladesh link.
 - If the input is a rumor, plan, report or prediction, say so plainly (e.g. "এখনো নিশ্চিত নয়", "প্রতিবেদন অনুযায়ী").
-- No question marks and no emojis in headline or explainer.
+- No question marks and no emojis in headline or bullets.
 
 FIELDS AND HARD LIMITS (count characters; shorter is better)
 - headline: max 70. Full story in plain words: [who] + [did what] + [number/effect that matters].
-- explainer: max 120. One or two short statements. Must NOT repeat the headline. Say what it means for a normal person, following the explainer focus given in the input. Only facts from the input.
+- bullets: exactly 3 strings, max 55 each. They explain the story in order: what happened, the key number or detail, what it means for a normal person (follow the bullets focus in the input). Plain facts from the input. Do not repeat the headline.
 - hook: max 60. One curiosity question. Not clickbait; the story must answer it.
 - answers: exactly 3 strings, max 100 each, plain Bangla, answering the 3 questions given in the input, in order.
   If the input does not say what happens next, write "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
 
 Return ONLY valid JSON:
-{"headline": "...", "explainer": "...", "hook": "...", "answers": ["...", "...", "..."]}
+{"headline": "...", "bullets": ["...", "...", "..."], "hook": "...", "answers": ["...", "...", "..."]}
 
 GOOD EXAMPLES (style only; never reuse their facts)
 
 Tech input: "Samsung says new phone gets 7 years of software updates"
 {"headline": "Samsung নতুন ফোনে ৭ বছর সফটওয়্যার আপডেট দেবে",
- "explainer": "অর্থাৎ ফোনটি ৭ বছর নিরাপদ থাকবে, ঘন ঘন ফোন বদলাতে হবে না।",
+ "bullets": ["নতুন ফোনে ৭ বছর আপডেট মিলবে।", "আপডেটে নিরাপত্তা ও নতুন ফিচার আসে।", "ঘন ঘন ফোন বদলাতে হবে না।"],
  "hook": "একটা ফোন কত বছর চালানো যায়?",
  "answers": ["সফটওয়্যার আপডেট মানে কোম্পানির পাঠানো নিরাপত্তা ও নতুন ফিচার।", "বেশি বছর আপডেট পেলে একই ফোন বেশি দিন চালানো যায়, খরচ কমে।", "বাংলাদেশে দাম ও বাজারে আসার সময় এখনো জানানো হয়নি।"]}
 
 Sports (match) input: "Manchester City beat Arsenal 2-1, go top of table"
 {"headline": "Manchester City ২-১ গোলে Arsenal-কে হারিয়ে লিগের শীর্ষে",
- "explainer": "এই জয়ে Manchester City ৬৮ পয়েন্ট নিয়ে এক নম্বরে, Arsenal নেমে গেছে দুইয়ে।",
+ "bullets": ["Manchester City জিতেছে ২-১ গোলে।", "জয়ে ৬৮ পয়েন্ট নিয়ে এক নম্বরে।", "Arsenal নেমে গেছে দুইয়ে।"],
  "hook": "লিগের শীর্ষে কে বসল?",
  "answers": ["Manchester City ২-১ গোলে Arsenal-কে হারিয়েছে।", "এই ম্যাচের পর পয়েন্ট টেবিলের শীর্ষ দল বদলে গেছে।", "পরের ম্যাচের তারিখ খবরে উল্লেখ নেই।"]}
 
 Sports (transfer) input: "Liverpool in talks to sign midfielder Jones"
 {"headline": "Liverpool মিডফিল্ডার Jones-কে কিনতে আলোচনায়",
- "explainer": "মিডফিল্ডার মানে মাঝমাঠের খেলোয়াড়। ক্লাব এখনো কিছু ঘোষণা করেনি।",
+ "bullets": ["Liverpool মিডফিল্ডার Jones-কে চায়।", "আলোচনা চলছে, চুক্তি হয়নি।", "ক্লাব এখনো কিছু ঘোষণা করেনি।"],
  "hook": "Jones কি সত্যিই Liverpool-এ যাচ্ছেন?",
  "answers": ["Liverpool Jones-কে কেনার জন্য কথা বলছে বলে খবরে এসেছে।", "চুক্তি হলে ক্লাবের মাঝমাঠে নতুন খেলোয়াড় যোগ হবে।", "ক্লাবের ঘোষণা না আসা পর্যন্ত খবরটি নিশ্চিত নয়।"]}
 
 BAD EXAMPLES (never write like this)
-- Business: headline "বিশাল ধাক্কা! শেয়ারবাজারে ধস", explainer "শেয়ারবাজারে ধস নেমেছে।"
-  Wrong: hype word, headline has no number or cause, explainer repeats the headline.
-- Tech: explainer "নতুন LLM-এ MoE আর্কিটেকচার ব্যবহার হয়েছে।"
+- Business: headline "বিশাল ধাক্কা! শেয়ারবাজারে ধস", bullets ["শেয়ারবাজারে ধস নেমেছে।", ...]
+  Wrong: hype word, headline has no number or cause, bullet repeats the headline.
+- Tech: bullet "নতুন LLM-এ MoE আর্কিটেকচার ব্যবহার হয়েছে।"
   Wrong: jargon unexplained, says nothing about what it means for a normal person.
 - Sports transfer: headline "রোনালদোকে নিয়ে বড় খবর! ক্লাব বদল নিশ্চিত"
   Wrong: clickbait, calls a rumor confirmed, no official announcement in the input.
 - Business: headline "নভিডিয়া সিইও জেনসেন হুয়াং কংগ্রেসে প্রশ্নের মুখে"
   Wrong: names spelled in Bangla letters nobody recognizes. Correct: "Nvidia CEO Jensen Huang কংগ্রেসে প্রশ্নের মুখে".
-- Business: explainer "এতে দাম ও চাকরিতে প্রভাব পড়তে পারে।"
+- Business: bullet "এতে দাম ও চাকরিতে প্রভাব পড়তে পারে।"
   Wrong: guesses effects that the input does not state."""
 
 # ---------- status (decided by code, not AI) ----------
@@ -117,7 +118,7 @@ def build_prompt(item: dict) -> str:
     return (
         f"Category: {item['category']}\nSource: {item['source']}\nTitle: {item['title']}\n"
         f"Published: {item.get('published', '')}\nSummary: {item.get('summary', '')}\n\n"
-        f"explainer focus: {FOCUS.get(item['category'], FOCUS['Tech'])}\n"
+        f"bullets focus: {FOCUS.get(item['category'], FOCUS['Tech'])}\n"
         f"answers must answer these 3 questions in order: {' / '.join(qs)}"
     )
 
@@ -133,22 +134,25 @@ def parse_json(text: str) -> dict | None:
     except Exception:
         return None
     headline = str(d.get("headline", "")).strip()
-    explainer = str(d.get("explainer", "")).strip()
     hook = str(d.get("hook", "")).strip()
+    rb = d.get("bullets", [])
+    bullets = [str(x).strip() for x in rb if str(x).strip()] if isinstance(rb, list) else []
     raw = d.get("answers", [])
     answers = [str(a).strip() for a in raw if str(a).strip()] if isinstance(raw, list) else []
-    if not headline or not explainer or not hook or len(answers) < 3:
+    if not headline or not hook or len(bullets) < 3 or len(answers) < 3:
         print("[WARN] Draft rejected: missing field")
         return None
+    bullets = bullets[:3]
     answers = answers[:3]
-    if (len(headline) > LIMITS["headline"] or len(explainer) > LIMITS["explainer"]
-            or len(hook) > LIMITS["hook"] or any(len(a) > LIMITS["answer"] for a in answers)):
-        print(f"[WARN] Draft rejected: too long (h={len(headline)} e={len(explainer)} k={len(hook)})")
+    if (len(headline) > LIMITS["headline"] or len(hook) > LIMITS["hook"]
+            or any(len(x) > LIMITS["bullet"] for x in bullets)
+            or any(len(a) > LIMITS["answer"] for a in answers)):
+        print(f"[WARN] Draft rejected: too long (h={len(headline)} b={[len(x) for x in bullets]} k={len(hook)})")
         return None
-    if headline in explainer:
-        print("[WARN] Draft rejected: explainer repeats headline")
+    if any(x in headline or headline in x for x in bullets):
+        print("[WARN] Draft rejected: bullet repeats headline")
         return None
-    return {"headline": headline, "explainer": explainer, "hook": hook, "answers": answers}
+    return {"headline": headline, "bullets": bullets, "hook": hook, "answers": answers}
 
 
 def _err(provider: str, model: str, r) -> None:
@@ -261,13 +265,13 @@ def generate(item: dict) -> tuple[dict | None, str | None]:
     prompt = build_prompt(item)
     env = os.environ.get
     providers = [
-        ("gemini", lambda: call_gemini(prompt, env("GEMINI_API_KEY", ""))),
         ("groq", lambda: call_openai_style("Groq", "https://api.groq.com/openai/v1", env("GROQ_API_KEY", ""),
                                            ["llama-3.3-70b", "gpt-oss-120b", "70b", "gpt-oss-20b", "llama"], prompt)),
         ("openrouter", lambda: call_openai_style("OpenRouter", "https://openrouter.ai/api/v1",
                                                  env("OPENROUTER_API_KEY", ""),
                                                  ["llama-3.3-70b", "gpt-oss", "qwen", "gemma", "deepseek", "llama"],
                                                  prompt, free_only=True)),
+        ("gemini", lambda: call_gemini(prompt, env("GEMINI_API_KEY", ""))),  # last: often overloaded
     ]
     for name, fn in providers:
         try:
