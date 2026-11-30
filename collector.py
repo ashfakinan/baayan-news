@@ -27,17 +27,21 @@ FEEDS = {
         ("The Verge", "https://www.theverge.com/rss/index.xml"),
         ("TechCrunch", "https://techcrunch.com/feed/"),
         ("Ars Technica", "https://feeds.arstechnica.com/arstechnica/index"),
+        ("The Daily Star", "https://www.thedailystar.net/tech-startup/rss.xml"),
     ],
     "Business": [
         ("BBC", "https://feeds.bbci.co.uk/news/business/rss.xml"),
         ("CNBC", "https://www.cnbc.com/id/10001147/device/rss/rss.html"),
         ("TechCrunch", "https://techcrunch.com/category/startups/feed/"),
+        ("The Daily Star", "https://www.thedailystar.net/business/rss.xml"),
+        ("TBS News", "https://www.tbsnews.net/rss.xml"),
     ],
     "Sports": [
         ("BBC Sport", "https://feeds.bbci.co.uk/sport/rss.xml"),
         ("BBC Cricket", "https://feeds.bbci.co.uk/sport/cricket/rss.xml"),
         ("BBC Football", "https://feeds.bbci.co.uk/sport/football/rss.xml"),
         ("ESPN", "https://www.espn.com/espn/rss/news"),
+        ("The Daily Star", "https://www.thedailystar.net/sports/rss.xml"),
     ],
 }
 
@@ -67,6 +71,50 @@ BUSINESS_REQUIRED = [
     "merger", "earnings", "price", "startup", "ceo", "trade", "tariff", "gdp", "layoff", "debt",
     "loan", "bitcoin", "crypto", "profit",
 ]
+
+# ---------- relevance for Bangladeshi readers ----------
+BD_SOURCES = {"The Daily Star", "TBS News", "Dhaka Tribune"}
+BD_RE = re.compile(
+    r"\b(bangladesh\w*|dhaka|chattogram|chittagong|bkash|nagad|grameenphone|robi|banglalink|taka|bdt|"
+    r"freelanc\w*|outsourc\w*|remote work)\b", re.I)
+# Big global names/topics a Bangladeshi reader cares about (Tech, Business, Jobs need one of these or a BD word)
+MAJOR_RE = re.compile(
+    r"\b(openai|chatgpt|gpt|gemini|claude|anthropic|google|apple|iphone|ipad|samsung|microsoft|windows|meta|"
+    r"facebook|instagram|whatsapp|tiktok|youtube|amazon|nvidia|tesla|spacex|starlink|musk|xai|grok|deepseek|"
+    r"huawei|xiaomi|oppo|vivo|realme|android|chips?|amd|intel|qualcomm|netflix|linkedin|paypal|binance|"
+    r"bitcoin|crypto|playstation|nintendo|sony|gta|oil|dollar|imf|inflation|tariffs?|recession|gold|"
+    r"world bank|interest rates?|federal reserve)\b", re.I)
+# No politics
+POLITICS_RE = re.compile(
+    r"\b(election|elections|vote|voting|ballot|parliament|minister|ministers|prime minister|cabinet|"
+    r"bnp|awami|jamaat|politic\w*|opposition party)\b", re.I)
+# Sports: only what Bangladeshi fans follow
+SPORTS_OK = re.compile(
+    r"\b(cricket|bangladesh\w*|world cup|fifa|champions league|premier league|la liga|serie a|bundesliga|"
+    r"messi|ronaldo|neymar|mbappe|haaland|salah|bellingham|vinicius|barcelona|real madrid|manchester united|"
+    r"manchester city|man utd|man city|liverpool|arsenal|chelsea|tottenham|bayern|psg|juventus|argentina|brazil|"
+    r"ipl|bpl|asia cup|t20|odi|icc|ashes|tamim|shakib|mustafizur|mushfiqur|litton|taskin)\b", re.I)
+SPORTS_BLOCK = re.compile(
+    r"\b(rugby|nfl|nba|wnba|mlb|nhl|motogp|darts|snooker|netball|golf|super bowl|nations championship|"
+    r"ice hockey|college football|american football|baseball|touchdown|quarterback)\b", re.I)
+BD_BOOST = 40
+AI_SOURCES = {"OpenAI", "Google AI", "Anthropic"}
+
+
+def relevant(category: str, source: str, title: str, summary: str) -> bool:
+    blob = f"{title} {summary}"
+    if POLITICS_RE.search(blob):
+        return False
+    if category == "Sports":
+        if SPORTS_BLOCK.search(blob):
+            return False
+        return bool(SPORTS_OK.search(blob))
+    if category == "AI":
+        return True  # AI is the beat; Bangladesh stories still get a score boost
+    if source in BD_SOURCES or source in AI_SOURCES:
+        return True
+    return bool(BD_RE.search(blob) or MAJOR_RE.search(blob))
+
 
 STOP = set("""the and for with from that this has have are was were will its his her their not but into over
 after before about than more new says say said launch launches launched announces announced reportedly report
@@ -128,8 +176,10 @@ def is_duplicate(url: str, title: str, seen: dict, extra_titles: list[str]) -> b
     return False
 
 
-def score(category: str, title: str, age: float | None, idx: int) -> float:
+def score(category: str, title: str, age: float | None, idx: int, source: str = "", summary: str = "") -> float:
     s = max(0, 10 - idx)
+    if source in BD_SOURCES or BD_RE.search(f"{title} {summary}"):
+        s += BD_BOOST
     s += max(0, 30 - (age if age is not None else 24) / 2)
     low = title.lower()
     s += sum(4 for k in KEYWORDS[category] if k in low)
@@ -165,6 +215,8 @@ def collect() -> list[dict]:
                         pool.append((pub(source), title.lower()))
                     if JUNK_RE.search(title):
                         continue
+                    if not relevant(category, source, title, summary):
+                        continue
                     if category == "Business":
                         blob = f"{title} {summary}".lower()
                         if not any(w in blob for w in BUSINESS_REQUIRED):
@@ -183,7 +235,7 @@ def collect() -> list[dict]:
                         "url": link,
                         "published": e.get("published") or e.get("updated") or "",
                         "summary": summary,
-                        "score": score(category, title, age, idx),
+                        "score": score(category, title, age, idx, source, summary),
                     })
             except Exception as exc:
                 print(f"[WARN] Feed failed {source}: {exc}")
