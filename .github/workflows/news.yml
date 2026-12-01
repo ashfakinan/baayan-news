@@ -52,12 +52,15 @@ jobs:
           git pull --rebase
           git push
 
+      - name: Wait for raw GitHub URLs to go live
+        run: sleep 30
+
       - name: Post to Facebook and Instagram
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
-          POSTS_PER_RUN: "2"
+          POSTS_PER_RUN: "1"
         run: python poster.py
 
       - name: Commit posted state
