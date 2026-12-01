@@ -1,79 +1,7 @@
 {
-  "generated_at": "2026-12-01T14:22:15.383725+00:00",
+  "generated_at": "2026-12-01T15:45:25.063186+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "c79375125d",
-      "category": "Tech",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas",
-      "title_en": "Almost every great Black Friday deal is still available",
-      "status": "নিশ্চিত",
-      "provider": "groq",
-      "created_at": "2026-11-29T16:25:06.640540+00:00",
-      "headline": "ব্ল্যাক ফ্রাইডে ডিল এখনও উপলব্ধ, সাইবার সোমবারের জন্য প্রস্তুত",
-      "bullets": [
-        "ব্ল্যাক ফ্রাইডে শেষ হলেও ডিলগুলো এখনও আছে",
-        "সাইবার সোমবারের জন্য নতুন ছাড় সংগ্রহ করা হচ্ছে",
-        "আপডেটেড ডিল তালিকার জন্য সর্বশেষ গাইড দেখুন"
-      ],
-      "details": "ব্ল্যাক ফ্রাইডে শেষ হলেও, একই বেশিরভাগ ডিল এখনও উপলব্ধ। আমরা আগামীকাল সাইবার সোমবারের জন্য পছন্দের ছাড়গুলো সংগ্রহ করছি। আপডেটেড ডিল তালিকার জন্য সর্বশেষ গাইডটি দেখুন।",
-      "relevance": "এই খবরের বিষয়বস্তু মূলত যুক্তরাষ্ট্রের ব্ল্যাক ফ্রাইডে ছাড়ের তথ্য, যা বাংলাদেশের তরুণ ব্যবহারকারীদের জন্য সরাসরি প্রযোজ্য নয়।"
-    },
-    {
-      "id": "38a03632ce",
-      "category": "Sports",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/motorsport/articles/c32l5x5wnx2qo?at_medium=RSS&at_campaign=rss",
-      "title_en": "Retiring MotoGP champion Marquez second in final race",
-      "status": "নিশ্চিত",
-      "provider": "groq",
-      "created_at": "2026-11-29T16:25:12.597041+00:00",
-      "headline": "প্রস্থানের পথে মারকেজ ভ্যালেন্সিয়া গ্র্যান্ড প্রি-তে দ্বিতীয় স্থান",
-      "bullets": [
-        "মারকেজ অবসর গ্রহণের পর শেষ রেসে দ্বিতীয় স্থান",
-        "রাউল ফার্নান্দেজ প্রথমে জয়ী",
-        "রেসটি ভ্যালেন্সিয়া গ্র্যান্ড প্রি, সিজনের শেষ রেস"
-      ],
-      "details": "প্রস্থানের পথে থাকা MotoGP চ্যাম্পিয়ন মারকেজ শেষ রেসে দ্বিতীয় স্থান অর্জন করেন। তিনি স্প্যানিশ সহকর্মী রাউল ফার্নান্দেজের পিছনে শেষ রেসে শেষ করেন। রেসটি ভ্যালেন্সিয়া গ্র্যান্ড প্রি, যা সিজনের শেষ রেস।",
-      "relevance": ""
-    },
-    {
-      "id": "b82b09f729",
-      "category": "Sports",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/videos/c670280ryzdjo?at_medium=RSS&at_campaign=rss",
-      "title_en": "Scotland well beaten by Argentina in Nations Championship",
-      "status": "নিশ্চিত",
-      "provider": "groq",
-      "created_at": "2026-11-29T16:26:47.073240+00:00",
-      "headline": "আর্জেন্টিনার বিরুদ্ধে স্কটল্যান্ডের হার, নেশনস চ্যাম্পিয়নশিপে",
-      "bullets": [
-        "স্কটল্যান্ডের দল আর্জেন্টিনার কাছে পরাজিত হয়েছে।",
-        "ম্যাচটি নেশনস চ্যাম্পিয়নশিপের অংশ।",
-        "হাইলাইট ভিডিওতে দেখা যাবে।"
-      ],
-      "details": "স্কটল্যান্ডের দল নেশনস চ্যাম্পিয়নশিপে আর্জেন্টিনার বিরুদ্ধে খেলেছে এবং পরাজিত হয়েছে। ম্যাচের হাইলাইট ভিডিওটি উপলব্ধ।",
-      "relevance": "বাংলাদেশের দর্শকরা এই আন্তর্জাতিক ম্যাচের হাইলাইট দেখতে পারেন।"
-    },
-    {
-      "id": "cc89761acf",
-      "category": "AI",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-      "title_en": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-      "status": "নিশ্চিত",
-      "provider": "gemini",
-      "created_at": "2026-11-29T22:38:08.195917+00:00",
-      "headline": "চোখ ও ত্বকের জন্য স্মার্ট প্রযুক্তি নিয়ে কাজ করছে দুটি startup",
-      "bullets": [
-        "ওয়্যারেবল প্রযুক্তির নতুন ধাপ নিয়ে কাজ করছে দুটি startup।",
-        "এতে স্মার্ট কন্টাক্ট লেন্স ও স্মার্ট ব্যান্ডেজের বিষয়টি রয়েছে।",
-        "ইলেকট্রনিক্স সরাসরি মানুষের চোখ ও ত্বকে নিয়ে আসার চেষ্টা চলছে।"
-      ],
-      "details": "TechCrunch-এর তথ্য অনুযায়ী, দুটি startup ওয়্যারেবল প্রযুক্তির পরবর্তী ধাপ নিয়ে কাজ করছে। স্মার্ট কন্টাক্ট লেন্স থেকে শুরু করে স্মার্ট ব্যান্ডেজের মাধ্যমে প্রযুক্তি মানুষের শরীরের আরও কাছাকাছি আসছে। এসব উদ্যোগের মাধ্যমে ইলেকট্রনিক্সকে সরাসরি মানুষের চোখ ও ত্বকের ওপর নিয়ে আসার বিষয়টি খতিয়ে দেখা হচ্ছে।",
-      "relevance": ""
-    },
     {
       "id": "5e8e56494b",
       "category": "AI",
@@ -1173,6 +1101,74 @@
       "what": "Tohura Khatun দু'গোল করে Bangladesh women's team-কে 5-১ স্কোরে Singapore-কে হারিয়েছে। সব গোল প্রথমার্ধে (১৪, ২৬, ৩০, ৩৩, ৩৫ মিনিটে) হয়েছে, দ্বিতীয়ার্ধে কোনো গোল হয়নি।",
       "why": "এই জয় দলকে FIFA র‍্যাঙ্কিং-এ ৪১ পয়েন্টের পার্থক্য থাকা সত্ত্বেও আত্মবিশ্বাস বাড়াবে এবং ৫ ডিসেম্বরের দ্বিতীয় ফ্রেন্ডলি ম্যাচের জন্য প্রস্তুতি শক্তিশালী করবে।",
       "action": "Bangladesh Football Federation-এর সোশ্যাল মিডিয়া চ্যানেলে পরবর্তী ম্যাচের সময়সূচি দেখুন এবং #BangladeshWomenFootball ব্যবহার করে সমর্থন জানান।"
+    },
+    {
+      "id": "17b0270f7c",
+      "category": "AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+      "title_en": "Valve cancels indie game showcase amid a deluge of AI slop",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-01T15:44:55.967125+00:00",
+      "headline": "Valve ফেব্রুয়ারি ২০২৭‑এ Steam Next Fest বাতিল, AI গেমের ডেমো দ্বিগুণ",
+      "card_text": "AI‑সৃষ্ট গেমের বন্যা ডেমোর সংখ্যা ৪,৩০০ থেকে ৮,০০০‑এ বাড়িয়ে দিল, ফলে ডেভেলপারদের রিলিজে বিলম্ব হচ্ছে।",
+      "what": "Valve ফেব্রুয়ারি ২০২৭‑এ নির্ধারিত Steam Next Fest বাতিল করেছে, কারণ গেম জমা ও AI‑সৃষ্ট কন্টেন্টের বিশাল বৃদ্ধি। অক্টোবরের Steam‑এ প্রকাশিত গেমের প্রায় অর্ধেকই AI‑উৎপাদিত, আর ডেমোর সংখ্যা জুন ২০২৬‑এর ৪,৩০০ থেকে অক্টোবর‑এ ৮,০০০‑এ দ্বিগুণ হয়েছে।",
+      "why": "ইন্ডি ডেভেলপারদের জন্য এই ইভেন্টে লঞ্চের সুযোগ কমে যায়, ফলে পরিকল্পনা বিলম্বিত হতে পারে। গেমাররা এখন AI‑গেমের ভিড়ের মধ্যে সত্যিকারের নতুন টাইটেল খুঁজে পেতে কঠিন হবে। যদি আপনার Steam‑এ ডেমো বা গেম প্রকাশের পরিকল্পনা থাকে, তবে Valve‑এর পরবর্তী আপডেট ও নতুন রিভিউ প্রক্রিয়া নজরে রাখুন।",
+      "action": "Steam Direct-এ আপনার গেমের আবেদন এখনই জমা দিন, এবং Valve‑এর রিভিউ উন্নয়ন সম্পর্কে অফিসিয়াল ব্লগে আপডেট অনুসরণ করুন। গেমার হলে, Steam‑এর ব্যক্তিগতকৃত রিকমেন্ডেশন ও এক্সপ্লোরেশন টুল ব্যবহার করে নতুন টাইটেল খুঁজে নিন।"
+    },
+    {
+      "id": "9ace7d9340",
+      "category": "Tech",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+      "title_en": "Apple launches its first (RED) products in three years",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-01T15:45:12.223888+00:00",
+      "headline": "Apple Watch Series 12 (RED) মুক্তি পেল, দাম অপরিবর্তিত",
+      "card_text": "নতুন (RED) সংস্করণে লাল রঙের বিশেষ এনগ্রেভিং, দাম অপরিবর্তিত।",
+      "what": "Apple তিন বছরের বিরতির পর Apple Watch Series 12 (RED) প্রকাশ করেছে। (RED) সংস্করণে প্রাকৃতিক টাইটানিয়াম কেসে লাল এনগ্রেভিং এবং কাস্টম (RED) স্পোর্ট ব্যান্ড রয়েছে।",
+      "why": "দাম অপরিবর্তিত থাকায় যেকোনো Apple Watch ক্রেতা সহজে (RED) সংস্করণে পরিবর্তন করতে পারেন, এবং ক্রয়ের একটি অংশ HIV/AIDS প্রতিরোধে দান হয়।",
+      "action": "Apple Watch Series 12 (RED) কিনতে চাইলে Apple Store অথবা অনলাইন স্টোরে দেখুন।"
+    },
+    {
+      "id": "a6b657e6c8",
+      "category": "Business",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/news/remittances-hit-three-month-high-november-4337696",
+      "title_en": "Remittances hit three-month high in November",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-01T15:45:16.126046+00:00",
+      "headline": "নভেম্বরে রেমিট্যান্স $২.৯৪ বিলিয়ন, তিন মাসের সর্বোচ্চ",
+      "card_text": "এখনও $৩ বিলিয়নের লক্ষ্যে পৌঁছায়নি। মধ্যপ্রাচ্যের যুদ্ধের ফলে প্রবাসীদের আয় কমছে।",
+      "what": "নভেম্বরে বাংলাদেশে রেমিট্যান্স প্রবাহ $২.৯৪ বিলিয়ন হয়েছে, যা তিন মাসের সর্বোচ্চ। গত বছরের একই মাসের তুলনায় মাত্র ১.৮ শতাংশ বেড়েছে।",
+      "why": "রেমিট্যান্স কমে গেলে দেশে ডলারের চাহিদা মেটানো কঠিন হয়ে পড়ে। ফলে ইমপোর্ট বা জরুরি পণ্য কেনায় বাধা আসতে পারে, যা সরাসরি দাম ও বাজারকে প্রভাবিত করে।",
+      "action": "ব্যাংকে ডলারের বর্তমান রেট (১২৫.৯৫ টাকা) দেখে নিন।"
+    },
+    {
+      "id": "2650ec420a",
+      "category": "Sports",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/football/news/wilcox-leaves-uniteds-leadership-comes-under-fire-4337766",
+      "title_en": "Wilcox leaves as United's leadership comes under fire",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-01T15:45:25.063159+00:00",
+      "headline": "Manchester United-এর ১৯তম স্থান, নতুন ম্যানেজারের ৪-০ হার, Wilcox চলে গেলেন",
+      "card_text": "৫০ বছরের বেশি পরে United-র relegation-এর আশঙ্কা। নতুন ম্যানেজার Pochettino-র প্রথম দুই ম্যাচেই ৪-০ হার।",
+      "what": "Jason Wilcox Manchester United-এর director of football পদ থেকে সরে গেছেন। ক্লাবটি Premier League-এ ১৯তম অবস্থানে আছে এবং শেষ ১০ ম্যাচে কোনো জয় পায়নি। নতুন ম্যানেজার Mauricio Pochettino-র প্রথম দুই ম্যাচেই ৪-০ গোলে হার খেয়েছে United।",
+      "why": "এই ক্লাবটি ৫০ বছরের বেশি পরে প্রথমবার relegation-এর (শেষ পদ থেকে ঝরে পড়া) ঝুঁকিতে পড়েছে। এতদিন শীর্ষ দল হিসেবে পরিচিত United-র এমন অবস্থা ফুটবল ফ্যানদের জন্য বড় খবর।",
+      "action": ""
     }
   ]
 }
