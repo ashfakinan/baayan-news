@@ -1,118 +1,142 @@
 {
-  "collected_at": "2026-11-30T21:09:13.280641+00:00",
-  "count": 8,
+  "collected_at": "2026-12-01T06:10:49.038167+00:00",
+  "count": 9,
   "items": [
     {
-      "id": "8aca65860e",
+      "id": "35b6939132",
       "category": "AI",
       "source": "Google AI",
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "published": "Mon, 30 Nov 2026 17:00:00 +0000",
-      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-      "score": 45.9236524494489,
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "published": "Mon, 30 Nov 2026 15:00:00 +0000",
+      "summary": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "score": 47.41149193389548,
       "sources": [
         "Google AI"
       ],
-      "sources_count": 1
+      "sources_count": 1,
+      "text": "We're rolling out a new model training control for Search Services History. We’re introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search, Maps, and Shopping) used to train generative AI models. This new setting will be rolling out globally over the coming months. To review and manage your settings, visit your Search Services History page."
     },
     {
-      "id": "3eadcaf1ef",
+      "id": "abd4926eaf",
+      "category": "AI",
+      "source": "The Verge",
+      "title": "The College Board says SAT test taker data was breached with help from AI",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+      "published": "2026-11-30T15:32:52-05:00",
+      "summary": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used \"sophisticated AI tools\" to access systems used to […]",
+      "score": 46.1853103206555,
+      "sources": [
+        "The Verge"
+      ],
+      "sources_count": 1,
+      "text": "The College Board says it suffered a data breach that exposed the names and email addresses belonging to students and professionals connected to its SAT and Advanced Placement tests, as reported earlier by NPR. In a blog post, the College Board says the attacker may have used “sophisticated AI tools” to access systems used to create accounts and apply for financial aid. The College Board says SAT test taker data was breached with help from AI A hacker may have accessed College Board’s systems with ‘sophisticated AI tools.’ A hacker may have accessed College Board’s systems with ‘sophisticated AI tools.’ “We have no evidence of improper access to our repository of test scores and content,” the College Board says, adding that the attacker may have submitted password reset requests “in some cases.” The College Board tells NPR that the incident “has the markings of being facilitated by ARTEX,” an open-source AI platform that’s becoming a popular tool for carrying out cyberattacks. Microsoft and Amazon have issued warnings about Artex, while the FBI recently said the tool enables hackers to carry out attacks faster, “with some intrusions progressing from initial targeting to privileged access in under three hours.” Advancements in AI have left the cybersecurity world reeling, as companies race to identify and patch vulnerabilities that hackers could exploit using the technology. As reported by Reuters, many cybersecurity firms saw a 30 to 100 percent increase in incidents in October due to AI. The report adds that some firms are turning away customers as they contend with a flood of incidents. While it investigates the breach, the College Board has paused the ability to create new accounts and temporarily disabled accounts affected by the breach. It also suspended its CSS Profile (College Scholarship Service), which students use to apply for financial aid. Existing users will have to create a new password to sign back in. Most Popular - The best deals and discounts to grab before Cyber Monday ends - GTA VI just got a gigantic update with all kinds of fixes - Inside the Amazon warehouse where 4,000 robots are stress-testing your Eeros - My Frame TV died on Black Friday, so I bought a Hisense instead - The Verge Launches New Site Features Aimed at Deepening Audience Engagement and Announces New Editorial Newsletters"
+    },
+    {
+      "id": "d65e012765",
       "category": "AI",
       "source": "TechCrunch",
-      "title": "OpenAI’s latest model cracked a historical mystery. That’s a warning for the future.",
-      "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
-      "published": "Mon, 30 Nov 2026 20:09:28 +0000",
-      "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
-      "score": 43.50250004251798,
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "published": "Mon, 30 Nov 2026 13:47:50 +0000",
+      "summary": "AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.",
+      "score": 37.810045449468824,
       "sources": [
-        "TechCrunch"
+        "TechCrunch",
+        "The Verge"
       ],
-      "sources_count": 1
+      "sources_count": 2,
+      "text": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word documents, spreadsheets, and presentation tools. The apps are meant to let employees and AI agents work together on files in the cloud. AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools. They can apparently update information, leave comments, respond to feedback, and make tracked changes directly inside files. The agents also have their own cursor, allowing employees to see exactly where an AI agent is working in a file. Plus, each employee can bring their personalized context into a file, such as details about their projects, conversations, and past decisions. For example, a sales manager could ask an AI agent to update a paragraph in a presentation using customer feedback from an email sent the previous week. Quick can also spot new information that might affect work in progress, such as a colleague’s comment, a customer email, or breaking news, and suggest changes to the draft. Amazon’s foray into the productivity space comes as competition heats up, with AI companies looking to challenge Microsoft and Google’s long-standing dominance. In September, OpenAI introduced Space and Pages in ChatGPT, and Anthropic recently launched Docs and Slides to Claude. This isn’t Amazon’s first attempt to break into the office productivity market: Its earlier effort, WorkDocs, struggled to gain traction, and the company eventually shut it down. Quick was originally launched last year as Amazon Quick Suite and later got integrations for Microsoft Word, Excel, PowerPoint, and Outlook. Quick Docs will enter preview in December, followed by Quick Sheets and Quick Slides in January 2027. Pricing for AWS Quick starts at $20 per user, per month."
     },
     {
-      "id": "751a33812e",
+      "id": "509845b7ec",
       "category": "Tech",
       "source": "The Daily Star",
-      "title": "Digital security is an economic imperative",
-      "url": "https://www.thedailystar.net/news/technology/news/digital-security-economic-imperative-4336861",
-      "published": "Mon, 30 Nov 26 18:56:25 +0600",
-      "summary": "How much of our everyday economic activity could continue if the digital systems we increasingly take for granted were to fail or become compromised?",
-      "score": 79.89347976648145,
+      "title": "Perplexity lets AI agents search the web as it was in the past",
+      "url": "https://www.thedailystar.net/news/technology/news/perplexity-lets-ai-agents-search-the-web-it-was-the-past-4335826",
+      "published": "Sun, 29 Nov 26 16:50:08 +0600",
+      "summary": "Perplexity has launched Time Machine, a feature for its Search API and Context API that lets developers show AI agents the web as it looked on a chosen date, according to the company's announcement.",
+      "score": 63.32893473939763,
       "sources": [
         "The Daily Star"
       ],
-      "sources_count": 1
+      "sources_count": 1,
+      "text": "Perplexity lets AI agents search the web as it was in the past Perplexity has launched Time Machine, a feature for its Search API and Context API that lets developers show AI agents the web as it looked on a chosen date, according to the company's announcement. The aim is fairer testing, says Perplexity. If an agent is asked about a past event, such as an election, the live web already has articles reporting the result, so the agent can simply look it up. Time Machine stops that by limiting searches and page reading to stored copies captured at or before a cutoff date. Perplexity says it saves a timestamped copy each time it crawls a page. Developers add a \"snapshot_as_of\" setting to a request, with a cutoff up to 365 days back from the current day. The company says a page later updated with the outcome cannot rank for it. It suggests uses such as training agents, forecasting, finance backtests, and checking what a web page said on a given date. To show the effect, Perplexity trained an AI model, GLM-5.3 Flash, to forecast political events from 2026 listed on Polymarket. Before training, it scored 0.94 on held-out questions using the live web, but 0.77 with Time Machine. The market scored 0.79. After training with Time Machine, the company says the model's score rose to 0.80, above the market. Perplexity also compared Time Machine with Exa Snapshot, a rival service. It says Time Machine returned a publication date on 98.8% to 99.5% of pages, against 66.1% to 77.7% for Exa. On a random sample, an automated judge flagged 0.25% of Time Machine pages as showing content after the cutoff, against 1.10% for Exa. These results are Perplexity's own."
     },
     {
-      "id": "369c25fbb6",
+      "id": "d43ad22fd7",
       "category": "Tech",
       "source": "The Daily Star",
-      "title": "Changan launches locally made CS75 Pro, unveils electric Nevo Q05",
-      "url": "https://www.thedailystar.net/news/technology/news/changan-launches-locally-made-cs75-pro-unveils-electric-nevo-q05-4335886",
-      "published": "Sun, 29 Nov 26 17:44:52 +0600",
-      "summary": "Chinese automaker Changan has launched the CS75 Pro, a seven-seater sport utility vehicle (SUV) manufactured in Bangladesh, and unveiled its new EV, Nevo Q05.",
-      "score": 63.297229626741675,
+      "title": "UK ministry to make millions of payments despite cyberattack",
+      "url": "https://www.thedailystar.net/news/technology/news/uk-ministry-make-millions-payments-despite-cyberattack-4335946",
+      "published": "Sun, 29 Nov 26 19:04:37 +0600",
+      "summary": "The United Kingdom's Department for Work and Pensions (DWP) will continue making millions of benefit and pension payments despite a cyberattack that forced several of its online services offline.",
+      "score": 56.44962936944432,
       "sources": [
         "The Daily Star"
       ],
-      "sources_count": 1
+      "sources_count": 1,
+      "text": "UK ministry to make millions of payments despite cyberattack The United Kingdom's Department for Work and Pensions (DWP) will continue making millions of benefit and pension payments despite a cyberattack that forced several of its online services offline. Speaking to Sky News, UK Education Secretary Lucy Powell said the department processed about 2.5 million payments every working day and that payments would continue despite the disruption. The DWP confirmed on Saturday that it had detected an attempt to gain unauthorised access to its systems on Thursday night. Several services, including online portals for state pensions, Universal Credit and Personal Independence Payment (PIP), were taken offline as a precaution. The department said there was no evidence that personal information had been compromised. Powell said the government had established procedures for responding to cyberattacks, including taking affected systems offline to limit potential damage. She also warned that attacks targeting government departments could become more frequent."
     },
     {
-      "id": "56fc1d06f0",
+      "id": "e6d5767aec",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "title": "RangsX unveils electric two-wheeler brand RX",
+      "url": "https://www.thedailystar.net/news/technology/news/rangsx-unveils-electric-two-wheeler-brand-rx-4335881",
+      "published": "Sun, 29 Nov 26 17:39:16 +0600",
+      "summary": "RangsX, the electric mobility venture of Rangs Motors Limited, has introduced a new electric two-wheeler brand, RX.",
+      "score": 53.73837927367952,
+      "sources": [
+        "The Daily Star"
+      ],
+      "sources_count": 1,
+      "text": "RangsX unveils electric two-wheeler brand RX RangsX, the electric mobility venture of Rangs Motors Limited, has introduced a new electric two-wheeler brand, RX. The brand was unveiled at the Bangladesh Electric Vehicle and Mobility Exhibition (BEVMX) 2026 held at the International Convention City Bashundhara (ICCB) in Dhaka. RangsX has initially introduced three electric scooter models: the RX ES3, T60, and ZS. According to the company, the scooters feature lithium iron phosphate (LFP) batteries that can be removed for charging at different locations. Other features include 12-inch wheels and digital displays with Bangla-language support. Alongside its own RX range, RangsX showcased Tromox, an international electric motorcycle brand, at the exhibition. Its exhibition line-up also includes the Dongfeng EM26 electric delivery van and the EM27 14-seater electric microbus."
+    },
+    {
+      "id": "3f39717c4c",
       "category": "Business",
       "source": "The Daily Star",
-      "title": "Bangladesh faces South Asia’s worst food insecurity",
-      "url": "https://www.thedailystar.net/business/economy/news/bangladesh-faces-south-asias-worst-food-insecurity-4337121",
+      "title": "Can 1.25% cash rewards overcome Bangladesh’s investment barriers?",
+      "url": "https://www.thedailystar.net/business/economy/news/can-125-cash-rewards-overcome-bangladeshs-investment-barriers-4337116",
       "published": "Tue, 01 Dec 26 00:00:00 +0600",
-      "summary": "Bangladesh is facing the sharpest food security pressures in South Asia, with an estimated 18.1 million people expected to experience acute food insecurity during the September-December 2026 lean season, according to the World Bank.",
-      "score": 78.42328770991828,
+      "summary": "Experts welcome move, but say energy shortages, high costs and policy uncertainty remain the main hurdles",
+      "score": 79.9110967985789,
       "sources": [
         "The Daily Star"
       ],
-      "sources_count": 1
+      "sources_count": 1,
+      "text": "Can 1.25% cash rewards overcome Bangladesh’s investment barriers? The government’s new incentive scheme, offering a 1.25 percent reward to those who bring fresh foreign investment into Bangladesh, has opened a new avenue for tapping business networks at home and abroad. Experts and business leaders welcome the move to tap business networks at home and abroad, but several say money alone may not persuade investors unless longstanding barriers such as energy shortages, high operating costs and policy uncertainty are addressed. The initiative comes as Bangladesh seeks to attract more foreign capital. Bangladesh’s Net foreign direct investment (FDI) rose to $1.77 billion in 2025 from $1.27 billion in 2024, according to Bangladesh Bank data. Fresh equity investment, however, remained almost unchanged at $554 million, against $544 million a year earlier. Reinvested earnings reached $781.67 million, while intra-company loans climbed to $434.11 million from $103.80 million. HOW THE SCHEME WORKS Under the Foreign Direct Investment (FDI) Lead Generation Incentive Policy 2026, gazetted on November 25, Bangladeshi citizens, including non-resident Bangladeshis, and wholly Bangladeshi-owned companies can apply for the incentive. The investment they facilitate must be new equity worth at least $1 million or its equivalent in foreign currency. As per the policy, applicants must provide verifiable evidence of their role, such as communications with foreign investors, signed agreements or memorandums of understanding, and acknowledgement from the investor. They must not have had a business relationship with the investor or recipient organisation in the preceding two years, and are barred from entering a formal relationship with either for two years after applying. The incentive will be paid in two instalments. Half will be released after initial approval and the rest after the investment recipient has operated for one year, subject to prescribed conditions. Invest Bangladesh, the Bangladesh Bank, the Bangladesh Financial Intelligence Unit and the Office of the Registrar of Joint Stock Companies and Firms will screen and verify applications. Applicants must submit bank records confirming the inflow, including SWIFT documents and encashment certificates. Authorities will also examine the source of funds and compliance with anti-money laundering requirements. A national review committee, chaired by the finance minister or a designated representative, will oversee the scheme. An operational committee will scrutinise applications and verify documents. The policy also provides for an annual dashboard disclosing applications, approved incentives and investment mobilisation. THE CASE FOR THE INCENTIVE Nahian Rahman Rochi, member (investment development) of Invest Bangladesh, said the scheme is designed to speed up greenfield equity investment by drawing on the networks Bangladeshis have built abroad and at home. “For the first time, we have a mechanism to recognise and reward those who turn these relationships into tangible investments, unlocking the potential of a largely untapped network,” he said. He added that because the incentive is linked exclusively to realised investment, it could become one of the most cost-effective, high-return investment promotion initiatives for Bangladesh. Selim Raihan, executive director of the South Asian Network on Economic Modeling (SANEM), said, “The scheme could benefit individuals and organisations that use their business and trade networks to bring in foreign investment.” M Masrur Reaz, chairman and CEO of Policy Exchange Bangladesh, called the policy an encouraging step. He said it could help mobilise the diaspora to connect potential investors in their countries of residence with opportunities in Bangladesh. It could also motivate small and medium-sized investment consultancies and professionals overseas to facilitate investor outreach, he added. THE BARRIERS REWARDS CANNOT REMOVE According to SANEM’s Selim, fi"
     },
     {
-      "id": "3b2f330b3b",
+      "id": "a6c3c4fdd3",
       "category": "Business",
       "source": "The Daily Star",
-      "title": "Ctg port urges stakeholders to ensure 24-hour operations",
-      "url": "https://www.thedailystar.net/business/economy/news/ctg-port-urges-stakeholders-ensure-24-hour-operations-4337131",
-      "published": "Tue, 01 Dec 26 00:00:00 +0600",
-      "summary": "Chattogram port and customs authorities have urged the stakeholders, including clearing and forwarding agents, banks, shipping agents and other port users, to coordinate their round-the-clock operations to speed up cargo delivery and ease congestion.",
-      "score": 77.42328764375713,
+      "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+      "url": "https://www.thedailystar.net/business/news/nvidia-puts-new-compliance-chief-under-ceo-huang-raising-governance-concerns-4337431",
+      "published": "Tue, 01 Dec 26 11:50:46 +0600",
+      "summary": "Nvidia said all three new roles — a chief compliance officer, a chief security officer and a vice president of global intelligence/national security — will report to CEO Huang",
+      "score": 79.83415246291293,
       "sources": [
         "The Daily Star"
       ],
-      "sources_count": 1
+      "sources_count": 1,
+      "text": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns Nvidia's new compliance chief will report to CEO Jensen Huang and the board, it said on Monday, updating a prior plan to route the role through a committee and fueling governance concerns ahead of this week's congressional hearings. The move is part of the company's push to keep a close eye on its global AI chip exports through tracking technology and new security roles, following pressure from US lawmakers over whether its top processors are reaching China, Washington's chief AI rival. Nvidia said all three new roles — a chief compliance officer, a chief security officer and a vice president of global intelligence/national security — will report to CEO Huang. The company did not respond to a request for comment seeking clarity on its decision to have all of them report to Huang, who is preparing to face congressional hearings after his turbulent departure and return. Experts have already criticized the board for bringing back Huang under pressure from President Donald Trump, even before an independent panel completes its investigation into reports that foreign intelligence targeted him. Nvidia's board is not planning sweeping changes \"at this time,\" a person familiar with the matter told Reuters on Monday. Some analysts have said Huang's return could prompt changes at the company, which is central to the AI boom. \"It is perfectly normal for a compliance officer to report to both the CEO and the board. The critical question is which reporting line carries the authority to hire, fire and determine compensation,\" said Adrian Balfour, founder and chairman of advisory firm Envorso. \"Support from the administration does not diminish the need for strong governance and effective controls. If anything, it raises the bar. A company perceived as politically protected must demonstrate that its safeguards would hold even in the absence of that protection.\" Huang's affair with suspected Chinese spy Alice Huang, as well as reports of billions of dollars in Nvidia chip sales to a Singapore-based company where she was an executive, have put Nvidia's chip exports under close scrutiny. Huang, who also had extramarital affairs with two Nvidia employees, has said there is no evidence of chip diversion. \"Protecting US national security and advancing US technological leadership are core priorities for NVIDIA,\" the CEO said in a statement on Monday. \"We are expanding our compliance programs and safeguards while working with Congress and the Administration to protect American technology and sustain America's ability to compete and lead.\" The 63-year-old CEO is set to field questions in a closed-door interview on Tuesday from three US House committees overseeing foreign affairs, intelligence and US-China relations. It will be Huang's first appearance on Capitol Hill since he and his company were engulfed in the scandal. Huang's interview with congressional committees will be under oath, a US House Foreign Affairs Committee spokesperson said on Monday, underscoring the importance of the interview amid growing scrutiny of Nvidia's ties to China. The Nvidia CEO is not expected to appear at public events during the company's GTC developer conference in Washington this week, a person familiar with the matter told Reuters. Nvidia's expansion of its export control follows a series of US restrictions to prevent high-end semiconductors from reaching restricted countries through third-party intermediaries or unauthorized cloud services. The company said AI cloud providers outside the US that rent out its chips must use \"Fleet Intelligence\", its software that verifies where each chip is and that it is genuine to ensure that export officials can audit them. The system tracks more than 100,000 Nvidia AI chips deployed across data centers, it said. The company said it was evaluating external candidates for the compliance chief role. Earlier this month, Nvidia formed a board-level committe"
     },
     {
-      "id": "471ebc40d4",
+      "id": "232f55e42f",
       "category": "Sports",
       "source": "The Daily Star",
-      "title": "'Last chance to impress': Proteas turn to Bangladesh ODIs for World Cup auditions",
-      "url": "https://www.thedailystar.net/sports/cricket/news/last-chance-impress-proteas-turn-bangladesh-odis-world-cup-auditions-4336971",
-      "published": "Mon, 30 Nov 26 20:39:40 +0600",
-      "summary": "South Africa begin a three-match home one-day international series against Bangladesh in KuGumpo City, formerly East London, on Tuesday with several players auditioning for places in the squad for next year’s World Cup.",
-      "score": 80.75372033682135,
+      "title": "Missing pieces mismatch World Cup blueprint",
+      "url": "https://www.thedailystar.net/sports/cricket/news/missing-pieces-mismatch-world-cup-blueprint-4337421",
+      "published": "Tue, 01 Dec 26 11:34:20 +0600",
+      "summary": "With less than a year to go before the 2027 ODI World Cup, Bangladesh are still searching for the pieces of a team they can trust.",
+      "score": 83.69681112494733,
       "sources": [
         "The Daily Star"
       ],
-      "sources_count": 1
-    },
-    {
-      "id": "9ce2db19ae",
-      "category": "Sports",
-      "source": "The Daily Star",
-      "title": "Bangladesh ready for ‘big game’ against Singapore, says Mare",
-      "url": "https://www.thedailystar.net/sports/football/news/bangladesh-ready-big-game-against-singapore-says-mare-4336956",
-      "published": "Mon, 30 Nov 26 20:31:45 +0600",
-      "summary": "Speaking ahead of the match, Mare expressed confidence in his players but also acknowledged the quality of the Singapore side, who have several footballers playing in Japan, the United States and Australia.",
-      "score": 77.68774816284576,
-      "sources": [
-        "The Daily Star"
-      ],
-      "sources_count": 1
+      "sources_count": 1,
+      "text": "Missing pieces mismatch World Cup blueprint With less than a year to go before the 2027 ODI World Cup, Bangladesh are still searching for the pieces of a team they can trust. Four months after appointing Litton Das as full-time ODI captain, the Bangladesh Cricket Board (BCB) have yet to see him lead the side in a match. The bigger concern, however, is that the Tigers remain short of settled combinations, specialist roles and a clear direction. The three-match series against South Africa, starting today at Buffalo Park in East London, offers a timely test of their World Cup readiness. It could also expose just how much remains unfinished. Beyond this series, Bangladesh have few confirmed ODI assignments. Discussions have been ongoing about bilateral or tri-nation series before the Asia Cup, which will also be played in the ODI format. With the FTP schedule for the next cycle yet to be finalised, a series against India, one against Pakistan or a tri-nation tournament remain possibilities, alongside the Asia Cup, for the Tigers to fine-tune their plans. But uncertainty over the schedule is only part of the problem. Bangladesh's revolving-door approach to team selection has done little to establish continuity. The Tigers won four consecutive ODI series, all at home, but have failed to reproduce that form away, losing consecutively in Zimbabwe and the UAE tri-series. “We have played well in home conditions but away from home, the pattern of cricket we are playing, things are not happening for us…as in we have not been able to cope with other teams. There is about a year’s time [less than a year] but we have very little game time,” Litton said at Monday's press conference. The captain remains hopeful that the players can be developed into a cohesive unit before the tournament. But the gaps in Bangladesh's squad are not going to disappear through optimism alone. Continuity remains a major concern, and the team's composition is still some way from resembling a settled World Cup side. If South African conditions are to offer a useful indication of what awaits next year, the series will expose some familiar shortcomings. Bangladesh still lack a genuine pace-bowling all-rounder, a crucial profile for a World Cup hosted by South Africa, Zimbabwe and Namibia. The No. 7 position is another unresolved issue. Mosaddek Hossain, Shamim Hossain and Jaker Ali Anik have all moved in and out of the squad without the role being firmly secured. Litton himself has been pushed into a makeshift No. 5 position amid the shortage of middle-order batters capable of countering spin. Now, Bangladesh are also looking to reshape their opening combination for this series. The shortage of all-rounders has consequences beyond batting depth, particularly for the spin department. Saif Hassan and Mosaddek, both left out of this series, had recently contributed with the ball. Rishad Hossain, meanwhile, faces another opportunity to establish himself in ODIs. “Even when Miraz was captain, there was a problem with the sixth bowler option. Other teams have many all-rounders and I have previously said that we have a shortage of all-rounders. We have to do our best with the limited options we have,” Litton concluded. Having already lost an ODI series to Zimbabwe, Bangladesh have little room for another backward step. The problem is not simply finding players who can deliver individual performances, but identifying a combination that can withstand the demands of a World Cup and giving it enough time together."
     }
   ]
 }
