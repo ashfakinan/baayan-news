@@ -3,3 +3,4 @@ rapidfuzz==3.10.1
 requests==2.32.3
 playwright==1.49.1
 trafilatura==1.12.2
+google-cloud-firestore==2.19.0
