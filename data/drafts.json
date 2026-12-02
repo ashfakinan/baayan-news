@@ -1,99 +1,7 @@
 {
-  "generated_at": "2026-12-02T18:20:27.753136+00:00",
+  "generated_at": "2026-12-02T22:18:19.495322+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "2f8627ee00",
-      "category": "Business",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/business/news/emerging-markets-will-overtake-developed-economies-2034-report-says-4336681",
-      "title_en": "Emerging markets will overtake developed economies by 2034, report says",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "groq",
-      "created_at": "2026-11-30T12:29:27.773292+00:00",
-      "headline": "উদীয়মান বাজার ২০৩৪ সালে উন্নত অর্থনীতিকে ছাড়িয়ে যাবে, শেয়ার ৫৩%",
-      "bullets": [
-        "উদীয়মান অর্থনীতির বিশ্বে অংশ ৩৯% থেকে ৫৩% বাড়বে।",
-        "শেয়ার বাড়লে ২০৩৪ সালে উন্নত অর্থনীতিকে ছাড়িয়ে যাবে।",
-        "এটি বিশ্ব অর্থনীতির গঠন পরিবর্তন নির্দেশ করে।"
-      ],
-      "hook": "উদীয়মান বাজারের শেয়ার বাড়লে আমাদের জীবনে কী পরিবর্তন?",
-      "answers": [
-        "এটি একটি প্রতিবেদন যা বলে ২০৩৪ সালে উদীয়মান অর্থনীতির বিশ্বে অংশ ৩৯% থেকে ৫৩% বাড়বে।",
-        "প্রতিবেদন আপনার আয়, চাকরি বা দামের উপর সরাসরি প্রভাব বলে না, তাই এখনো লাভ-ক্ষতি জানানো হয়নি।",
-        "প্রতিবেদন অনুযায়ী ২০৩৪ পর্যন্ত এই শেয়ার বৃদ্ধি ঘটবে; অন্য কোনো পদক্ষেপ বা সময়সূচি এখনো জানানো হয়নি।"
-      ]
-    },
-    {
-      "id": "c10bc1e845",
-      "category": "Sports",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/sports/cricket/news/2022-revisited-how-shakibs-change-heart-changed-bangladeshs-south-africa-story-4336761",
-      "title_en": "2022 revisited: How Shakib's change of heart changed Bangladesh's South Africa story",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "groq",
-      "created_at": "2026-11-30T12:29:30.959621+00:00",
-      "headline": "শাকিবের সিদ্ধান্তে বাংলাদেশ ২-১ জিতে দক্ষিণ আফ্রিকায় প্রথম ODI সিরিজ জয়",
-      "bullets": [
-        "বাংলাদেশ ২-১ স্কোরে দক্ষিণ আফ্রিকায় সিরিজ জিতেছে।",
-        "এটি দক্ষিণ আফ্রিকায় বাংলাদেশ প্রথম দ্বিপাক্ষিক ODI সিরিজ জয়।",
-        "শাকিবের পরিবর্তিত মনোভাব ফলাফলে ভূমিকা রাখে।"
-      ],
-      "hook": "শাকিবের সিদ্ধান্ত কীভাবে জয়ের পথে নিয়ে গেল?",
-      "answers": [
-        "বাংলাদেশ দক্ষিণ আফ্রিকায় ২-১ স্কোরে সিরিজ জিতে প্রথম দ্বিপাক্ষিক ODI সিরিজ জয় অর্জন করেছে।",
-        "কঠিন শর্তে এবং শক্তিশালী প্রতিপক্ষের বিরুদ্ধে প্রথম জয় হওয়ায় এটি টিমের জন্য গুরুত্বপূর্ণ।",
-        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
-      ]
-    },
-    {
-      "id": "996cd7272e",
-      "category": "Sports",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/sports/cricket/news/jansen-retires-ipl-prioritise-mental-health-4336816",
-      "title_en": "Jansen retires from IPL to prioritise mental health",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "groq",
-      "created_at": "2026-11-30T12:29:33.394582+00:00",
-      "headline": "Jansen-কে ২৬ বছর বয়সে IPL থেকে অবসর নিলেন, Punjab Kings ২০২৭-এ রাখবে",
-      "bullets": [
-        "Jansen-কে IPL থেকে অবসর নিলেন।",
-        "Punjab Kings ২০২৭-এ রাখবে, ২০২৫-এ $830,000 দিয়ে কিনেছিল।",
-        "মানসিক স্বাস্থ্যকে অগ্রাধিকার দিয়ে খেলোয়াড়ের সিদ্ধান্ত।"
-      ],
-      "hook": "কেন Jansen-কে IPL থেকে অবসর নিতে হলো?",
-      "answers": [
-        "Jansen-কে ২৬ বছর বয়সে IPL থেকে অবসর নিলেন।",
-        "মানসিক স্বাস্থ্যকে অগ্রাধিকার দেওয়ার কারণে এই সিদ্ধান্ত গুরুত্বপূর্ণ।",
-        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
-      ]
-    },
-    {
-      "id": "bb071eb360",
-      "category": "Tech",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/technology/news/bangladeshi-student-attends-github-universe-2026-through-campus-experts-programme-4336711",
-      "title_en": "Bangladeshi student attends GitHub Universe 2026 through Campus Experts programme",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "openrouter",
-      "created_at": "2026-11-30T12:38:38.229154+00:00",
-      "headline": "বাংলাদেশি শিক্ষার্থী Campus Experts-এ GitHub Universe 2026-এ গেলেন",
-      "bullets": [
-        "Campus Experts মানে শিক্ষার্থীদের GitHub কর্মসূচি।",
-        "GitHub Universe 2026 হলো GitHub-এর বার্ষিক developer event।",
-        "কর্মসূচিতে যোগ দেওয়ার নিয়ম খবরে জানানো হয়নি।"
-      ],
-      "hook": "বাংলাদেশি শিক্ষার্থী GitHub-এর সদর দপ্তরে গেলেন কীভাবে?",
-      "answers": [
-        "GitHub-এর Campus Experts কর্মসূচায় এক বাংলাদেশি শিক্ষার্থী GitHub Universe 2026-এ গেছেন।",
-        "খবরে এতে শিক্ষার্থীদের কোনো সরাসরি লাভ-ক্ষতির কথা বলা হয়নি।",
-        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
-      ]
-    },
     {
       "id": "cff2bf11f4",
       "category": "Business",
@@ -1111,6 +1019,74 @@
       "what": "ICC Women’s Champions Trophy 2027-এ ৬টি শীর্ষ দল খেলবে। টুর্নামেন্ট ১৪-২৮ ফেব্রুয়ারি ২০২৭ পর্যন্ত চলবে, মোট ১৬ ম্যাচ, ২টি স্টেডিয়াম – ব্রাবোর্নে ও ভাদোড়ায়। বাংলাদেশ এই টুর্নামেন্টে খেলবে না।",
       "why": "বিশ্ব র‍্যাঙ্কিং অনুযায়ী টুর্নামেন্টের দলগুলো বাছাই করা হয়েছে। বাংলাদেশ ১০ম র‍্যাঙ্কে থাকলেও যোগ্যতা পায়নি। ভবিষ্যতে বাংলাদেশকে এগিয়ে নিতে এমন ইভেন্টে খেলার সুযোগ বাড়ানো দরকার।",
       "action": "ICC ওয়েবসাইট বা অ্যাপে টুর্নামেন্টের স্কোর ও লাইভ আপডেট ফলো করুন, অথবা মুম্বাই ও ভাদোড়ার স্টেডিয়ামে ম্যাচ দেখার পরিকল্পনা করুন।"
+    },
+    {
+      "id": "1386aadd75",
+      "category": "AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "title_en": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-02T22:17:10.034768+00:00",
+      "headline": "Google Gemini 4 Live ত্রিগুণ দ্রুত, প্রোঅ্যাকটিভ ভিডিও ফিচার চালু",
+      "card_text": "ডেভেলপাররা লাইভ ক্যামেরা বিশ্লেষণ করে রিয়েল‑টাইম সহায়তা তৈরি করতে পারবে।",
+      "what": "Google Gemini 4 Live চালু করেছে, যা পূর্বের মডেলের তুলনায় ৩ গুণ দ্রুত এবং অনুবাদ অপেক্ষা সময় ৩ সেকেন্ডের বেশি থেকে ২ সেকেন্ডে কমিয়ে দিয়েছে। প্রোঅ্যাকটিভ ভিডিও ফিচার AI‑কে লাইভ ক্যামেরা ফিড বিশ্লেষণ করে পরিবর্তন হলে সতর্ক করে। Gemini অ্যাপে ২,০০০‑এর বেশি প্রি‑সেট ভয়েস এবং বিভিন্ন দেশীয় উচ্চারণ উপলব্ধ।",
+      "why": "শিক্ষার্থী ও ফ্রিল্যান্সাররা রিয়েল‑টাইম সহায়ক অ্যাপ, স্বয়ংক্রিয় অনুবাদ বা দৃষ্টিশক্তি সীমিত ব্যবহারকারীর জন্য সহায়তা তৈরি করতে পারবে, ফলে কাজের দক্ষতা বাড়বে এবং নতুন সেবা তৈরি করা সহজ হবে। ব্যবহার করতে Google অ্যাকাউন্ট, Gemini অ্যাপ বা AI Studio‑এর API কী দরকার।",
+      "action": "Gemini অ্যাপ ডাউনলোড করে Gemini 4 Live সক্রিয় করুন, অথবা AI Studio‑তে API কী নিয়ে প্রোঅ্যাকটিভ ভিডিও ফিচার দিয়ে ছোট প্রকল্পে পরীক্ষা করুন।"
+    },
+    {
+      "id": "4dbdfaaab6",
+      "category": "AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "title_en": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 6,
+      "created_at": "2026-12-02T22:17:28.499796+00:00",
+      "headline": "Perplexity-তে সপ্তাহব্যাপী AI হ্যাকার হামলা, লক্ষ্য ছিল Amazon Bedrock",
+      "card_text": "উন্নত AI মডেলের অ্যাক্সেস পেতে হ্যাকাররা স্বয়ংক্রিয় টুল ব্যবহার করে হামলা চালায়। তবে Perplexity সফলভাবে হামলা থামিয়ে হ্যাকারদের একটি সার্ভারও চিহ্নিত করেছে।",
+      "what": "নভেম্বরের প্রথম সপ্তাহে Perplexity একটি স্বয়ংক্রিয় AI সাইবার হামলা থামায়। হ্যাকাররা Cairn নামের open-source টুল ব্যবহার করে কোম্পানির Amazon Bedrock অ্যাকাউন্ট দখলের চেষ্টা করছিল। একই সঙ্গে আরও কমপক্ষে দুইটি কোম্পানিকেও লক্ষ্য করা হয়েছিল।",
+      "why": "উন্নত AI মডেলের অ্যাক্সেস ও টোকেন চুরি করতে এখন স্বয়ংক্রিয় AI টুল ব্যবহার হচ্ছে। এমনকি open-source টুল দিয়ে বড় কোম্পানির অ্যাকাউন্টেও আক্রমণ করা সম্ভব, যা অনলাইন অ্যাকাউন্ট ও ক্রেডেনশিয়াল নিরাপত্তার ঝুঁকি বাড়িয়ে দেয়।",
+      "action": "আপনার AI ও ক্লাউড অ্যাকাউন্টের লগইন তথ্য সুরক্ষিত রাখুন এবং কোনো অ্যাকাউন্টে অপ্রয়োজনীয় অতিরিক্ত অ্যাক্সেস আছে কি না যাচাই করুন।"
+    },
+    {
+      "id": "a2ad288345",
+      "category": "Tech",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale",
+      "title_en": "This big and bold Bose Bluetooth speaker is $120 off right now",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-02T22:17:46.542901+00:00",
+      "headline": "Bose SoundLink Max স্পিকার $১২০ ছাড়ে $২৭৯-এ, ২০ ঘণ্টা ব্যাটারি",
+      "card_text": "বহু রিটেইলারে এখন $২৭৯-এ পাওয়া যায়, মূল দাম $৩৯৯.৯৯। বড় সাউন্ড, IP67 রেটিং, তবে AirPlay নেই।",
+      "what": "Bose SoundLink Max Bluetooth স্পিকার Amazon, Best Buy এবং Bose-র অফিসিয়াল স্টোরে $২৭৯-এ বিক্রি হচ্ছে, যা মূল $৩৯৯.৯৯ থেকে $১২০ কম। ২০ ঘণ্টা ব্যাটারি, IP67 ওয়াটার‑ডাস্ট রেজিস্ট্যান্স, AptX সাপোর্ট, কিন্তু AirPlay বা Spotify Connect নেই।",
+      "why": "বড় সাউন্ড ও দীর্ঘ ব্যাটারির দরকারি ছাত্র, ফ্রিল্যান্সার বা গেমারদের জন্য এই ডিল প্রিমিয়াম স্পিকার কম দামে পেতে সাহায্য করবে। দাম $২৭৯ হলে শিপিং ও কাস্টমস বাদে বাংলাদেশে ইম্পোর্ট করা সম্ভব, আর যদি ইম্পোর্ট না করেন তবে স্ট্রিমিং‑এ উন্নত অডিও পাবেন।",
+      "action": "Amazon, Best Buy অথবা Bose-র ওয়েবসাইটে $২৭৯ দামের অফার চেক করুন, শিপিং ও কাস্টমস খরচ বিবেচনা করে অর্ডার করুন।"
+    },
+    {
+      "id": "291160505e",
+      "category": "Tech",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+      "title_en": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-02T22:18:14.870602+00:00",
+      "headline": "Google Gemini 4 Live ও Live Translate-এ গতি ৩ গুণ, অনুবাদে ২ গুণ দ্রুত",
+      "card_text": "Gemini অ্যাপে এখন প্রথম উত্তর ০.৩৯ সেকেন্ডে, ৭০‑এর বেশি ভাষায় অনুবাদ ১.৮৩ সেকেন্ডে। ভয়েস ও ট্রান্সলেট ব্যবহার আরও মসৃণ হবে।",
+      "what": "Google Gemini 4 Live প্রথম উত্তরের লেটেন্সি ০.৩৯ সেকেন্ডে নামিয়ে ৩ গুণ দ্রুত করেছে, আর Gemini 4 Live Translate ৭০‑এর বেশি ভাষায় অনুবাদ সময় ৩.২ সেকেন্ড থেকে ১.৮৩ সেকেন্ডে কমিয়ে প্রায় ২ গুণ দ্রুত হয়েছে।",
+      "why": "দ্রুত ভয়েস রেসপন্স এবং রিয়েল‑টাইম অনুবাদ মানে কথোপকথন, ভাষা শিখা, ভ্রমণ বা কন্টেন্ট তৈরি করার সময় আর অপেক্ষা না করে কাজ শেষ করা যাবে। অ্যাপের মাধ্যমে ফ্রি ব্যবহার করা যায়, তাই কোনো অতিরিক্ত খরচ নেই।",
+      "action": "Gemini অ্যাপ আপডেট করে Live ও Live Translate ফিচার চালু করুন; সেটিংসে ভাষা ও ভয়েস অপশন কাস্টমাইজ করে তৎক্ষণাৎ ব্যবহার শুরু করুন।"
     }
   ]
 }
