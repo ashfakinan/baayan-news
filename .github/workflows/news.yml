@@ -51,7 +51,8 @@ jobs:
 
       - name: Publish stories to the BAAYAN website
         env:
-          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON || secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_DATABASE_ID: "(default)"
         run: python sync_site.py
 
       - name: Wait for raw GitHub URLs to go live
