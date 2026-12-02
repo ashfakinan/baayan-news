@@ -1,7 +1,8 @@
-"""Posts new cards to a Facebook Page and Instagram (Graph API).
+"""Posts new cards to a Facebook Page and Instagram (Graph API), then comments the BAAYAN website link.
 
 Needs secrets: FB_PAGE_TOKEN, FB_PAGE_ID (Facebook) and IG_USER_ID (Instagram).
 Missing values = that platform is skipped safely.
+Both platforms: caption says "link in comments", the bot posts the link as a comment.
 """
 import os
 import time
@@ -9,16 +10,22 @@ from datetime import datetime, timezone
 
 import requests
 
-from common import DRAFTS_PATH, POSTED_PATH, QUESTIONS, load_json, now_iso, save_json
+from common import DATA_DIR, DRAFTS_PATH, POSTED_PATH, QUESTIONS, load_json, now_iso, save_json
 
 GRAPH = "https://graph.facebook.com/v21.0"
+SYNCED_PATH = f"{DATA_DIR}/synced.json"
+SITE_URL = os.environ.get("SITE_URL", "https://baayan-omega.vercel.app").rstrip("/")
 POSTS_PER_RUN = int(os.environ.get("POSTS_PER_RUN", "2"))
 MAX_AGE_HOURS = 24
 TAGS = {"Tech": "#টেক #Tech", "AI": "#এআই #AI", "Business": "#বিজনেস #Business",
         "Sports": "#স্পোর্টস #Sports", "Jobs": "#চাকরি #Jobs"}
 
 
-def caption(d: dict, with_link: bool) -> str:
+def site_link(d: dict) -> str:
+    return f"{SITE_URL}/a/{d['id']}"
+
+
+def caption(d: dict) -> str:
     if d.get("what"):  # v2 drafts
         lines = [d["headline"], "", d["what"], ""]
         if d.get("why"):
@@ -32,10 +39,12 @@ def caption(d: dict, with_link: bool) -> str:
         for q, a in zip(qs, answers):
             lines += [q, a, ""]
     lines += [f"স্ট্যাটাস: {d.get('status', 'নিশ্চিত')}", f"সূত্র: {d['source']}"]
-    if with_link:
-        lines.append(d["url"])
-    lines += ["", f"#BAAYAN #বয়ান {TAGS.get(d['category'], '')}"]
-    return "\n".join(lines)[:2000]
+    head = "\n".join(lines).rstrip()
+
+    tail = f"\n\nপুরো খবর: লিংক কমেন্টে 👇\n\n#BAAYAN #বয়ান {TAGS.get(d['category'], '')}"
+    if len(head) + len(tail) > 2000:  # trim the body, never the hashtags
+        head = head[: 2000 - len(tail) - 1].rstrip() + "…"
+    return head + tail
 
 
 def image_url(d: dict) -> str:
@@ -55,19 +64,45 @@ def wait_for_image(url: str) -> bool:
     return False
 
 
+def link_comment(d: dict) -> str:
+    return f"পুরো খবর পড়ুন: {site_link(d)}"
+
+
+def comment_facebook(object_id: str, d: dict) -> None:
+    if not object_id:
+        return
+    time.sleep(3)
+    r = requests.post(f"{GRAPH}/{object_id}/comments", data={
+        "message": link_comment(d), "access_token": os.environ["FB_PAGE_TOKEN"]}, timeout=60)
+    if not r.ok:
+        print(f"[FB COMMENT ERROR] {r.status_code} {r.text[:300]}")
+
+
 def post_facebook(d: dict, url: str) -> bool:
     r = requests.post(f"{GRAPH}/{os.environ['FB_PAGE_ID']}/photos", data={
-        "url": url, "caption": caption(d, True), "access_token": os.environ["FB_PAGE_TOKEN"]}, timeout=60)
-    if r.ok:
-        return True
-    print(f"[FB ERROR] {r.status_code} {r.text[:300]}")
-    return False
+        "url": url, "caption": caption(d), "access_token": os.environ["FB_PAGE_TOKEN"]}, timeout=60)
+    if not r.ok:
+        print(f"[FB ERROR] {r.status_code} {r.text[:300]}")
+        return False
+    j = r.json()
+    comment_facebook(j.get("post_id") or j.get("id"), d)
+    return True
+
+
+def comment_instagram(media_id: str, d: dict) -> None:
+    if not media_id:
+        return
+    time.sleep(5)
+    r = requests.post(f"{GRAPH}/{media_id}/comments", data={
+        "message": link_comment(d), "access_token": os.environ["FB_PAGE_TOKEN"]}, timeout=60)
+    if not r.ok:
+        print(f"[IG COMMENT ERROR] {r.status_code} {r.text[:300]}")
 
 
 def post_instagram(d: dict, url: str) -> bool:
     token, ig = os.environ["FB_PAGE_TOKEN"], os.environ["IG_USER_ID"]
     r = requests.post(f"{GRAPH}/{ig}/media", data={
-        "image_url": url, "caption": caption(d, False), "access_token": token}, timeout=60)
+        "image_url": url, "caption": caption(d), "access_token": token}, timeout=60)
     if not r.ok:
         print(f"[IG ERROR create] {r.status_code} {r.text[:300]}")
         return False
@@ -77,6 +112,7 @@ def post_instagram(d: dict, url: str) -> bool:
         p = requests.post(f"{GRAPH}/{ig}/media_publish", data={
             "creation_id": creation_id, "access_token": token}, timeout=60)
         if p.ok:
+            comment_instagram(p.json().get("id"), d)
             return True
         print(f"[IG publish retry] {p.status_code} {p.text[:200]}")
     return False
@@ -113,6 +149,8 @@ def main() -> None:
         print("No Facebook/Instagram secrets set. Posting skipped.")
         return
 
+    require_site = os.environ.get("REQUIRE_SITE") == "1"
+    live_ids = set(load_json(SYNCED_PATH, {}).get("ids", []))
     drafts = load_json(DRAFTS_PATH, {}).get("drafts", [])
     posted = load_json(POSTED_PATH, {})
 
@@ -121,7 +159,11 @@ def main() -> None:
         return (fb_on and "fb" not in p) or (ig_on and "ig" not in p)
 
     pending = [d for d in drafts if pending_for(d) and is_fresh(d)
-               and os.path.exists(f"cards/{d['id']}.jpg")]
+               and os.path.exists(f"cards/{d['id']}.jpg")
+               and (not require_site or d["id"] in live_ids)]
+    if require_site and not live_ids:
+        print("No stories are live on the website yet. Check the sync step output / autoPublish toggle.")
+
     for d in pick(pending):
         url = image_url(d)
         if not wait_for_image(url):
