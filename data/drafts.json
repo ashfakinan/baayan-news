@@ -1,83 +1,7 @@
 {
-  "generated_at": "2026-12-02T15:13:06.429363+00:00",
+  "generated_at": "2026-12-02T18:02:43.095998+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "46d0a8cd90",
-      "category": "Sports",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/articles/cqx2x73znn7do?at_medium=RSS&at_campaign=rss",
-      "title_en": "Trio shortlisted for Young Sports Personality of the Year",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "gemini",
-      "created_at": "2026-11-30T08:33:29.748806+00:00",
-      "headline": "BBC Young Sports Personality of the Year-এর তালিকায় ৩ জন",
-      "explainer": "তালিকায় আছেন Erin Boothman, Mia Brookes ও Filip Nowacki। এটি BBC-র একটি তরুণ ক্রীড়া পুরস্কার।",
-      "hook": "BBC-র এই পুরস্কারের তালিকায় কারা আছেন?",
-      "answers": [
-        "BBC Young Sports Personality of the Year-এর সংক্ষিপ্ত তালিকায় ৩ জন স্থান পেয়েছেন।",
-        "Erin Boothman, Mia Brookes ও Filip Nowacki BBC-র এই পুরস্কারের জন্য মনোনীত হয়েছেন।",
-        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
-      ]
-    },
-    {
-      "id": "ff93d61e22",
-      "category": "Sports",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckreg5er8l0po?at_medium=RSS&at_campaign=rss",
-      "title_en": "In-form McBurnie leading 'surprise package' Hull's rise",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "gemini",
-      "created_at": "2026-11-30T08:33:52.310368+00:00",
-      "headline": "Oli McBurnie-র গোলে Premier League টেবিলে এগোচ্ছে Hull City",
-      "explainer": "ফর্মে ফেরা খেলোয়াড় Oli McBurnie রোববার আবারও গোল করেছেন। BBC Sport Hull City-কে লিগের অন্যতম চমক হিসেবে দেখছে।",
-      "hook": "Premier League-এ Hull City-কে এগিয়ে নিচ্ছেন কে?",
-      "answers": [
-        "রোববার Oli McBurnie আবার গোল করেছেন, এতে Hull City Premier League টেবিলে আরও ওপরে উঠেছে।",
-        "Oli McBurnie-র ফর্মে ফেরায় Hull City লিগ টেবিলে ধারাবাহিকভাবে ওপরে উঠছে।",
-        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
-      ]
-    },
-    {
-      "id": "3eeadb75bc",
-      "category": "Tech",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1046222/apple-usbc-earpods-wired-earbuds-cyber-monday-deal-sale",
-      "title_en": "Apple’s trusty USB-C EarPods are half off during Cyber Monday",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "groq",
-      "created_at": "2026-11-30T11:54:08.368598+00:00",
-      "headline": "Apple USB‑C EarPods সাইবার সোমবারে $9.99-এ অর্ধেক দামে",
-      "explainer": "EarPods এখন $9.99-এ, পুরনো $19.99, তাই USB‑C ফোনে সস্তা ও টেকসই অডিও পেতে পারবেন; ওয়্যারড হওয়ায় ব্যাটারি শেষের ঝামেলা নেই।",
-      "hook": "কেন ওয়্যারড EarPods এখন অর্ধেক দামে?",
-      "answers": [
-        "এটি Apple-র USB‑C কানেকশনযুক্ত ওয়্যারড EarPods, যা Best Buy-তে বিক্রি হচ্ছে।",
-        "মূল্য $19.99 থেকে কমে $9.99, অর্ধেক দামে কিনে টাকা সাশ্রয়; ওয়্যারড হওয়ায় ব্যাটারি শেষের ঝামেলা নেই।",
-        "এখনই Best Buy থেকে $9.99-এ কিনে আপনার USB‑C ফোনে ব্যবহার করতে পারবেন।"
-      ]
-    },
-    {
-      "id": "72d697f951",
-      "category": "Business",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-      "title_en": "Should I fix my energy bill? Four things to consider as prices soar",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "groq",
-      "created_at": "2026-11-30T11:54:58.877925+00:00",
-      "headline": "গৃহস্থালি বিদ্যুৎ-গ্যাস বিল বাড়বে, সাশ্রয়ের জন্য ৪টি টিপস",
-      "explainer": "বিল বাড়লে মাসিক খরচ বাড়বে; সাশ্রয়ের জন্য ব্যবহার কমানো, পরিকল্পনা করা ইত্যাদি করা যায়",
-      "hook": "বিল বাড়লে কীভাবে টাকা বাঁচাবেন?",
-      "answers": [
-        "এটি গৃহস্থালি বিদ্যুৎ ও গ্যাসের বিল বাড়ার সম্ভাবনা সম্পর্কে তথ্য।",
-        "বিল বাড়লে আপনার মাসিক খরচ বাড়বে; তবে সাশ্রয়ের উপায় অনুসরণ করলে খরচ কমানো সম্ভব।",
-        "বিল বাড়বে, তবে খরচ কমাতে চারটি টিপস অনুসরণ করা যেতে পারে।"
-      ]
-    },
     {
       "id": "2f4eae0f11",
       "category": "Business",
@@ -1137,6 +1061,74 @@
       "what": "Shahjalal Islami Bank-এর নতুন Islamic DPS (Deposit Pension Scheme) এখন bKash app-এর মাধ্যমে খোলা যাবে। গ্রাহকরা ১২ থেকে ৪৮ মাসের মেয়াদে মাসিক ৫০০ থেকে ২০,০০০ টাকা জমা দিতে পারবেন।",
       "why": "যারা ব্যাংক অফিসে যাওয়ার সুযোগ পান না বা Islamic banking পছন্দ করেন, তারা এখন ঘরে বসেই নিরাপদে টাকা জমা রাখতে পারবেন। bKash-এর ৮৫ কোটির বেশি verified customer-দের জন্য এটি একটি সহজ উপায়।",
       "action": "bKash app-এ 'Savings' সেকশনে গিয়ে 'Islamic Savings' বেছে নিয়ে Shahjalal Islami Bank সিলেক্ট করুন।"
+    },
+    {
+      "id": "d34106b09a",
+      "category": "AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "title_en": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-02T18:01:34.568321+00:00",
+      "headline": "Instagram-এ ‘unlabeled realistic AI content’ নিষিদ্ধ, রিকমেন্ডেশন থেকে বাদ",
+      "card_text": "AI‑সৃষ্ট ফটো বা ভিডিও যদি লেবেল না থাকে, এখন রিকমেন্ডেশন ফিডে দেখা যাবে না, রিচ কমে যাবে।",
+      "what": "Meta Instagram ও Facebook-এ নতুন নিয়ম চালু করেছে: ফটো‑রিয়ালিস্টিক AI ছবি, ভিডিও বা অডিও যদি লেবেল না থাকে, তা রিকমেন্ডেশন থেকে বাদ যাবে। ক্রিয়েটরদের নিজে AI লেবেল যোগ করতে হবে; না করলে রিচ সীমিত হবে।",
+      "why": "তুমি যদি ছাত্র, ফ্রিল্যান্সার বা ইনফ্লুয়েন্সার হিসেবে AI টুল ব্যবহার করে কন্টেন্ট তৈরি করো, লেবেল না দিলে পোস্টের দৃশ্যমানতা কমে যাবে, এমনকি রিকমেন্ডেশন থেকেও বাদ পড়তে পারে।",
+      "action": "পরবর্তী পোস্টে AI‑সৃষ্ট কন্টেন্ট থাকলে Instagram‑এর ‘AI label’ অপশন ব্যবহার করে লেবেল যোগ করো; পোস্টের আগে ‘AI signal’ নোটিফিকেশন দেখলে তা যাচাই করে নিশ্চিত হও যে লেবেল দরকার কি না।"
+    },
+    {
+      "id": "2e778cefb3",
+      "category": "Tech",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048679/epic-games-fortnite-linux-proton-anti-cheat",
+      "title_en": "Epic Games brings Fortnite to Linux, but not SteamOS",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-02T18:01:59.399289+00:00",
+      "headline": "Epic Games Fortnite-কে Linux-এ চালু করল, Steam Deck-এ এখনো না",
+      "card_text": "Proton দিয়ে Ubuntu, Fedora, Bazzite-তে ফ্রি Fortnite খেলা যাবে। তবে Secure Boot-এর অভাবে Steam Deck-এ এখনো চলবে না।",
+      "what": "Epic Games জানিয়েছে, Windows-এর Fortnite এখন Valve-এর Proton দিয়ে Linux-এ ইনস্টল ও চালানো যাবে। Bazzite, CachyOS, Fedora, Omarchy এবং Ubuntu-তে EAC Linux v2 anti-cheat দিয়ে সফল টেস্ট হয়েছে। তবে Secure Boot-এর অভাবে Steam Deck ও Steam Machine-এ গেমটি চালানো সম্ভব নয়। টুর্নামেন্ট মোডও এখনো Linux-এ সাপোর্টেড নয়।",
+      "why": "Linux-ভিত্তিক পিসি ব্যবহারকারী বাংলাদেশি গেমাররা Windows না লাগিয়ে সরাসরি Fortnite খেলতে পারবে, ফলে ডুয়াল-বুট বা ভার্চুয়াল মেশিনের ঝামেলা কমবে। গেমটি ফ্রি, তাই খরচ না বাড়িয়ে নতুন প্ল্যাটফর্মে অভিজ্ঞতা বাড়বে। তবে হ্যান্ডহেল্ড Deck-এ খেলতে চাইলে Secure Boot-এর সমর্থন দরকার, যা এখনো নেই।",
+      "action": "আপনার Linux ডিস্ট্রো (Ubuntu, Fedora ইত্যাদি) আপডেট করুন, BIOS-এ Secure Boot চালু করুন, Proton ও Epic Games Launcher-এর প্রিভিউ ইনস্টল করুন, তারপর Fortnite ডাউনলোড করে চালু করুন।"
+    },
+    {
+      "id": "8b74ab21a9",
+      "category": "Tech",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "title_en": "Android’s new voice broadcasting feature could make noisy places more accessible",
+      "status": "অনিশ্চিত",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 7,
+      "created_at": "2026-12-02T18:02:20.256941+00:00",
+      "headline": "Android 17-এ Google আনল করেছে সরাসরি ভয়েস ব্রডকাস্ট ও AI অনুবাদ",
+      "card_text": "এখন ফোনের মাইক্রোফোন থেকে একাধিক হেডফোন বা অন্য ফোনে একসঙ্গে অডিও পাঠানো যাবে। QR‑code বা NFC ব্যবহার করে আশপাশের অডিও স্ট্রিমেও যুক্ত হতে পারবেন।",
+      "what": "Google Android 17‑এর নতুন আপডেট প্রকাশ করেছে, যা আগামী কয়েক মাসের মধ্যে সমর্থিত ফোন ও ট্যাবলেটে পৌঁছাবে। এই আপডেটে Auracast প্রযুক্তি ব্যবহার করে ফোনের মাইক্রোফোন থেকে একাধিক ডিভাইসে অডিও পাঠানো সম্ভব। এছাড়াও AI‑ভিত্তিক Live Captions, রিয়েল‑টাইম অনুবাদ এবং Wi‑Fi ও USB‑এর জন্য উন্নত নিরাপত্তা অপশন যুক্ত হয়েছে।",
+      "why": "শোরগোলপূর্ণ জায়গায় ঘোষণা শোনা বা বিদেশি ভাষার অডিও রিয়েল‑টাইমে অনুবাদ করে বুঝতে সাহায্য করবে। অনিরাপদ Wi‑Fi‑তে অটো‑কানেক্ট বন্ধ থাকায় ডেটা নিরাপত্তা বাড়বে। তবে এই সুবিধা ব্যবহার করতে আপনার ফোন Android‑এর সমর্থিত সংস্করণ এবং Auracast‑সক্ষম হেডফোন দরকার।",
+      "action": "আপনার ফোনে নতুন আপডেট এসেছে কি না Settings → System → Advanced → System update থেকে পরীক্ষা করুন। আপডেট থাকলে Quick Settings‑এ ‘Audio streams’ ও ‘Advanced Protection’ সেটিংস দেখুন।"
+    },
+    {
+      "id": "abc89d071f",
+      "category": "Business",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/midland-bank-launches-visa-direct-account-service-4338826",
+      "title_en": "Midland Bank launches ‘Visa Direct for Account’ service",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-02T18:02:34.983149+00:00",
+      "headline": "Midland Bank-এ চালু হলো Visa Direct, বিদেশে টাকা পাঠানো হবে দ্রুত",
+      "card_text": "পড়াশোনা বা চিকিৎসার খরচ পাঠাতে এখন প্রসেসিং টাইম কমবে। বিদ্যমান পদ্ধতির চেয়ে এটি বেশি সুবিধাজনক।",
+      "what": "Midland Bank এবং Visa-র যৌথ উদ্যোগে ‘Visa Direct for Account’ সার্ভিস চালু হয়েছে। এটি দিয়ে শিক্ষা, স্বাস্থ্যসেবা ও ভ্রমণের জন্য বিদেশে টাকা পাঠানো সহজ ও দ্রুত হবে।",
+      "why": "বাইরে পড়াশোনা বা চিকিৎসার জন্য টাকা পাঠাতে এখন প্রসেসিং টাইম কমবে। Visa-র foreign exchange expertise ব্যবহার করে এটি বিদ্যমান পদ্ধতির চেয়ে বেশি দ্রুত কাজ করবে।",
+      "action": "যদি বিদেশে টাকা পাঠানোর প্রয়োজন হয়, Midland Bank-এর শাখায় গিয়ে এই সার্ভিসের বিস্তারিত জানতে পারেন।"
     }
   ]
 }
