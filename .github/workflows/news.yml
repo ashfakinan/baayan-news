@@ -1,9 +1,6 @@
 name: Baayan News Pipeline
 
 on:
-  schedule:
-    # every 4 hours. For 6 hours use "0 */6 * * *"
-    - cron: "0 */4 * * *"
   workflow_dispatch:
 
 permissions:
