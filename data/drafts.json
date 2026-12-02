@@ -1,116 +1,7 @@
 {
-  "generated_at": "2026-12-02T06:04:33.396033+00:00",
+  "generated_at": "2026-12-02T08:33:38.891493+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "fdd9c437c1",
-      "category": "Tech",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
-      "title_en": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
-      "status": "নিশ্চিত",
-      "provider": "groq",
-      "created_at": "2026-11-30T07:52:11.049568+00:00",
-      "headline": "VisionQuest: WandaVision ত্রয়ীর সমাপ্তি হিসেবে প্রশংসিত রিভিউ",
-      "bullets": [
-        "Ars Technica এই রিভিউ প্রকাশ করেছে",
-        "VisionQuest কে WandaVision ত্রয়ীর সন্তোষজনক সমাপ্তি বলা হয়েছে",
-        "প্রোডাকশন ডিজাইন, রসিকতা ও পারফরম্যান্সের প্রশংসা করা হয়েছে"
-      ],
-      "details": "Ars Technica-র রিভিউতে বলা হয়েছে VisionQuest হল WandaVision ত্রয়ীর সন্তোষজনক সমাপ্তি। রিভিউতে প্রোডাকশন ডিজাইনকে চতুর, রসিকতা ও পারফরম্যান্সকে উজ্জ্বল বলে প্রশংসা করা হয়েছে।",
-      "relevance": "মার্কিন MCU সিরিজের নতুন অংশ সম্পর্কে তথ্য প্রদান করে, যা MCU অনুসরণকারী বাংলাদেশের তরুণ ব্যবহারকারীদের জন্য প্রাসঙ্গিক হতে পারে।"
-    },
-    {
-      "id": "d7763e4cda",
-      "category": "Business",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
-      "title_en": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-      "status": "নিশ্চিত",
-      "provider": "groq",
-      "created_at": "2026-11-30T07:52:50.929429+00:00",
-      "headline": "ইন্ডিয়ার Astrobase 75 মিলিয়ন ডলার তহবিল নিয়ে রিইউজেবল রকেট তৈরি",
-      "bullets": [
-        "বেঙ্গালুরু ভিত্তিক Astrobase 75M ডলার তহবিল সংগ্রহ করেছে।",
-        "কোম্পানি স্পেসএক্সের র‍্যাপ্টরের মতো ইঞ্জিন ব্যবহার করে রকেট তৈরি করবে।",
-        "প্রথম কক্ষীয় উৎক্ষেপণ ২০২৯ সালে লক্ষ্য করা হয়েছে।"
-      ],
-      "details": "বেঙ্গালুরুতে অবস্থিত স্টার্টআপ Astrobase 75 মিলিয়ন ডলার তহবিল সংগ্রহ করেছে। কোম্পানিটি স্পেসএক্সের র‍্যাপ্টরের মতো একই কম্বাসশন সাইকেল ব্যবহারকারী ইঞ্জিনসহ রিইউজেবল রকেট তৈরি করছে এবং ২০২৯ সালে প্রথম কক্ষীয় উৎক্ষেপণ করার পরিকল্পনা করেছে।",
-      "relevance": "এই তহবিল সংগ্রহ এবং উচ্চাভিলাষী রকেট প্রকল্প দেখায় যে প্রযুক্তি স্টার্টআপগুলো বড় বিনিয়োগ আকর্ষণ করতে পারে, যা বাংলাদেশের তরুণ উদ্যোক্তাদের জন্য উচ্চ-প্রযুক্তি ক্ষেত্রে বিনিয়োগ ও উদ্ভাবনের সম্ভাবনা নির্দেশ করে।"
-    },
-    {
-      "id": "349066f1f7",
-      "category": "Business",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
-      "title_en": "Chancellor to advise households to fix energy prices ahead of January increase",
-      "status": "নিশ্চিত",
-      "provider": "gemini",
-      "created_at": "2026-11-30T07:53:06.708069+00:00",
-      "headline": "জানুয়ারিতে মূল্যবৃদ্ধির আগে জ্বালানির দাম স্থির করার পরামর্শ চ্যান্সেলরের",
-      "bullets": [
-        "জানুয়ারিতে জ্বালানির মূল্যসীমা উল্লেখযোগ্যভাবে বাড়তে যাচ্ছে।",
-        "এর আগে পরিবারগুলোকে জ্বালানির দাম স্থির করার পরামর্শ দেবেন চ্যান্সেলর।",
-        "বিবিসির প্রতিবেদনে জন হিলির এই পদক্ষেপকে বিরল হস্তক্ষেপ বলা হয়েছে।"
-      ],
-      "details": "বিবিসির এক প্রতিবেদনে বলা হয়েছে, জানুয়ারিতে জ্বালানির মূল্যসীমা উল্লেখযোগ্যভাবে বাড়ার আগে পরিবারগুলোকে জ্বালানির দাম স্থির করে নেওয়ার পরামর্শ দেবেন চ্যান্সেলর। ৩০ নভেম্বর ২০২৬ তারিখে প্রকাশিত এই খবরে জন হিলির এই উদ্যোগকে একটি বিরল হস্তক্ষেপ হিসেবে উল্লেখ করা হয়েছে।",
-      "relevance": ""
-    },
-    {
-      "id": "d65b484e43",
-      "category": "Sports",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
-      "title_en": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
-      "status": "নিশ্চিত",
-      "provider": "groq",
-      "created_at": "2026-11-30T07:54:38.769579+00:00",
-      "headline": "বিবিসি স্পোর্টস: অস্ট্রেলিয়ার বল-ট্যাম্পার স্ক্যান্ডাল বিশ্লেষণ",
-      "bullets": [
-        "অস্ট্রেলিয়ার বল-ট্যাম্পার ঘটনার ওপর অভিযোগ ও অস্বীকার চলছে।",
-        "বিবিসি স্পোর্টস বল-ট্র্যাকিং ডেটা ব্যবহার করে তদন্ত করছে।",
-        "ডেটা থেকে কী ঘটেছে ও কখন তা জানার চেষ্টা করা হচ্ছে।"
-      ],
-      "details": "বিবিসি স্পোর্টস অস্ট্রেলিয়ার বল-ট্যাম্পার স্ক্যান্ডাল নিয়ে অভিযোগ ও অস্বীকারের মধ্যে ডেটা বিশ্লেষণ করছে। তারা বল-ট্র্যাকিং পরিসংখ্যান ব্যবহার করে ঘটনাটি কীভাবে ও কখন ঘটেছে তা জানার চেষ্টা করছে। এই প্রতিবেদনটি ৩০ নভেম্বর ২০২৬ তারিখে প্রকাশিত হয়েছে।",
-      "relevance": ""
-    },
-    {
-      "id": "88b5df2f74",
-      "category": "Sports",
-      "source": "BBC Sport",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss",
-      "title_en": "France beat Springboks to win Nations Championship in all-time classic",
-      "status": "নিশ্চিত",
-      "provider": "groq",
-      "created_at": "2026-11-30T07:54:40.665512+00:00",
-      "headline": "ফ্রান্স, স্প্রিংবক্সকে পরাজিত করে নেশনস চ্যাম্পিয়নশিপ জিতেছে",
-      "bullets": [
-        "ফ্রান্স দল টুইকেনহ্যামে জয়লাভ করেছে",
-        "দক্ষিণ আফ্রিকা (স্প্রিংবক্স)কে পরাজিত করেছে",
-        "এটি প্রথম নেশনস চ্যাম্পিয়নশিপের শিরোপা"
-      ],
-      "details": "ফ্রান্স দল টুইকেনহ্যাম স্টেডিয়ামে দক্ষিণ আফ্রিকা (স্প্রিংবক্স)কে পরাজিত করে নেশনস চ্যাম্পিয়নশিপের শিরোপা জিতেছে। এটি প্রথম নেশনস চ্যাম্পিয়নশিপের টাইটেল এবং ম্যাচটি একটি সবসময় ক্লাসিক হিসেবে বিবেচিত হয়েছে।",
-      "relevance": ""
-    },
-    {
-      "id": "71f888891a",
-      "category": "Tech",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review",
-      "title_en": "Lip Critic’s Theft World is a thrilling blast of electro-punk",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "gemini",
-      "created_at": "2026-11-30T08:16:12.140877+00:00",
-      "headline": "লিপ ক্রিটিকের মে মাসের ‘থেফট ওয়ার্ল্ড’ সুপারিশ করল দ্য ভার্জ",
-      "explainer": "ইলেকট্রো-পাংক হলো ইলেকট্রনিক ও পাংক গানের ধরন। খবরে দাম, ফোন বা আয়ের কোনো তথ্য নেই।",
-      "hook": "‘থেফট ওয়ার্ল্ড’ কী ধরনের মিউজিক?",
-      "answers": [
-        "এটি লিপ ক্রিটিকের মে মাসে আসা ইলেকট্রো-পাংক মিউজিক, যা দ্য ভার্জ শোনার পরামর্শ দিয়েছে।",
-        "এটি শুধু শোনার সুপারিশ; খবরে এর দাম, ফোন বা কাজের কোনো প্রভাবের কথা নেই।",
-        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
-      ]
-    },
     {
       "id": "ca1651dd82",
       "category": "Tech",
@@ -1160,6 +1051,108 @@
       "what": "Barcelona-র ১৩টি জয়, ১৪টি ম্যাচে ৫৬ গোল, ৩৯ পয়েন্টে Atletico-র থেকে ৫ পয়েন্ট এগিয়ে। Atletico-র ১০টি ম্যাচে ৯টি জয়, ১টি পরাজয়, ১২ গোল হজম করেছে। রাফিনহা ১৮ গোল, লামিনে ইয়ামাল ১১ গোল ও ১১টি অ্যাসিস্ট।",
       "why": "শিরোপা লড়াই তীব্রতর হচ্ছে, ফ্যানরা টিভি বা অনলাইন স্ট্রিমে ম্যাচ দেখতে পারে, সোশ্যাল মিডিয়ায় আলোচনা করে ফ্যান কমিউনিটিতে যোগ দিতে পারে।",
       "action": "ম্যাচটি টিভি বা অনলাইন স্ট্রিমে দেখুন, সোশ্যাল মিডিয়ায় #BarcelonaAtletico হ্যাশট্যাগ দিয়ে আপনার মতামত শেয়ার করুন।"
+    },
+    {
+      "id": "34c5bbb61c",
+      "category": "AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "title_en": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+      "status": "নিশ্চিত",
+      "sources_count": 2,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-02T08:28:55.113453+00:00",
+      "headline": "Amazon চালু করেছে Ergo, ১.১ ট্রিলিয়ন প্যারামিটারের মডেল, টার্বোতে ২,২০০ টোকেন/সেকেন্ড",
+      "card_text": "Ergo ডাউনলোড করে নিজের সার্ভারে চালাতে পারবে, অথবা AWS Bedrock‑এ টার্বো মোডে ৫ গুণ দ্রুত টোকেন জেনারেট করতে পারবে।",
+      "what": "Amazon ১.১ ট্রিলিয়ন প্যারামিটারের open-weight মডেল Ergo প্রকাশ করেছে। মডেলটি SGLang ও vLLM‑এর মাধ্যমে ডাউনলোড করে নিজস্ব ইনফ্রাস্ট্রাকচারে চালানো যায়, অথবা AWS‑এর Trainium3 চিপে Bedrock‑এ ৪০০ টোকেন/সেকেন্ড, টার্বো মোডে ২,২০০ টোকেন/সেকেন্ড গতি অর্জন করে।",
+      "why": "Ergo ওপেন‑ওয়েট হওয়ায় ডেভেলপার ও ফ্রিল্যান্সার নিজের GPU‑তে পরীক্ষা করতে পারে, ফলে প্রোপ্রাইটারি মডেলের তুলনায় ডেটা প্রাইভেসি ও খরচে নিয়ন্ত্রণ বাড়ে। AWS‑এ টার্বো মোড ব্যবহার করলে দ্রুত এজেন্টিক কাজ করা যায়, যা প্রোজেক্টের সময় ও বাজেট কমাতে সহায়ক।",
+      "action": "AWS-এ ফ্রি ট্রায়াল অ্যাকাউন্ট খুলে Bedrock‑এ Ergo‑এর টার্বো মোড চেষ্টা করুন, অথবা GitHub‑এ থেকে মডেল ডাউনলোড করে SGLang ও vLLM দিয়ে নিজের মেশিনে চালান।"
+    },
+    {
+      "id": "9504de5d2f",
+      "category": "AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+      "title_en": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
+      "status": "অনিশ্চিত",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 7,
+      "created_at": "2026-12-02T08:29:31.284246+00:00",
+      "headline": "প্রতিবেদন বলছে, ২০২৭ সাল থেকে Google Search হবে আপনার ব্যক্তিগত AI এজেন্ট",
+      "card_text": "শুধু তথ্য খোঁজা নয়, আপনার পছন্দ ও প্রজেক্ট বুঝে নিজে কাজ করে দেবে Google Search। এতে শেখা ও দৈনন্দিন কাজে সময় বাঁচবে।",
+      "what": "Business Insider-র প্রতিবেদন অনুযায়ী, Google ২০২৭ ও তার পরের সময়ে Search বদলে ফেলার পরিকল্পনা করছে। Google Search-র প্রধান Liz Reid এটিকে ‘personal knowledge agent’ বানাতে চান। এজেন্ট আপনার প্রিয় সাইট, সাবস্ক্রিপশন ও অ্যাপ বুঝে পরামর্শ ও কাজ করবে।",
+      "why": "এটি চালু হলে শেখা, পরামর্শ নেওয়া বা বিভিন্ন প্রজেক্টে সময় ও শ্রম কমবে। তবে ভালভাবে কাজ করতে Search-কে আপনার ব্যবহার সম্পর্কিত অনেক তথ্য জানতে হবে। পাশাপাশি Discover feed-ও পুরোপুরি AI-নির্ভর করার পরিকল্পনা রয়েছে।",
+      "action": "Google Search-র হোমপেজ ও Discover feed-এ ইতিমধ্যে যুক্ত AI সার্চ ও ফিড সাজানোর ফিচারগুলো ব্যবহার করে দেখতে পারেন।"
+    },
+    {
+      "id": "17f361105b",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/technology/news/parents-sue-google-over-gemini-use-schools-4338421",
+      "title_en": "Parents sue Google over Gemini use in schools",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 6,
+      "created_at": "2026-12-02T08:30:14.322411+00:00",
+      "headline": "স্কুল account-এ Gemini চালুর অভিযোগে Google-এর বিরুদ্ধে মামলা অভিভাবকদের",
+      "card_text": "অভিভাবকদের দাবি, না জানিয়েই সব স্কুলে Gemini চালু করেছিল Google। তারা স্কুল পণ্য থেকে Gemini সরাতে বা চালুর অনুমতি নিজেদের হাতে চান।",
+      "what": "Reuters-এর প্রতিবেদন অনুযায়ী, টেক্সাসে Google-এর বিরুদ্ধে মামলা করেছেন অভিভাবকরা। দাবি, আগস্টে না জানিয়েই স্কুলে Gemini চালু করে Google, যা নকল সহজ করে ও চিন্তাশক্তি কমায়। নভেম্বরে স্কুল account-এ Gemini ডিফল্টভাবে বন্ধের ঘোষণা দিলেও Google Search-এ AI সারাংশ থাকছে।",
+      "why": "বিশ্বজুড়ে ১৫ কোটির বেশি শিক্ষার্থী স্কুলে Google-এর পণ্য ব্যবহার করে। বড় প্রতিষ্ঠানগুলো কীভাবে পড়াশোনার টুলে AI যুক্ত করছে এবং ব্যবহারকারীরা Search বা স্কুল account-এ AI ফিচার বন্ধ রাখার সুযোগ পাবে কি না, তা এই মামলায় সামনে এসেছে।",
+      "action": "আদালত Google-কে স্কুল পণ্য থেকে Gemini সরাতে বা অভিভাবকদের নিয়ন্ত্রণ দিতে নির্দেশ দেয় কি না, তা নজরে রাখুন।"
+    },
+    {
+      "id": "24e283bec7",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/technology/news/replacing-entry-level-jobs-ai-mistake-says-amazon-cloud-chief-4338426",
+      "title_en": "Replacing entry-level jobs with AI is a mistake, says Amazon cloud chief",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 6,
+      "created_at": "2026-12-02T08:30:30.426311+00:00",
+      "headline": "AWS-র প্রধান বললেন, এন্ট্রি-লেভেল চাকরি AI দিয়ে বদলানো ভুল",
+      "card_text": "যুব কর্মী ও AI একসাথে ব্যবহার করলে উৎপাদন বাড়ে, তবে এন্ট্রি-লেভেল কাজ বাদ দিলে নতুন আইডিয়া কমে যায়।",
+      "what": "AWS-র CEO Matt Garman AFP-কে বললেন, এন্ট্রি-লেভেল কর্মীকে AI দিয়ে বদলানো ভুল। তিনি 'AI native' তরুণ কর্মীদের প্রশংসা করে বলছেন, নতুন নিয়োগগুলো সবচেয়ে উৎপাদনশীল। Amazon গত অক্টোবর থেকে প্রায় ৩০,০০০ চাকরি কেটে ফেলেছে, তবে তা AI নয়, ব্যুরোক্রেসি বলে।",
+      "why": "যদি তুমি এখনই AI স্কিল শিখে না, ভবিষ্যতে এন্ট্রি-লেভেল চাকরি কমে যেতে পারে। তবে AI-তে প্রশিক্ষণ পেলে তুমি কোম্পানির মূল্যবান সম্পদ হয়ে উঠবে, নতুন প্রযুক্তি শিখতে সহজ হবে।",
+      "action": "AWS-র ফ্রি 'AWS Training and Certification' কোর্সে AI/ক্লাউডের বেসিক শিখে নিজের দক্ষতা বাড়াও।"
+    },
+    {
+      "id": "af13306a56",
+      "category": "Business",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/news/dhl-express-opens-eur26m-dhaka-facility-adds-20-electric-vehicles-4338406",
+      "title_en": "DHL Express opens €26m Dhaka facility, adds 20 electric vehicles",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-02T08:32:21.618601+00:00",
+      "headline": "DHL Express-এ €২৬ মিলিয়ন বিনিয়োগ, ঢাকা ফ্যাসিলিটি ও ২০টি ইলেকট্রিক গাড়ি চালু",
+      "card_text": "নতুন সেন্টার ও ইলেকট্রিক যানবাহন দিয়ে ডেলিভারির সময় কমবে, লজিস্টিক চাকরির সুযোগ বাড়বে।",
+      "what": "DHL Express ঢাকা‑তে €২৬ মিলিয়ন (Tk ৩৫০ কোটি‑এর বেশি) বিনিয়োগ করে Joar Sahara‑তে নতুন সুবিধা চালু করেছে। এতে ২০টি ইলেকট্রিক গাড়ি যোগ হয়েছে, মোট ইলেকট্রিক ফ্লিট ৩৯টি, এবং ৫০০ kW সৌর সিস্টেম ও ৪৬টি চার্জিং পয়েন্ট থাকবে।",
+      "why": "বাণিজ্যিক পণ্যের পরিমাণ ২০২৬‑২০৩০ পর্যন্ত বছরে গড়ে ৬.৭ % বাড়বে, অতিরিক্ত $৪২ বিলিয়ন ট্রেড ভলিউমের সম্ভাবনা রয়েছে। ডেলিভারি দ্রুত হবে, পরিবেশ‑সচেতন লজিস্টিকের চাহিদা বাড়বে, ফলে সরবরাহ শৃঙ্খল, ইলেকট্রিক যানবাহন রক্ষণাবেক্ষণ বা সৌর এনার্জি ক্ষেত্রে চাকরি ও স্টার্ট‑আপের সুযোগ বাড়বে।",
+      "action": "DHL ক্যারিয়ার পেজে নজর রাখুন, লজিস্টিক ও ইলেকট্রিক গাড়ি রক্ষণাবেক্ষণ কোর্সে ভর্তি হন, অথবা ই‑কমার্স শিপিং সেবা ব্যবহার করে খরচ কমান।"
+    },
+    {
+      "id": "4dafd80f5e",
+      "category": "Sports",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/sports/cricket/news/shastri-prasad-and-bhogle-hit-back-after-gambhir-says-ex-players-views-have-no-value-4338356",
+      "title_en": "Shastri, Prasad and Bhogle hit back after Gambhir says ex-players' views have 'no value'",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 6,
+      "created_at": "2026-12-02T08:33:38.891463+00:00",
+      "headline": "New Zealand-এ ০-০ ড্রয়ে India-র WTC ফাইনাল ঝুঁকিতে, Gambhir-এর মন্তব্যে বিতর্ক",
+      "card_text": "বাকি সিরিজে Australia-কে ৫-০ হারালেও ফাইনাল নিশ্চিত নয়। এর মধ্যেই Siraj ও Jadeja-কে বসানো নিয়ে সমালোচকদের সাথে প্রকাশ্য দ্বন্দ্বে জড়িয়েছেন কোচ Gambhir।",
+      "what": "New Zealand-এ দুই টেস্টের একটিতেও ২০ উইকেট নিতে পারেনি India, তাই সিরিজ শেষ হয়েছে ০-০ ড্রয়ে। Siraj ও Jadeja-কে বসিয়ে রাখায় সমালোচনা হলে কোচ Gautam Gambhir বলেন, সাবেক ক্রিকেটারদের মতামতের কোনো মূল্য নেই। এর জবাবে X-এ পাল্টা মন্তব্য করেন Ravi Shastri, Venkatesh Prasad ও Harsha Bhogle।",
+      "why": "এই ড্রয়ে আগামী বছরের WTC ফাইনালে India-র ওঠার সম্ভাবনা কমে গেছে। Australia-র বিপক্ষে শেষ সিরিজে ৫-০ জিতলেও ফাইনাল নিশ্চিত নয়। Gambhir-এর অধীনে T20 World Cup ধরে রাখলেও ২০২৪ সালে New Zealand ও গত বছর South Africa-র কাছে ঘরের মাঠে টেস্টে হোয়াইটওয়াশ হয়েছে তারা।",
+      "action": ""
     }
   ]
 }
