@@ -1,99 +1,7 @@
 {
-  "generated_at": "2026-12-02T22:18:19.495322+00:00",
+  "generated_at": "2026-12-03T06:02:27.493465+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "cff2bf11f4",
-      "category": "Business",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/business/news/european-asian-banks-boost-spending-data-repatriation-loosen-dependence-us-providers-4336676",
-      "title_en": "European, Asian banks to boost spending on 'data repatriation' to loosen dependence on US providers",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "openrouter",
-      "created_at": "2026-11-30T12:39:56.361272+00:00",
-      "headline": "ইউরোপ, এশিয়ার ব্যাংক ডেটা ফেরাতে খরচ বাড়াবে ৫১%",
-      "bullets": [
-        "Data repatriation মানে ডেটা নিজের দেশে ফিরিয়ে আনা।",
-        "বার্ষিক খরচ বাড়বে ৫১%, ২০২৯ সালে গড়ে ১৯৬ মিলিয়ন ডলার।",
-        "দাম বা চাকরিতে প্রভাব খবরে বলা হয়নি।"
-      ],
-      "hook": "ব্যাংকগুলো কেন ডেটা ফিরিয়ে আনছে?",
-      "answers": [
-        "ইউরোপ ও এশিয়ার বড় ব্যাংক ডেটা ফেরাতে খরচ বাড়াবে; US provider-এর উপর নির্ভরতা কমাতেই এটা।",
-        "খবরে সাধারণ মানুষের দাম, চাকরি বা টাকার লাভ-ক্ষতির তথ্য নেই।",
-        "প্রতিবেদন অনুযায়ী ব্যাংকগুলো ২০২৯ সালের মধ্যে খরচ বাড়াবে।"
-      ]
-    },
-    {
-      "id": "2d5a7aaa61",
-      "category": "Sports",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/sports/cricket/news/five-crore-consolation-pakistan-shaheens-and-the-end-rising-stars-4336736",
-      "title_en": "Five-crore consolation for Pakistan Shaheens, and the end of 'Rising Stars'",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "openrouter",
-      "created_at": "2026-11-30T12:40:31.635519+00:00",
-      "headline": "Naqvi Pakistan Shaheens-কে দেবেন PKR ৫ কোটি পুরস্কার",
-      "bullets": [
-        "PKR মানে পাকিস্তানের মুদ্রা।",
-        "Pakistan Shaheens ফাইনালে উঠেছিল অপরাজিত হয়ে।",
-        "সেমিফাইনালে তারা Bangladesh A-কে হারিয়েছিল।"
-      ],
-      "hook": "Pakistan Shaheens-কে কেন পুরস্কার দেওয়া হলো?",
-      "answers": [
-        "Naqvi Pakistan Shaheens-কে রানার্স-আপ হিসেবে PKR ৫ কোটি নগদ পুরস্কার দেওয়ার ঘোষণা করেছেন।",
-        "এটি অপরাজিত ফাইনাল যাত্রা ও Bangladesh A-কে হারানোর স্বীকৃতি।",
-        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
-      ]
-    },
-    {
-      "id": "45ccf954d3",
-      "category": "Sports",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/sports/football/news/future-stars-emerge-stakes-rise-u-17-world-cup-enters-round-32-4336526",
-      "title_en": "Future stars emerge, stakes rise as U-17 World Cup enters round of 32",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "openrouter",
-      "created_at": "2026-11-30T12:40:50.160882+00:00",
-      "headline": "U-17 World Cup-এ ৪৮ থেকে ৩২ দলে নেমেছে knockout পর্ব",
-      "bullets": [
-        "Knockout round মানে যে পর্বে হারলেই দল বিদায় নেয়।",
-        "৪৮ দলের মধ্যে ৩২ দল প্রথম knockout পর্বে উঠেছে।",
-        "১২ গ্রুপ জয়ী ও দ্বিতীয় দল, সঙ্গে ৮ সেরা তৃতীয় দল উঠেছে।"
-      ],
-      "hook": "U-17 World Cup-এর পরের ধাপ কোন ৩২ দলের?",
-      "answers": [
-        "U-17 World Cup-এর ২১তম আসর চলছে Qatar-এ। ৪৮ দল থেকে ৩২ দল knockout পর্বে উঠেছে।",
-        "Knockout মানে হারলেই বিদায়, তাই এই ৩২ দলের প্রতিটি ম্যাচই এখন নির্ণায়ক।",
-        "এরপর কী হবে বা কোন দল কার বিপক্ষে খেলবে, তা খবরে জানানো হয়নি।"
-      ]
-    },
-    {
-      "id": "8aca65860e",
-      "category": "AI",
-      "source": "Google AI",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-      "title_en": "How agents are reshaping software engineering",
-      "status": "নিশ্চিত",
-      "sources_count": 1,
-      "provider": "groq",
-      "created_at": "2026-11-30T21:09:25.389270+00:00",
-      "headline": "Agents-কে সফটওয়্যার ইঞ্জিনিয়ারিং পুনর্গঠন করছে",
-      "bullets": [
-        "Agents মানে স্বয়ংক্রিয় প্রোগ্রাম যা নির্দিষ্ট কাজ করে।",
-        "লেখায় এজেন্টগুলো সফটওয়্যার ইঞ্জিনিয়ারিং বদলাচ্ছে।",
-        "এ বিষয়ে এখনো বিস্তারিত জানানো হয়নি।"
-      ],
-      "hook": "এজেন্টগুলো কীভাবে সফটওয়্যার ডেভেলপমেন্ট বদলাবে?",
-      "answers": [
-        "এটি এজেন্ট (স্বয়ংক্রিয় প্রোগ্রাম) কীভাবে সফটওয়্যার ইঞ্জিনিয়ারিং পরিবর্তন করছে তা নিয়ে একটি রিপোর্ট।",
-        "এ বিষয়ে এখনো কিছু জানানো হয়নি।",
-        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
-      ]
-    },
     {
       "id": "3eadcaf1ef",
       "category": "AI",
@@ -1087,6 +995,74 @@
       "what": "Google Gemini 4 Live প্রথম উত্তরের লেটেন্সি ০.৩৯ সেকেন্ডে নামিয়ে ৩ গুণ দ্রুত করেছে, আর Gemini 4 Live Translate ৭০‑এর বেশি ভাষায় অনুবাদ সময় ৩.২ সেকেন্ড থেকে ১.৮৩ সেকেন্ডে কমিয়ে প্রায় ২ গুণ দ্রুত হয়েছে।",
       "why": "দ্রুত ভয়েস রেসপন্স এবং রিয়েল‑টাইম অনুবাদ মানে কথোপকথন, ভাষা শিখা, ভ্রমণ বা কন্টেন্ট তৈরি করার সময় আর অপেক্ষা না করে কাজ শেষ করা যাবে। অ্যাপের মাধ্যমে ফ্রি ব্যবহার করা যায়, তাই কোনো অতিরিক্ত খরচ নেই।",
       "action": "Gemini অ্যাপ আপডেট করে Live ও Live Translate ফিচার চালু করুন; সেটিংসে ভাষা ও ভয়েস অপশন কাস্টমাইজ করে তৎক্ষণাৎ ব্যবহার শুরু করুন।"
+    },
+    {
+      "id": "c3f4a4d6dd",
+      "category": "AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "title_en": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-03T06:01:22.176425+00:00",
+      "headline": "OpenAI-র Grok Build-এ মডেল অ্যাক্সেস থাকবে, Astra-ও বিস্তৃত হবে",
+      "card_text": "কোডিং AI আর বন্ধ হবে না; ফ্রিল্যান্সাররা এখন বেশি মডেল ব্যবহার করতে পারবে।",
+      "what": "OpenAI নভেম্বর ১২‑এর কাট‑অফ বাতিল করে, SpaceX‑এর ক্রয়কৃত Cursor (এখন Grok Build)‑এ মডেলগুলো চালু রাখবে এবং Astra মডেলগুলোকে আরও ডেভেলপার ও ব্যবসার জন্য উন্মুক্ত করবে।",
+      "why": "কোডিং প্রজেক্টে AI সহায়তা দরকার এমন ছাত্র ও ফ্রিল্যান্সারদের কাজ থামবে না; নতুন Astra মডেল দিয়ে আরও জটিল কোড জেনারেট করা যাবে। ব্যবহার করতে OpenAI অ্যাকাউন্ট দরকার, অতিরিক্ত কোনো ডিভাইস লাগবে না।",
+      "action": "OpenAI অ্যাকাউন্টে লগইন করে Grok Build (Cursor) খুলে মডেল ব্যবহার করুন; Astra মডেল রিলিজের আপডেটের জন্য OpenAI ব্লগ ফলো করুন।"
+    },
+    {
+      "id": "f2921a4160",
+      "category": "AI",
+      "source": "OpenAI",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "title_en": "The demand for frontier intelligence",
+      "status": "নিশ্চিত",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 6,
+      "created_at": "2026-12-03T06:01:55.307746+00:00",
+      "headline": "ব্যবসায় OpenAI-এর reasoning model-এর ব্যবহার ৭ মাসে ৩ গুণ বেড়েছে",
+      "card_text": "জটিল কাজ সামলাতে engineering ও IT খাতের কর্মীরাই এই AI মডেল সবচেয়ে বেশি ব্যবহার করছেন। কঠিন সমস্যা সমাধানে AI-এর চাহিদা দ্রুত বাড়ছে।",
+      "what": "OpenAI-এর গবেষণায় দেখা গেছে, GPT-5.5, GPT-5.6 ও GPT-6 আসার পর ব্যবসায় reasoning model-এর ব্যবহার ৭ মাসে ৩ গুণ বেড়েছে। এপ্রিল থেকে নভেম্বরে মোট AI অনুরোধ ১.৪ গুণ বাড়লেও সক্রিয় ব্যবহারকারীপ্রতি সাপ্তাহিক অনুরোধ বেড়েছে ৩.৫ গুণ।",
+      "why": "জটিল সমস্যা সমাধানেই engineering, IT ও গবেষণা খাতে এই মডেলগুলোর ব্যবহার সবচেয়ে বেশি। প্রযুক্তি খাতে পড়াশোনা বা ফ্রিল্যান্সিংয়ের জন্য সাধারণ কাজের পাশাপাশি জটিল সমস্যায় AI ব্যবহারের দক্ষতা এখন বেশ গুরুত্বপূর্ণ।",
+      "action": "engineering, IT বা গবেষণার মতো জটিল কাজে reasoning model ব্যবহারের চর্চা করতে পারেন।"
+    },
+    {
+      "id": "9dcf29b20c",
+      "category": "Tech",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "title_en": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 7,
+      "created_at": "2026-12-03T06:02:14.993939+00:00",
+      "headline": "Apple-এর iPhone Duo-তে স্ক্রিন ফাটল, স্টোরে রিপ্লেসমেন্ট স্ক্রিনের সংকট",
+      "card_text": "নতুন iPhone Duo-তে স্ক্রিন ফাটার পর মেরামতের পার্টসও নেই। Apple-এর অভ্যন্তরীণ মেমোতে বলা হয়েছে, এই সংকট শিগগিরই সমাধান হবে।",
+      "what": "Bloomberg-এর প্রতিবেদন অনুযায়ী, Apple-এর প্রথম ফোল্ডেবল ফোন iPhone Duo-র কিছু ডিভাইসে স্ক্রিন ফাটার সমস্যা দেখা দিয়েছে। প্রথমে পুরো ফোন বদলে দেওয়ার কথা ছিল, তবে পরে Apple মেরামত করার সিদ্ধান্ত নেয়। এখন স্টোরগুলোতে রিপ্লেসমেন্ট স্ক্রিনের ঘাটতি দেখা যাচ্ছে।",
+      "why": "ফোল্ডেবল ফোন কেনার আগে ডিসপ্লে টেকসই কি না এবং নষ্ট হলে দ্রুত মেরামত সম্ভব কি না, তা বিবেচনা করা জরুরি। সমস্যার সত্ত্বেও iPhone Duo বর্তমানে Samsung-এর ফোল্ডেবল মডেলের চেয়ে বেশি বিক্রি হচ্ছে।",
+      "action": "iPhone Duo কেনার পরিকল্পনা থাকলে স্ক্রিনের সমস্যা ও পার্টসের ঘাটতি সমাধান হওয়া পর্যন্ত অপেক্ষা করতে পারেন।"
+    },
+    {
+      "id": "edce90d64a",
+      "category": "Business",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "title_en": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 6,
+      "created_at": "2026-12-03T06:02:26.537893+00:00",
+      "headline": "Black Friday-তে অনলাইন বিক্রি রেকর্ড $১৩.১ বিলিয়ন, Cyber Monday-তে $১৫.৬ বিলিয়ন",
+      "card_text": "AI রেফারেল ট্র্যাফিক ৫১% বেড়েছে, আর AI-এর মাধ্যমে আসা ক্রেতারা গড়ে ২০% বেশি খরচ করছেন।",
+      "what": "Adobe রিপোর্ট অনুযায়ী, Black Friday-তে অনলাইন শপিং $১৩.১ বিলিয়ন হয়েছে, যা গত বছরের তুলনায় ১১.১% বেশি। Cyber Monday-তে বিক্রি $১৫.৬ বিলিয়ন ছুঁয়ে প্রথমবার $১৫ বিলিয়ন সীমা অতিক্রম করেছে। NRF-এর তথ্যমতে, পাঁচ দিন ধরে ২১৯.৭ মিলিয়ন মানুষ শপিং করেছে, যাদের মধ্যে ১৩২ মিলিয়ন অনলাইনে কেনাকাটা করেছেন।",
+      "why": "এত বড় অনলাইন বিক্রি ই-কমার্স বাজারের দ্রুত প্রসারের ইঙ্গিত দেয়। AI ব্যবহার করে পণ্য খোঁজা এবং বিক্রি বাড়ানোর প্রবণতা বাড়ছে। তরুণ উদ্যোক্তাদের জন্য AI-চালিত মার্কেটিং ও ড্রপশিপিং মডেল শেখা লাভজনক হতে পারে। এছাড়া আন্তর্জাতিক ই-কমার্সে কর্মসংস্থানের সুযোগও বাড়ছে।",
+      "action": "Jasper বা Copy.ai-এর মতো AI টুল ব্যবহার করে নিজের ছোট অনলাইন শপ শুরু করুন, অথবা স্থানীয় ই-কমার্স প্ল্যাটফর্মে AI রিকমেন্ডেশন ফিচারগুলো দেখে নিন।"
     }
   ]
 }
