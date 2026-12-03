@@ -9,7 +9,8 @@ import requests
 from common import DRAFTS_PATH, LATEST_PATH, SEEN_PATH, load_json, now_iso, save_json
 
 TIMEOUT = 60
-MIN_SCORE = 6  # usefulness 0-10; below this the story is skipped, not posted
+MIN_SCORE = 7  # usefulness 0-10; below this the story is skipped, not posted (raised from 6: ~30 drafts/day vs 6 posts/day)
+RECENT_COUNT = 25  # last N headlines shown to the AI so it can skip repeats of the same story
 LIMITS = {"headline": 90, "card_text": 190, "what": 320, "why": 320, "action": 260}
 
 FOCUS = {
@@ -27,14 +28,17 @@ STEP 1 - JUDGE. Give "score" 0-10 for usefulness to this reader.
 9-10: something they can use or do this week (free tool/model, price drop, new job skill, money change).
 6-8: real news they would talk about with friends.
 0-5: niche, gossip, foreign-only drama, or no clear value for them.
-If score is below 6, return ONLY {"score": N, "skip_reason": "short English reason"}.
+Shopping deals and discounts on consumer products in US stores (speakers, games, gadgets): score 0-3.
+Sports gossip, coach or player arguments, social media fights: score 0-4.
+If the article is the SAME story or event as one in the RECENT list (even from another outlet or worded differently), return score 0 with skip_reason "duplicate".
+If score is below 7, return ONLY {"score": N, "skip_reason": "short English reason"}.
 
-STEP 2 - WRITE (score 6+). Fields:
+STEP 2 - WRITE (score 7+). Fields:
 - headline (max 85 chars): who + did what + the number/effect that matters. No question mark, no emoji.
 - card_text (max 180 chars): 1-2 short sentences shown on the image. Say what it means for the reader. Must add something the headline does not.
 - what (max 300): 2-3 short sentences. What happened, with the key numbers.
 - why (max 300): why a young Bangladeshi should care. Practical: cost, access, skill, money, what changes.
-- action (max 250): one concrete thing they can do or watch for. Use "" if there is truly nothing.
+- action (max 250): one concrete thing they can do or watch for. Use "" if there is truly nothing. Empty is better than generic advice such as "watch the match", "follow the news", "check the website", "use a hashtag". Never give investment or buying advice (no "grab the opportunity", "invest now").
 
 FACTS
 - Use ONLY facts in the article text. Never invent numbers, dates, names, quotes, prices or Bangladesh availability.
@@ -50,6 +54,8 @@ BANGLA STYLE
 - Suffix on an English name uses a hyphen: Nvidia-র, Jensen Huang-কে. The SUBJECT of a sentence takes no suffix: "Jansen অবসর নিলেন", never "Jansen-কে অবসর নিলেন".
 - Keep popular English words as people say them: AI, chip, app, free, startup, update, model, account.
 - Counts, years and scores in Bengali digits (২-১, ২০২৭, ৫১%). Money as in the source ($830,000).
+- Never convert units. Keep "million" and "billion" as মিলিয়ন and বিলিয়ন. Never turn them into লাখ or কোটি (a wrong conversion makes a false number). Use কোটি or লাখ only if the article itself uses taka crore or lakh.
+- Do not put a suffix on every item in a list. Use "Docs, Sheets ও Slides", not "Docs-র, Sheets-র, Slides-র". Write "Dots agent", not "Dots-এজেন্ট".
 
 Return ONLY valid JSON: {"score": 8, "headline": "...", "card_text": "...", "what": "...", "why": "...", "action": "..."}
 
@@ -66,7 +72,7 @@ Article: "Seattle crossed line with wife insults, says 49ers player."
 
 POLISH_PROMPT = """You are the Bangla editor of BAAYAN. Below is a JSON draft. Rewrite ONLY the Bangla wording so it reads natural and fluent, like a smart Bangladeshi friend explaining it.
 Fix grammar, verb forms, wrong suffixes (a sentence subject takes no -কে/-র suffix) and stiff translated phrasing.
-Do NOT change any fact, number, name or meaning. Do not add information. Keep English names in English letters with hyphen suffixes (Nvidia-র). Keep every length limit: headline 85, card_text 180, what 300, why 300, action 250 characters. Keep action empty if it is empty.
+Do NOT change any fact, number, name or meaning. Do not add information. Never convert million/billion into লাখ/কোটি. Keep English names in English letters with hyphen suffixes (Nvidia-র). Keep every length limit: headline 85, card_text 180, what 300, why 300, action 250 characters. Keep action empty if it is empty.
 Return ONLY the same JSON shape: {"headline": "...", "card_text": "...", "what": "...", "why": "...", "action": "..."}"""
 
 # ---------- status (decided by code, not AI) ----------
@@ -293,23 +299,25 @@ def ask(system: str, prompt: str, first: str | None = None) -> tuple[dict | None
 
 
 # ---------- drafting ----------
-def build_prompt(item: dict, feedback: list[str] | None = None) -> str:
+def build_prompt(item: dict, feedback: list[str] | None = None, recent: list[str] | None = None) -> str:
     text = item.get("text") or item.get("summary", "")
     p = (f"Category: {item['category']}\nSource: {item['source']}\nTitle: {item['title']}\n"
          f"Published: {item.get('published', '')}\n\nArticle text:\n{text[:3500]}\n\n"
          f"Angle for this category: {FOCUS.get(item['category'], FOCUS['Tech'])}")
+    if recent:
+        p += "\n\nRECENT (already posted or queued, skip duplicates of these):\n- " + "\n- ".join(recent)
     if feedback:
         p += "\n\nYour previous attempt was rejected. Fix these and return the JSON again:\n- " + "\n- ".join(feedback)
     return p
 
 
-def draft(item: dict) -> tuple[dict | None, str | None, int | None, str]:
+def draft(item: dict, recent: list[str] | None = None) -> tuple[dict | None, str | None, int | None, str]:
     """Returns (fields, provider, score, note). fields None = skipped or failed."""
     source_text = f"{item['title']} {item.get('text') or item.get('summary', '')}"
     feedback = None
     provider = None
     for attempt in range(2):
-        d, provider = ask(SYSTEM_PROMPT, build_prompt(item, feedback))
+        d, provider = ask(SYSTEM_PROMPT, build_prompt(item, feedback, recent))
         if not d:
             return None, None, None, "failed"
         try:
@@ -349,7 +357,8 @@ def main() -> None:
     for item in items:
         if item["id"] in done:
             continue
-        fields, provider, score, note = draft(item)
+        recent = [d["headline"] for d in drafts[-RECENT_COUNT:]]
+        fields, provider, score, note = draft(item, recent)
         if not fields:
             print(f"[{note.upper()[:12]}] {item['title'][:60]} (score={score})")
             if note == "failed":  # provider outage: retry next run. Skips/validation fails are final.
