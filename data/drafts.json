@@ -1,53 +1,7 @@
 {
-  "generated_at": "2026-12-03T10:01:45.340849+00:00",
+  "generated_at": "2026-12-03T14:04:18.883981+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "751a33812e",
-      "category": "Tech",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/technology/news/digital-security-economic-imperative-4336861",
-      "title_en": "Digital security is an economic imperative",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "gemini",
-      "created_at": "2026-11-30T21:10:18.745853+00:00",
-      "headline": "The Daily Star বলেছে অর্থনীতির জন্য Digital security জরুরি",
-      "bullets": [
-        "Digital security মানে অনলাইন ব্যবস্থা নিরাপদ রাখা।",
-        "প্রতিদিনের অর্থনীতি Digital system-এর ওপর নির্ভরশীল।",
-        "সিস্টেম অচল বা অনিরাপদ হলে আর্থিক কাজ চালু রাখা কঠিন।"
-      ],
-      "hook": "Digital system অচল হলে আমাদের অর্থনীতির কী হবে?",
-      "answers": [
-        "The Daily Star-এর এই লেখায় বলা হয়েছে, প্রতিদিনের অর্থনীতির জন্য Digital security খুব জরুরি।",
-        "নির্ভরশীল Digital system অচল বা অনিরাপদ হলে আমাদের দৈনন্দিন আর্থিক কাজ ব্যাহত হতে পারে।",
-        "এ বিষয়ে এখনো কিছু জানানো হয়নি।"
-      ]
-    },
-    {
-      "id": "369c25fbb6",
-      "category": "Tech",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/technology/news/changan-launches-locally-made-cs75-pro-unveils-electric-nevo-q05-4335886",
-      "title_en": "Changan launches locally made CS75 Pro, unveils electric Nevo Q05",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "openrouter",
-      "created_at": "2026-11-30T21:10:52.627396+00:00",
-      "headline": "Changan বাংলাদেশে তৈরি CS75 Pro লঞ্চ, EV Nevo Q05 উন্মোচন করল",
-      "bullets": [
-        "EV মানে ইলেকট্রিক গাড়ি।",
-        "CS75 Pro-এ মোট সাতটি আসন রয়েছে।",
-        "Nevo Q05-এর দাম বা বিক্রির সময় জানানো হয়নি।"
-      ],
-      "hook": "Changan কী দুটি নতুন গাড়ি দেখাল?",
-      "answers": [
-        "এটা Changan-এর দুটি নতুন গাড়ি: বাংলাদেশে তৈরি CS75 Pro এবং EV Nevo Q05।",
-        "দাম, চাকরি বা খরচের কোনো তথ্য খবরে নেই।",
-        "Nevo Q05 এখনো উন্মোচন করা হয়েছে; কখন বিক্রি হবে তা জানানো হয়নি।"
-      ]
-    },
     {
       "id": "56fc1d06f0",
       "category": "Business",
@@ -1057,6 +1011,40 @@
       "what": "২ ডিসেম্বর চালু হওয়া Spotify Wrapped ২০২৬-এ এসেছে Audio Twin ফিচার। গান শোনার ইতিহাস দেখে এটি ভিন্ন দেশের আরেকজন শ্রোতার সাথে মিল খুঁজে দেয়। এতে ওই ব্যক্তির শহর, বয়স, রাশি, Spotify-তে যোগ দেওয়ার সময় আর সবচেয়ে বেশি শোনা গানগুলোর একটি দেখা যায়।",
       "why": "একই রুচির শ্রোতার তালিকা থেকে নতুন গান খুঁজে পেতে এটি ব্যবহার করা যায়। তবে Spotify ওই ব্যক্তির নাম বা প্রোফাইল দেখায় না, আর যোগাযোগেরও কোনো সুযোগ দেয় না। ফিচারটি পেতে ব্যবহারকারীর বয়স ১৮ বছর বা তার বেশি হতে হবে।",
       "action": "আপনার বয়স ১৮ বছর বা তার বেশি হলে Spotify app-এ Wrapped ২০২৬ খুলে নিজের Audio Twin দেখে নিতে পারেন।"
+    },
+    {
+      "id": "7acc6a933d",
+      "category": "Jobs",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/news/bgmea-advises-factory-owners-not-go-mass-layoffs-4339431",
+      "title_en": "BGMEA advises factory owners not to go for mass layoffs",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-03T14:01:55.252698+00:00",
+      "headline": "BGMEA-র সতর্কবার্তা: গার্মেন্ট ফ্যাক্টরিতে মাসিক ছাঁটাই বন্ধ, ১,৪০৩ কর্মী ইতিমধ্যে ছাঁটাই",
+      "card_text": "১ ডিসেম্বর থেকে নতুন বেতন কাঠামো কার্যকর হবে; তবে শ্রমিকদের চাকরি সুরক্ষার জন্য আইন মেনে চলতে হবে।",
+      "what": "BGMEA ফ্যাক্টরি মালিকদের জানিয়েছে, ১ ডিসেম্বর থেকে নতুন বেতন কাঠামো কার্যকর হওয়ায় শ্রমিকদের ছাঁটাই করা যাবে না। তবে নভেম্বর মাসে ইতিমধ্যে ১,৪০৩ কর্মী ছাঁটাই হয়েছে। মালিকদের শ্রম আইন মেনে চলতে, DIFE ও পুলিশকে জানাতে হবে।",
+      "why": "গার্মেন্ট সেক্টরে কাজের সুযোগ খুঁজছেন তরুণদের জন্য এই নির্দেশনা খুবই গুরুত্বপূর্ণ—যদি কোনো ফ্যাক্টরি শ্রম আইন লঙ্ঘন করে, চাকরি ঝুঁকিতে পড়ে। তাই নিয়োগকর্তার রেকর্ড আগে থেকেই যাচাই করা উচিত।",
+      "action": "গার্মেন্ট চাকরি খুঁজছেন? সম্ভাব্য নিয়োগকর্তার শ্রম আইন মেনে চলা রেকর্ড যাচাই করুন এবং বিকল্প সেক্টরে স্কিল আপডেটের জন্য টেক বা সেবা প্রশিক্ষণ নিন।"
+    },
+    {
+      "id": "b467367e42",
+      "category": "Business",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/news/bangladesh-bank-orders-tighter-security-atm-crm-booths-amid-rise-crime-4339426",
+      "title_en": "Bangladesh Bank orders tighter security at ATM, CRM booths amid rise in crime",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-03T14:03:31.514398+00:00",
+      "headline": "Bangladesh Bank ATM ও CRM-এ নিরাপত্তা বাড়াতে নির্দেশ দিল, গ্রাহক রক্ষা নিশ্চিত",
+      "card_text": "ATM ও ক্যাশ রিসাইক্লিং মেশিনে অতিরিক্ত গার্ড ও সিসিটিভি ক্যামেরা লাগবে; তাই নগদ তোলার সময় সতর্ক থাকুন।",
+      "what": "Bangladesh Bank সব শিডিউলড ব্যাংকে ATM ও CRM বুথের নিরাপত্তা শক্ত করার নির্দেশ দিয়েছে। সাম্প্রতিক সময়ে ব্যাংক সার্ভিস পয়েন্টের কাছাকাছি অপরাধ বাড়ার খবর এসেছে; গত মাসে ১০৪টি Grameen Bank শাখা ক্ষতিগ্রস্ত এবং ২৯টি শাখা নিরাপত্তা সমস্যার কারণে বন্ধ হয়েছে।",
+      "why": "নগদ তোলার সময় নিরাপত্তা ঝুঁকি বাড়তে পারে, ফলে লাইন দীর্ঘ হতে পারে বা গার্ডের উপস্থিতি বাড়তে পারে। এছাড়া ডিজিটাল পেমেন্ট ব্যবহার করে নগদ ঝুঁকি কমানো যায়, যা তরুণদের জন্য সুবিধাজনক।",
+      "action": "ATM ব্যবহার করার সময় ক্যামেরা ও গার্ডের উপস্থিতি যাচাই করুন; সন্দেহজনক কিছু দেখলে ব্যাংকের হেল্পলাইনকে জানান। অথবা মোবাইল ব্যাংকিং ও ডিজিটাল পেমেন্ট বেশি ব্যবহার করুন।"
     }
   ]
 }
