@@ -3,7 +3,7 @@
 Needs secrets: FB_PAGE_TOKEN, FB_PAGE_ID (Facebook) and IG_USER_ID (Instagram).
 Facebook uses a PAGE access token (a user token is auto-swapped for the Page token).
 Missing values = that platform is skipped safely.
-Both platforms: caption says "link in comments", the bot posts the link as a comment.
+Instagram caption says "link in bio" (bot also comments the link). Facebook caption contains the link directly; no FB comment unless FB_LINK_COMMENT=1.
 """
 import os
 import re
@@ -20,6 +20,7 @@ SYNCED_PATH = f"{DATA_DIR}/synced.json"
 SITE_URL = os.environ.get("SITE_URL", "https://baayan-omega.vercel.app").rstrip("/")
 POSTS_PER_RUN = int(os.environ.get("POSTS_PER_RUN", "2"))
 MAX_AGE_HOURS = 24
+FB_MAX_FAILS = 3  # stop retrying Facebook for a story after this many failed runs (stops it blocking new posts)
 TAGS = {"Tech": "#টেক #Tech", "AI": "#এআই #AI", "Business": "#বিজনেস #Business",
         "Sports": "#স্পোর্টস #Sports", "Jobs": "#চাকরি #Jobs"}
 
@@ -28,7 +29,7 @@ def site_link(d: dict) -> str:
     return f"{SITE_URL}/a/{d['id']}"
 
 
-def caption(d: dict) -> str:
+def caption(d: dict, platform: str = "ig") -> str:
     if d.get("what"):  # v2 drafts
         lines = [d["headline"], "", d["what"], ""]
         if d.get("why"):
@@ -44,7 +45,10 @@ def caption(d: dict) -> str:
     lines += [f"স্ট্যাটাস: {d.get('status', 'নিশ্চিত')}", f"সূত্র: {d['source']}"]
     head = "\n".join(lines).rstrip()
 
-    tail = f"\n\nপুরো খবর: লিংক কমেন্টে 👇\n\n#BAAYAN #বয়ান {TAGS.get(d['category'], '')}"
+    # Instagram: comment/caption URLs are never clickable, so point to the bio link.
+    # Facebook: URLs in a post caption are clickable, so the link goes straight in the caption.
+    link_line = f"পুরো খবর: {site_link(d)}" if platform == "fb" else "পুরো খবর: লিংক বায়োতে 🔗"
+    tail = f"\n\n{link_line}\n\n#BAAYAN #বয়ান {TAGS.get(d['category'], '')}"
     if len(head) + len(tail) > 2000:  # trim the body, never the hashtags
         head = head[: 2000 - len(tail) - 1].rstrip() + "…"
     return head + tail
@@ -197,7 +201,7 @@ def comment_facebook(object_id: str, d: dict) -> None:
 def post_facebook(d: dict, url: str) -> bool:
     try:
         r = requests.post(f"{FB_GRAPH}/{os.environ['FB_PAGE_ID']}/photos", data={
-            "url": url, "caption": caption(d), "access_token": fb_page_token()}, timeout=60)
+            "url": url, "caption": caption(d, "fb"), "access_token": fb_page_token()}, timeout=60)
     except requests.RequestException as e:
         fb_log_error("FB ERROR", exc=e)
         return False
@@ -211,7 +215,8 @@ def post_facebook(d: dict, url: str) -> bool:
     post_id = j.get("post_id") or j.get("id")
     if not post_id:
         print(f"[FB WARNING] Photo accepted but no post id returned: {_redact(r.text[:300])}")
-    comment_facebook(post_id, d)
+    if os.environ.get("FB_LINK_COMMENT") == "1":  # off by default: link is in the caption
+        comment_facebook(post_id, d)
     print(f"[FB] Posted {post_id}")
     return True
 
@@ -283,7 +288,8 @@ def main() -> None:
 
     def pending_for(d):
         p = posted.get(d["id"], {})
-        return (fb_on and "fb" not in p) or (ig_on and "ig" not in p)
+        fb_pending = fb_on and "fb" not in p and p.get("fb_fail", 0) < FB_MAX_FAILS
+        return fb_pending or (ig_on and "ig" not in p)
 
     pending = [d for d in drafts if pending_for(d) and is_fresh(d)
                and os.path.exists(f"cards/{d['id']}.jpg")
@@ -297,8 +303,13 @@ def main() -> None:
             print(f"[SKIP] Image not public yet: {url}")
             continue
         rec = posted.setdefault(d["id"], {})
-        if fb_on and "fb" not in rec and post_facebook(d, url):
-            rec["fb"] = now_iso()
+        if fb_on and "fb" not in rec and rec.get("fb_fail", 0) < FB_MAX_FAILS:
+            if post_facebook(d, url):
+                rec["fb"] = now_iso()
+                rec.pop("fb_fail", None)
+            else:
+                rec["fb_fail"] = rec.get("fb_fail", 0) + 1
+                print(f"[FB] Failed {rec['fb_fail']}/{FB_MAX_FAILS} for this story.")
         if ig_on and "ig" not in rec and post_instagram(d, url):
             rec["ig"] = now_iso()
         print(f"Posted: {d['headline'][:50]} -> {list(rec)}")
