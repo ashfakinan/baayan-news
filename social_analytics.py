@@ -65,53 +65,65 @@ def collect_instagram(token: str, ig_user_id: str, since: int, until: int) -> di
         token,
         {"fields": "username,followers_count"},
     )
-    metrics = ["reach", "views", "accounts_engaged", "total_interactions", "profile_views"]
-    insights = graph_get(
-        f"{ig_user_id}/insights",
-        token,
-        {
-            "metric": ",".join(metrics),
-            "period": "total_over_range",
-            "since": since,
-            "until": until,
-        },
-    )
-    rows = insights.get("data", [])
-    return {
+    result = {
         "username": account.get("username"),
         "followers": account.get("followers_count"),
         "period_days": 7,
-        "reach": latest_metric_value(rows, "reach"),
-        "views": latest_metric_value(rows, "views"),
-        "accounts_engaged": latest_metric_value(rows, "accounts_engaged"),
-        "total_interactions": latest_metric_value(rows, "total_interactions"),
-        "profile_views": latest_metric_value(rows, "profile_views"),
+        "reach": None,
+        "views": None,
+        "accounts_engaged": None,
+        "total_interactions": None,
+        "profile_views": None,
     }
+    metrics = ["reach", "views", "accounts_engaged", "total_interactions", "profile_views"]
+    try:
+        insights = graph_get(
+            f"{ig_user_id}/insights",
+            token,
+            {
+                "metric": ",".join(metrics),
+                "period": "total_over_range",
+                "since": since,
+                "until": until,
+            },
+        )
+        rows = insights.get("data", [])
+        for metric in metrics:
+            result[metric] = latest_metric_value(rows, metric)
+    except MetaAPIError as exc:
+        result["insights_error"] = str(exc)
+    return result
 
 
 def collect_facebook(token: str, page_id: str, since: int, until: int) -> dict:
     page = graph_get(page_id, token, {"fields": "name,followers_count"})
-    insights = graph_get(
-        f"{page_id}/insights",
-        token,
-        {
-            "metric": "page_total_media_view_unique",
-            "period": "week",
-            "since": since,
-            "until": until,
-        },
-    )
-    rows = insights.get("data", [])
-    return {
+    result = {
         "page_name": page.get("name"),
         "followers": page.get("followers_count"),
         "period_days": 7,
-        "unique_media_viewers": latest_metric_value(rows, "page_total_media_view_unique"),
+        "unique_media_viewers": None,
         "reach_metric_note": (
             "Unique media viewers; closest current Page-level reach proxy. "
             "Not directly interchangeable with legacy page_impressions_unique."
         ),
     }
+    try:
+        insights = graph_get(
+            f"{page_id}/insights",
+            token,
+            {
+                "metric": "page_total_media_view_unique",
+                "period": "week",
+                "since": since,
+                "until": until,
+            },
+        )
+        result["unique_media_viewers"] = latest_metric_value(
+            insights.get("data", []), "page_total_media_view_unique"
+        )
+    except MetaAPIError as exc:
+        result["insights_error"] = str(exc)
+    return result
 
 
 def main() -> None:
