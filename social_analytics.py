@@ -159,7 +159,10 @@ def main() -> None:
     if ig_user_id:
         try:
             snapshot["instagram"] = collect_instagram(token, ig_user_id, since, until)
-            print("[Instagram] 7-day insights collected.")
+            if snapshot["instagram"].get("insights_error"):
+                print(f"[Instagram INSIGHTS WARNING] {snapshot['instagram']['insights_error']}")
+            else:
+                print("[Instagram] 7-day insights collected.")
         except Exception as exc:
             snapshot["errors"]["instagram"] = str(exc)
             print(f"[Instagram ERROR] {exc}")
@@ -167,7 +170,10 @@ def main() -> None:
     if page_id:
         try:
             snapshot["facebook"] = collect_facebook(token, page_id, since, until)
-            print("[Facebook] Followers and 7-day unique media viewers collected.")
+            if snapshot["facebook"].get("insights_error"):
+                print(f"[Facebook INSIGHTS WARNING] {snapshot['facebook']['insights_error']}")
+            else:
+                print("[Facebook] Followers and 7-day unique media viewers collected.")
         except Exception as exc:
             snapshot["errors"]["facebook"] = str(exc)
             print(f"[Facebook ERROR] {exc}")
