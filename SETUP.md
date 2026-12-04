@@ -41,3 +41,25 @@ Open the failed run in Actions, copy the red error text and send it to Claude.
 - Caption: headline, what happened, "কেন জানবেন", "আপনি যা করতে পারেন", status, source.
 - Tuning: `MIN_SCORE` in writer.py (raise to 7 for fewer, better posts); `MAX_PER_CATEGORY` in collector.py; `POSTS_PER_RUN` in news.yml.
 - Old drafts/cards stay as they are and roll off. Optional: empty data/drafts.json for a clean start.
+
+## 5. Social analytics (Facebook + Instagram)
+
+The workflow now runs `social_analytics.py` after publishing. It writes snapshots to the private Firestore collection `social_analytics`:
+- `latest`: most recent successful collection
+- `daily_YYYY_MM_DD`: one document per Bangladesh calendar day (updated by later runs that day)
+
+Keep these existing Actions secrets:
+- `FB_PAGE_TOKEN`: Page access token
+- `FB_PAGE_ID`: Facebook Page ID
+- `IG_USER_ID`: linked Instagram Professional account ID
+- `FIREBASE_SERVICE_ACCOUNT_JSON` (or existing `FIREBASE_SERVICE_ACCOUNT`): Firebase service-account JSON
+
+For analytics, the Meta app/token must also have:
+- `read_insights` and `pages_read_engagement` for Facebook Page insights; the token owner needs the Page's ANALYZE task.
+- `instagram_manage_insights` for Instagram insights, in addition to `instagram_basic`.
+
+If these permissions were not included when the current token was generated, regenerate the token with them and update `FB_PAGE_TOKEN` in GitHub Actions Secrets. Never paste the token into code or chat.
+
+**Metric note:** Instagram reach is collected over the requested seven-day range. Facebook's current replacement metric is `page_total_media_view_unique` (unique media viewers). Meta deprecated the old `page_impressions_unique` Page Reach metric above Graph API v25, so the Facebook value is labelled as a reach proxy and is not exactly the same definition as legacy Page Reach.
+
+Analytics runs after the publishing steps and uses `continue-on-error`, so an analytics/API problem will not stop news collection or social posting. Check the GitHub Actions log for `Collect Facebook and Instagram analytics` if a metric is missing.
