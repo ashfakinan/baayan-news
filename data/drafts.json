@@ -1,41 +1,7 @@
 {
-  "generated_at": "2026-12-05T12:02:28.769344+00:00",
+  "generated_at": "2026-12-05T14:04:46.398386+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "34c5bbb61c",
-      "category": "AI",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-      "title_en": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "status": "নিশ্চিত",
-      "sources_count": 2,
-      "provider": "groq",
-      "score": 7,
-      "created_at": "2026-12-02T08:28:55.113453+00:00",
-      "headline": "Amazon চালু করেছে Ergo, ১.১ ট্রিলিয়ন প্যারামিটারের মডেল, টার্বোতে ২,২০০ টোকেন/সেকেন্ড",
-      "card_text": "Ergo ডাউনলোড করে নিজের সার্ভারে চালাতে পারবে, অথবা AWS Bedrock‑এ টার্বো মোডে ৫ গুণ দ্রুত টোকেন জেনারেট করতে পারবে।",
-      "what": "Amazon ১.১ ট্রিলিয়ন প্যারামিটারের open-weight মডেল Ergo প্রকাশ করেছে। মডেলটি SGLang ও vLLM‑এর মাধ্যমে ডাউনলোড করে নিজস্ব ইনফ্রাস্ট্রাকচারে চালানো যায়, অথবা AWS‑এর Trainium3 চিপে Bedrock‑এ ৪০০ টোকেন/সেকেন্ড, টার্বো মোডে ২,২০০ টোকেন/সেকেন্ড গতি অর্জন করে।",
-      "why": "Ergo ওপেন‑ওয়েট হওয়ায় ডেভেলপার ও ফ্রিল্যান্সার নিজের GPU‑তে পরীক্ষা করতে পারে, ফলে প্রোপ্রাইটারি মডেলের তুলনায় ডেটা প্রাইভেসি ও খরচে নিয়ন্ত্রণ বাড়ে। AWS‑এ টার্বো মোড ব্যবহার করলে দ্রুত এজেন্টিক কাজ করা যায়, যা প্রোজেক্টের সময় ও বাজেট কমাতে সহায়ক।",
-      "action": "AWS-এ ফ্রি ট্রায়াল অ্যাকাউন্ট খুলে Bedrock‑এ Ergo‑এর টার্বো মোড চেষ্টা করুন, অথবা GitHub‑এ থেকে মডেল ডাউনলোড করে SGLang ও vLLM দিয়ে নিজের মেশিনে চালান।"
-    },
-    {
-      "id": "9504de5d2f",
-      "category": "AI",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "title_en": "Google reportedly plans to ‘fundamentally shift’ Search with AI",
-      "status": "অনিশ্চিত",
-      "sources_count": 1,
-      "provider": "gemini",
-      "score": 7,
-      "created_at": "2026-12-02T08:29:31.284246+00:00",
-      "headline": "প্রতিবেদন বলছে, ২০২৭ সাল থেকে Google Search হবে আপনার ব্যক্তিগত AI এজেন্ট",
-      "card_text": "শুধু তথ্য খোঁজা নয়, আপনার পছন্দ ও প্রজেক্ট বুঝে নিজে কাজ করে দেবে Google Search। এতে শেখা ও দৈনন্দিন কাজে সময় বাঁচবে।",
-      "what": "Business Insider-র প্রতিবেদন অনুযায়ী, Google ২০২৭ ও তার পরের সময়ে Search বদলে ফেলার পরিকল্পনা করছে। Google Search-র প্রধান Liz Reid এটিকে ‘personal knowledge agent’ বানাতে চান। এজেন্ট আপনার প্রিয় সাইট, সাবস্ক্রিপশন ও অ্যাপ বুঝে পরামর্শ ও কাজ করবে।",
-      "why": "এটি চালু হলে শেখা, পরামর্শ নেওয়া বা বিভিন্ন প্রজেক্টে সময় ও শ্রম কমবে। তবে ভালভাবে কাজ করতে Search-কে আপনার ব্যবহার সম্পর্কিত অনেক তথ্য জানতে হবে। পাশাপাশি Discover feed-ও পুরোপুরি AI-নির্ভর করার পরিকল্পনা রয়েছে।",
-      "action": "Google Search-র হোমপেজ ও Discover feed-এ ইতিমধ্যে যুক্ত AI সার্চ ও ফিড সাজানোর ফিচারগুলো ব্যবহার করে দেখতে পারেন।"
-    },
     {
       "id": "17f361105b",
       "category": "Tech",
@@ -1021,6 +987,40 @@
       "what": "Cairo-তে হতে যাওয়া Youth Hockey5s World Cup-এ বাংলাদেশের খেলা ভিসার কারণে আটকে আছে। BHF-এর যুগ্ম সম্পাদক Ariful Haque Prince জানান, ২৫ নভেম্বর কাগজপত্র জমা দেওয়ার ৩ দিনের মধ্যে ভিসা পাওয়ার কথা ছিল। জটিলতা কাটাতে International ও Asian Hockey Federation-এর সাথে যোগাযোগ করা হয়েছে।",
       "why": "জুলাইয়ে Oman-এ Youth Hockey5s Asian Championship খেলে বাংলাদেশ প্রথমবার এই World Cup-এ জায়গা করে নেয়। Group B-তে প্রতিপক্ষ India, Switzerland ও Chile। BHF এই আসরের জন্য ৬০ লাখ টাকা বাজেট রেখেছিল এবং ভবিষ্যতে Hockey5s-এর আলাদা দল গড়ার পরিকল্পনাও ছিল।",
       "action": ""
+    },
+    {
+      "id": "e919dcf8d1",
+      "category": "Tech",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+      "title_en": "TikTok pushed looksmaxxing, self-harm videos to fake teen accounts",
+      "status": "নিশ্চিত",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 7,
+      "created_at": "2026-12-05T14:02:29.651640+00:00",
+      "headline": "গবেষণা: ১৩ বছর বয়সীর ফিডে ৮ মিনিটেই ক্ষতিকর looksmaxxing ভিডিও দেখিয়েছে TikTok",
+      "card_text": "জিম বা শরীরচর্চার ভিডিওতে লাইক দিলে TikTok-এর For You ফিডে দ্রুতই চরম ডায়েট, অনিয়ন্ত্রিত ওষুধ আর আত্মক্ষতির মতো বিপজ্জনক কনটেন্ট চলে আসতে পারে।",
+      "what": "Center for Countering Digital Harm-এর গবেষকেরা ১৩ বছর বয়সী কিশোরের নামে ৬টি অ্যাকাউন্ট খুলে পরীক্ষা চালান। শরীরচর্চা ও চেহারা-সংক্রান্ত ভিডিওতে লাইক দেওয়ার ৮ মিনিটের মধ্যেই সেগুলোর ফিডে চরম ডায়েট, অনিয়ন্ত্রিত ওষুধ আর মুখের হাড়ে আঘাতের মতো ক্ষতিকর looksmaxxing ভিডিও আসতে শুরু করে।",
+      "why": "কিশোর-তরুণেরা ফিটনেস বা চেহারা সুন্দর করার সাধারণ ভিডিও দেখলেও অ্যালগরিদম দ্রুত তাদের আত্মক্ষতি ও অনিরাপদ পদ্ধতির দিকে ঠেলে দিতে পারে। আর looksmaxxing-এর মতো ট্রেন্ডের পরামর্শগুলো কোনো উপকার ছাড়াই গুরুতর শারীরিক ও মানসিক ঝুঁকি তৈরি করে।",
+      "action": "TikTok-এ চেহারা বা শরীর বদলানোর চরম পরামর্শ ও অনিয়ন্ত্রিত ওষুধের ভিডিও এড়িয়ে চলুন, কারণ এগুলোতে লাইক দিলে বা থেমে দেখলে ফিডে এমন কনটেন্ট আরও বাড়তে থাকে।"
+    },
+    {
+      "id": "dfaf717206",
+      "category": "Business",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/business/news/shopup-generated-46-million-export-earnings-bangladesh-10-months-4353411",
+      "title_en": "ShopUp generated $4.6 million in export earnings from Bangladesh in 10 months",
+      "status": "নিশ্চিত",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-05T14:03:45.270120+00:00",
+      "headline": "ShopUp ১০ মাসে $৪.৬ মিলিয়ন রপ্তানি আয় করেছে",
+      "card_text": "স্থানীয় সরবরাহকারীরা গালফ ও মধ্যপ্রাচ্যের বাজারে পণ্য রপ্তানি করে আয় বাড়াতে পারেন।",
+      "what": "ShopUp জানুয়ারি থেকে অক্টোবর ২০২৬ পর্যন্ত $৪.৬ মিলিয়ন রপ্তানি আয় করেছে, যার মধ্যে ৪৬৫ টন সুগন্ধি চাল $৮০০,৯০০ মূল্যে রপ্তানী করা হয়েছে। কোম্পানি শিপিং ব্যাঘাতের মাঝেও সরকারী রপ্তানি বরাদ্দ পূরণ করেছে।",
+      "why": "এটি দেখায় যে বাংলাদেশি কৃষি পণ্য গালফ বাজারে চাহিদা পাচ্ছে এবং B2B প্ল্যাটফর্মের মাধ্যমে সরবরাহকারীদের নতুন আয়ের পথ খুলে দিচ্ছে। তরুণ উদ্যোক্তা ও কর্মসংস্থান সন্ধানকারীরা এ ধরনের প্ল্যাটফর্মে যোগ দিয়ে রপ্তানি ব্যবসা শুরু করতে পারেন।",
+      "action": "ShopUp-র সাপ্লায়ার পোর্টালে রেজিস্টার করে আপনার পণ্য গালফ ও মধ্যপ্রাচ্যের ক্রেতাদের কাছে তুলে ধরুন।"
     }
   ]
 }
