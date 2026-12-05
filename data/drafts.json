@@ -1,41 +1,7 @@
 {
-  "generated_at": "2026-12-04T16:13:38.023098+00:00",
+  "generated_at": "2026-12-05T09:05:48.535769+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "58ae115bcd",
-      "category": "AI",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
-      "title_en": "You can now use Claude by talking to your Apple Watch",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "groq",
-      "score": 6,
-      "created_at": "2026-12-02T06:02:38.402342+00:00",
-      "headline": "Claude-র Apple Watch অ্যাপ এখন সব প্ল্যানে ফ্রি, ভয়েসে AI চ্যাট",
-      "card_text": "Apple Watch-এ কথা বলে Claude-কে প্রশ্ন করতে পারবেন, রিমাইন্ডার ও ক্যালেন্ডারও ব্যবহার করতে পারবেন। ফ্রি প্ল্যানে এখনই ডাউনলোড করুন।",
-      "what": "Anthropic Apple Watch-এ নতুন Claude অ্যাপ চালু করেছে। সব প্ল্যানে, ফ্রি টিয়ারসহ, ব্যবহারকারীরা ভয়েস কমান্ডে চ্যাটবটের সঙ্গে কথা বলতে পারবেন। অ্যাপটি watchOS ২৬‑এ চলবে এবং iPhone‑এর সর্বশেষ Claude‑এর সঙ্গে পেয়ারড থাকতে হবে।",
-      "why": "ফ্রি টিয়ার মানে অতিরিক্ত কোনো খরচ ছাড়াই হ্যান্ডস‑ফ্রি AI সহকারী ব্যবহার করতে পারবেন। রিমাইন্ডার, লোকেশন ও ক্যালেন্ডার অ্যাক্সেসের মাধ্যমে কাজের তালিকা, মিটিং নোট বা দ্রুত তথ্য সংগ্রহে সময় বাঁচাতে পারবেন, বিশেষ করে ছাত্র ও ফ্রিল্যান্সারদের জন্য।",
-      "action": "watchOS ২৬ চালিত Apple Watch-এ App Store থেকে Claude অ্যাপ ডাউনলোড করুন, iPhone‑এ সর্বশেষ Claude ইনস্টল করুন, সেটিংসে অনুমতি দিন এবং ভয়েসে প্রশ্ন করা শুরু করুন।"
-    },
-    {
-      "id": "589b2dbfba",
-      "category": "Tech",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-      "title_en": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "groq",
-      "score": 6,
-      "created_at": "2026-12-02T06:03:34.424748+00:00",
-      "headline": "Amazon-এ ও Best Buy-এ গেমে ‘২টি কিনলে ১টি ফ্রি’ অফার, ২৫০‑এর বেশি শিরোনাম",
-      "card_text": "দুইটি গেম যোগ করলে সস্তা গেমের দাম শূন্য হয়ে যায়। Best Buy-এ তিনটি গেমে সবচেয়ে সস্তা গেম ফ্রি, আর Amazon-এ ডিসকাউন্ট ভাগ হয়ে দেয়।",
-      "what": "Best Buy প্রায় ২৫০টি গেমে ‘buy two get one free’ চালু করেছে; তিনটি গেম যোগ করলে সবচেয়ে সস্তা গেমের দাম শূন্য হয়ে যায়। Amazon-এ প্রায় ৩০টি গেমে একই ধরনের অফার, তবে সস্তা গেমের দাম তিনটি গেমে ভাগ হয়ে ডিসকাউন্ট দেয়।",
-      "why": "গেমাররা যদি এই অফার ব্যবহার করেন, প্রতি তিনটি গেমে একটির দাম সম্পূর্ণ ফ্রি বা ডিসকাউন্ট পাবে, ফলে মোট খরচ প্রায় ৩৩ % কমে। Amazon-এ বা Best Buy-এ আন্তর্জাতিক শিপিং/ডিজিটাল কোড থাকলে বাংলাদেশি গেমাররা সরাসরি কিনতে পারে।",
-      "action": "Best Buy-এ অফারযুক্ত গেমের তালিকা দেখুন, তিনটি গেম কার্টে যোগ করুন; সবচেয়ে সস্তা গেমের দাম শূন্য হবে। Amazon-এ প্রমো পেজে গেম যোগ করে চেকআউটে ডিসকাউন্ট দেখুন—যদি না দেখায়, কার্টের ক্রম বদলে আবার চেক করুন।"
-    },
     {
       "id": "c2bcddd682",
       "category": "Business",
@@ -1021,6 +987,40 @@
       "what": "ICC-র independent assessment-এ দেখা গেছে Aliss-এর bowling action illegal। তাই ২১ অক্টোবর UAE Tri-Series-এর ম্যাচের পর থেকেই তাকে international cricket-এ bowling-এর জন্য suspend করা হয়েছে।",
       "why": "Aliss বাংলাদেশের অন্যতম গুরুত্বপূর্ণ off-spinner। তার অনুপস্থিতিতে দলের bowling attack-এ বড় ঘা লাগবে, বিশেষত পেসারদের পাশাপাশি spin department-এ।",
       "action": ""
+    },
+    {
+      "id": "09a2823483",
+      "category": "AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
+      "title_en": "LinkedIn still has a ton of AI posts",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "groq",
+      "score": 7,
+      "created_at": "2026-12-05T09:02:51.834218+00:00",
+      "headline": "LinkedIn-এ AI‑স্লপ পোস্টের দৃশ্যমানতা ৪০% কমেছে, তবে AI‑লিখিত পোস্টের হার ৪২%",
+      "card_text": "AI‑স্লপ পোস্টের ভিউ কমলেও, LinkedIn-এ AI‑লিখিত কন্টেন্ট এখনও ৪২% হিসেবে চিহ্নিত হচ্ছে।",
+      "what": "GPTZero অনুযায়ী LinkedIn‑এ AI‑লিখিত পোস্টের অনুপাত মার্চে ৩০% থেকে জুলাইতে ৪২% হয়েছে। LinkedIn এপ্রিল থেকে AI‑স্লপ পোস্টের ভিউ ৪০% এবং মন্তব্যের ভিউ ২০% কমিয়েছে। অক্টোবরেও ৪১% পোস্ট AI‑স্লপ হিসেবে চিহ্নিত হয়েছে। অন্য টুল Pangram এপ্রিল‑জুনে দীর্ঘ পোস্টের ৪১% ও ছোট পোস্টের ৩০%‑এ AI‑স্লপ দেখিয়েছে।",
+      "why": "যদি আপনি LinkedIn‑এ জেনেরিক AI‑স্লপ পোস্ট করেন, আপনার পোস্টের পৌঁছানো কমে যাবে। তবে AI‑সহায়তা ব্যবহার করে নিজের দৃষ্টিভঙ্গি ও অভিজ্ঞতা যোগ করলে প্ল্যাটফর্মে ভালো দৃশ্যমানতা পাবেন, যা ফ্রিল্যান্সার ও ছাত্রদের নেটওয়ার্কিং ও চাকরির সুযোগে সহায়তা করবে।",
+      "action": "পোস্ট লেখার সময় আপনার নিজস্ব অভিজ্ঞতা ও মতামত যুক্ত করুন, এবং সন্দেহজনক AI‑স্লপ পোস্টে “Seems like AI slop” বাটন দিয়ে রিপোর্ট করুন।"
+    },
+    {
+      "id": "3a38e772f5",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/technology/news/google-and-mozilla-move-away-key-encryption-standard-4353211",
+      "title_en": "Google and Mozilla to move away from a key encryption standard",
+      "status": "আপডেট চলছে",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 8,
+      "created_at": "2026-12-05T09:05:39.599388+00:00",
+      "headline": "P-256 থেকে সরে আসছে Google ও Mozilla; ১৫ মার্চ থেকে Chrome-এ সতর্কবার্তা",
+      "card_text": "গত মাসে ইস্যু হওয়া অর্ধেকের বেশি সাইট সার্টিফিকেটে P-256 ছিল। ১৫ মার্চের পর এমন সাইটে ঢুকলে Chrome-এ পুরো স্ক্রিনজুড়ে সতর্কবার্তা দেখা যাবে।",
+      "what": "Reuters-এর প্রতিবেদন অনুযায়ী, NSA-র সতর্কবার্তার পর P-256 সার্টিফিকেট থেকে সরে আসছে Google ও Mozilla। ১৫ মার্চের পর P-256 ব্যবহার করা সাইটে Chrome পুরো পেজের সতর্কবার্তা দেখাবে, তবে Mozilla এখনো সময়সীমা জানায়নি।",
+      "why": "অর্ধেকের বেশি ওয়েব সার্টিফিকেট ও ৬০টির বেশি প্রদানকারী প্রতিষ্ঠান P-256 ব্যবহার করে। তাই ১৫ মার্চের পর সাধারণ ব্যবহারকারীরা অনেক সাইটেই Chrome-এ সতর্কবার্তা দেখতে পারেন। তবে গবেষক Nadim Kobeissi বলেছেন, বাস্তবে P-256 ভাঙার কোনো লক্ষণ এখনো দেখা যায়নি।",
+      "action": "নিজের কোনো ওয়েবসাইট থাকলে সেটি P-256 ডিজিটাল সার্টিফিকেট ব্যবহার করছে কি না, ১৫ মার্চের আগেই যাচাই করে নিন।"
     }
   ]
 }
