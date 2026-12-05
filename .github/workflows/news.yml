@@ -1,3 +1,73 @@
+name: Baayan News Pipeline
+
+on:
+  workflow_dispatch:   # triggered only by cron-job.org (Asia/Dhaka, 6 times a day)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: baayan-pipeline
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements.txt
+          playwright install --with-deps chromium
+
+      - name: Collect news
+        run: python collector.py
+
+      - name: Write Bangla drafts
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python writer.py
+
+      - name: Render cards
+        run: python card_generator.py
+
+      - name: Commit cards and data (cards must be public before posting)
+        run: |
+          git config user.name "baayan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A data cards
+          git diff --staged --quiet || git commit -m "chore: news, drafts, cards"
+          git pull --rebase
+          git push
+
+      - name: Publish stories to the BAAYAN website
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON || secrets.FIREBASE_SERVICE_ACCOUNT }}
+          FIREBASE_DATABASE_ID: "(default)"
+        run: python sync_site.py
+
+      - name: Wait for raw GitHub URLs to go live
+        run: sleep 30
+
+      - name: Post to Facebook and Instagram
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          POSTS_PER_RUN: "1"
+          SITE_URL: "https://baayan-omega.vercel.app"
+          REQUIRE_SITE: "1"
+        run: python poster.py
+
       - name: Commit posted state
         run: |
           git add -A data
