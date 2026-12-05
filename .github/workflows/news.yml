@@ -34,10 +34,11 @@ jobs:
         timeout-minutes: 10     # a stuck AI provider must never use up the whole run
         continue-on-error: true # if drafting fails, still post from the existing queue
         env:
+          PYTHONUNBUFFERED: "1"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-        run: python writer.py
+        run: python -u writer.py
 
       - name: Render cards
         run: python card_generator.py
