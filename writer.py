@@ -3,19 +3,42 @@ Provider order: Gemini -> Groq -> OpenRouter (Gemini is the best of the three at
 import json
 import os
 import re
+import sys
 import time
 
 import requests
 
 from common import DRAFTS_PATH, LATEST_PATH, SEEN_PATH, load_json, now_iso, save_json
 
-TIMEOUT = 30  # per AI request (was 60). A hung provider must not eat the whole run.
+try:
+    sys.stdout.reconfigure(line_buffering=True)  # log lines appear at once, even if the run is killed
+except Exception:
+    pass
+
+TIMEOUT = 30  # max seconds for one AI request (shrinks when the story or run deadline is close)
+STORY_SECONDS = int(os.environ.get("WRITER_STORY_SECONDS", "90"))  # hard cap for one story (all providers, retries, polish)
 RUN_BUDGET_SECONDS = int(os.environ.get("WRITER_BUDGET_SECONDS", "420"))  # stop writing after 7 minutes
 MAX_NEW_PER_RUN = 8  # at most 8 new stories per run (supply is ~22 drafts/day for 6 posts)
 MAX_FAILS_IN_A_ROW = 3  # AI providers are down or out of quota: stop and retry next run
 MIN_SCORE = 7  # usefulness 0-10; below this the story is skipped, not posted (raised from 6: ~30 drafts/day vs 6 posts/day)
 RECENT_COUNT = 25  # last N headlines shown to the AI so it can skip repeats of the same story
 LIMITS = {"headline": 90, "card_text": 190, "what": 320, "why": 320, "action": 260}
+
+
+class OutOfTime(Exception):
+    """The story or the whole run has used up its time."""
+
+
+_END = {"run": float("inf"), "story": float("inf")}
+
+
+def req_timeout() -> tuple:
+    """Timeout for the next HTTP request. Raises OutOfTime when the story or run deadline is near."""
+    left = min(_END["run"], _END["story"]) - time.time()
+    if left < 4:
+        raise OutOfTime()
+    return (5, min(TIMEOUT, left))
+
 
 FOCUS = {
     "AI": "Is it free or paid? What can a student or freelancer do with it? What do they need (account, phone, language)?",
@@ -93,6 +116,9 @@ TRANSFER_RE = re.compile(r"\b(transfer|signing|signed|loan|joins?)\b|\bsigns?\b(
 LIVE_RE = re.compile(r"\b(live|injury|injured|ruled out|doubt|breaking)\b")
 RESULT_RE = re.compile(r"\d+\s*[-–]\s*\d+|\b(beat|beats|wins|defeat|defeats|draw|draws)\b")
 FIRST_PARTY = {"OpenAI", "Google AI", "Anthropic"}
+REPUTABLE = {"BBC", "BBC Sport", "BBC Cricket", "BBC Football", "CNBC", "TechCrunch", "The Verge",
+             "Ars Technica", "ESPN", "The Daily Star", "TBS News", "Dhaka Tribune"}
+DEVELOPING_RE = re.compile(r"\b(live updates?|developing|ongoing|breaking)\b")
 TRUSTED_RESULTS = {"BBC Sport", "BBC Cricket", "BBC Football", "ESPN"}
 
 
@@ -111,6 +137,10 @@ def status_for(item: dict) -> str:
     if cat == "Sports" and RESULT_RE.search(title) and item["source"] in TRUSTED_RESULTS:
         return "নিশ্চিত"
     if item["source"] in FIRST_PARTY:
+        return "নিশ্চিত"
+    if DEVELOPING_RE.search(title):
+        return "আপডেট চলছে"
+    if item["source"] in REPUTABLE:  # one reputable source reporting an announced fact = নিশ্চিত
         return "নিশ্চিত"
     return "আপডেট চলছে"
 
@@ -203,8 +233,9 @@ def _err(provider: str, model: str, r) -> None:
 
 def gemini_models(key: str) -> list[str]:
     found = []
+    tmo = req_timeout()
     try:
-        r = requests.get(f"https://generativelanguage.googleapis.com/v1beta/models?key={key}&pageSize=200", timeout=30)
+        r = requests.get(f"https://generativelanguage.googleapis.com/v1beta/models?key={key}&pageSize=200", timeout=tmo)
         r.raise_for_status()
         for m in r.json().get("models", []):
             name = m.get("name", "").replace("models/", "")
@@ -233,8 +264,9 @@ def call_gemini(system: str, prompt: str, key: str) -> str | None:
             "contents": [{"parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"},
         }
+        tmo = req_timeout()
         try:
-            r = requests.post(url, json=payload, timeout=TIMEOUT)
+            r = requests.post(url, json=payload, timeout=tmo)
         except Exception as exc:
             print(f"[WARN] Gemini {model} -> {exc}")
             continue
@@ -265,7 +297,12 @@ def call_openai_style(provider, base, key, prefs, system, prompt, free_only=Fals
     if not key:
         return None
     headers = {"Authorization": f"Bearer {key}"}
-    lr = requests.get(f"{base}/models", headers=headers, timeout=30)
+    tmo = req_timeout()
+    try:
+        lr = requests.get(f"{base}/models", headers=headers, timeout=tmo)
+    except Exception as exc:
+        print(f"[WARN] {provider} model list -> {exc}")
+        return None
     if not lr.ok:
         _err(provider, "model-list", lr)
         return None
@@ -278,8 +315,9 @@ def call_openai_style(provider, base, key, prefs, system, prompt, free_only=Fals
                        "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}]}
             if json_mode:
                 payload["response_format"] = {"type": "json_object"}
+            tmo = req_timeout()
             try:
-                r = requests.post(f"{base}/chat/completions", headers=headers, json=payload, timeout=TIMEOUT)
+                r = requests.post(f"{base}/chat/completions", headers=headers, json=payload, timeout=tmo)
             except Exception as exc:
                 print(f"[WARN] {provider} {model} -> {exc}")
                 break
@@ -318,6 +356,9 @@ def ask(system: str, prompt: str, first: str | None = None) -> tuple[dict | None
             d = parse(fn())
             if d:
                 return d, name
+        except OutOfTime:
+            print("[WARN] story or run time is up, stopping AI calls for this story")
+            return None, None
         except Exception as exc:
             print(f"[WARN] {name} failed: {exc}")
     return None, None
@@ -386,6 +427,7 @@ def main() -> None:
     done = {d["id"] for d in drafts}
     todo = [i for i in items if i["id"] not in done]
     started = time.time()
+    _END["run"] = started + RUN_BUDGET_SECONDS
     fails_in_a_row = 0
     handled = 0
     stopped = None
@@ -402,6 +444,7 @@ def main() -> None:
                 release_seen(rest)
             break
         handled += 1
+        _END["story"] = time.time() + STORY_SECONDS
         recent = [d["headline"] for d in drafts[-RECENT_COUNT:]]
         fields, provider, score, note = draft(item, recent)
         if not fields:
