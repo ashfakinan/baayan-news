@@ -31,6 +31,8 @@ jobs:
         run: python collector.py
 
       - name: Write Bangla drafts
+        timeout-minutes: 10     # a stuck AI provider must never use up the whole run
+        continue-on-error: true # if drafting fails, still post from the existing queue
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
