@@ -3,12 +3,16 @@ Provider order: Gemini -> Groq -> OpenRouter (Gemini is the best of the three at
 import json
 import os
 import re
+import time
 
 import requests
 
 from common import DRAFTS_PATH, LATEST_PATH, SEEN_PATH, load_json, now_iso, save_json
 
-TIMEOUT = 60
+TIMEOUT = 30  # per AI request (was 60). A hung provider must not eat the whole run.
+RUN_BUDGET_SECONDS = int(os.environ.get("WRITER_BUDGET_SECONDS", "420"))  # stop writing after 7 minutes
+MAX_NEW_PER_RUN = 8  # at most 8 new stories per run (supply is ~22 drafts/day for 6 posts)
+MAX_FAILS_IN_A_ROW = 3  # AI providers are down or out of quota: stop and retry next run
 MIN_SCORE = 7  # usefulness 0-10; below this the story is skipped, not posted (raised from 6: ~30 drafts/day vs 6 posts/day)
 RECENT_COUNT = 25  # last N headlines shown to the AI so it can skip repeats of the same story
 LIMITS = {"headline": 90, "card_text": 190, "what": 320, "why": 320, "action": 260}
@@ -30,7 +34,7 @@ STEP 1 - JUDGE. Give "score" 0-10 for usefulness to this reader.
 0-5: niche, gossip, foreign-only drama, or no clear value for them.
 Shopping deals and discounts on consumer products in US stores (speakers, games, gadgets): score 0-3.
 Sports gossip, coach or player arguments, social media fights: score 0-4.
-If the article is the SAME story or event as one in the RECENT list (even from another outlet or worded differently), return score 0 with skip_reason "duplicate".
+If the RECENT list already has a story about the same event, product update or topic (even from another outlet or worded differently), return score 0 with skip_reason "duplicate". Exception: the article adds a genuinely NEW fact (a price, date, number or decision, for example a launch story and then a pricing story).
 If score is below 7, return ONLY {"score": N, "skip_reason": "short English reason"}.
 
 STEP 2 - WRITE (score 7+). Fields:
@@ -46,12 +50,15 @@ FACTS
 - Bangladesh: mention it only if the article does. Otherwise give the angle that applies to any reader (free or paid, what you need, languages). Do not claim it works or is sold in Bangladesh unless stated.
 - Rumor, plan or prediction: say so plainly ("প্রতিবেদন অনুযায়ী", "এখনো নিশ্চিত নয়").
 - Neutral: no hype, no opinion, no clickbait, no emotional words, no framing by nationality or religion.
+- The headline must say exactly what the article says. Never reverse or stretch it (if an update lets you set key A to act as key B, say that, not "key B was remapped"). State a cause as fact ONLY if the article states it; otherwise write "প্রতিবেদন অনুযায়ী" or "বলা হচ্ছে". Never add reasons, benefits or use cases the article does not mention.
 - If you do not know something, LEAVE IT OUT. Never write filler such as "খবরে বলা হয়নি", "জানানো হয়নি", "প্রভাব পড়তে পারে", "এ বিষয়ে এখনো কিছু জানা যায়নি".
 
 BANGLA STYLE
 - Write like a smart Bangladeshi friend explaining it, in clear everyday Bangla. Not a word-for-word translation of English. Short sentences. Correct verb forms.
 - Names of companies, products, apps, people, clubs, teams, leagues, tournaments, and job titles like CEO stay in English letters (Nvidia, Jensen Huang, OpenAI, Arsenal). Never spell them in Bangla letters.
 - Suffix on an English name uses a hyphen: Nvidia-র, Jensen Huang-কে. The SUBJECT of a sentence takes no suffix: "Jansen অবসর নিলেন", never "Jansen-কে অবসর নিলেন".
+- Religious and cultural terms stay in Bangla: রমজান, ঈদ, ইফতার (never Ramadan, Eid, Iftar). Suffixes on Bangla words are joined with no hyphen: চিনির, দামের (never চিনি-র). No space before %: ২২%.
+- Correct spellings: বেড়েছে (never বাড়েছে), কমেছে, বেড়ে।
 - Keep popular English words as people say them: AI, chip, app, free, startup, update, model, account.
 - Counts, years and scores in Bengali digits (২-১, ২০২৭, ৫১%). Money as in the source ($830,000).
 - Never convert units. Keep "million" and "billion" as মিলিয়ন and বিলিয়ন. Never turn them into লাখ or কোটি (a wrong conversion makes a false number). Use কোটি or লাখ only if the article itself uses taka crore or lakh.
@@ -114,6 +121,11 @@ FILLER = ["বলা হয়নি", "জানানো হয়নি", "�
 BANGLA_NAMES = ["নভিডিয়া", "অ্যাপল", "গুগল", "ওপেনএআই", "মাইক্রোসফট", "স্যামসাং", "টেসলা", "ফেসবুক",
                 "ইউটিউব", "আমাজন", "ম্যানচেস্টার", "লিভারপুল", "আর্সেনাল", "চেলসি", "বার্সেলোনা",
                 "রিয়াল মাদ্রিদ", "সিইও", "চ্যাটজিপিটি", "অ্যান্থ্রপিক", "ইলন মাস্ক"]
+LATIN_CULTURAL = ["Ramadan", "Ramzan", "Eid ", "Iftar"]
+BAD_SPELLINGS = {"বাড়েছ": "বেড়েছ"}
+GENERIC_ACTION_RE = re.compile(r"নিয়মিত অনুসরণ|অনুসরণ করুন|নজর রাখুন|খবর দেখুন|সময়সূচি দেখে নিন")
+BN_HYPHEN_RE = re.compile(r"[\u0980-\u09FF][-\u2011](র|এর|কে|এ|য়)(?![\u0980-\u09FF])")
+PCT_SPACE_RE = re.compile(r"\d\s%")
 BN_DIGITS = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
 FIELDS = ["headline", "card_text", "what", "why", "action"]
 
@@ -145,6 +157,19 @@ def problems(d: dict, source_text: str) -> list[str]:
             out.append(f"'{w}' must be written in English letters")
     if "?" in d.get("headline", "") or "?" in d.get("card_text", "") or "?" in d.get("headline", "")[:0]:
         out.append("no question marks in headline or card_text")
+    for w in LATIN_CULTURAL:
+        if w in joined + " ":
+            out.append("write রমজান / ঈদ / ইফতার in Bangla letters, never the English spelling")
+            break
+    for bad, good in BAD_SPELLINGS.items():
+        if bad in joined:
+            out.append(f"spelling: write {good}, not {bad}")
+    if BN_HYPHEN_RE.search(joined):
+        out.append("no hyphen before a suffix on a Bangla word (চিনির, not চিনি-র)")
+    if PCT_SPACE_RE.search(joined.translate(BN_DIGITS)):
+        out.append("no space before the % sign")
+    if d.get("action") and GENERIC_ACTION_RE.search(d["action"]):
+        out.append("action is generic advice; use an empty string instead")
     src = source_text.translate(BN_DIGITS).replace(",", "")
     for n in numbers(joined):
         if n not in src:
@@ -350,28 +375,53 @@ def release_seen(item: dict) -> None:
     save_json(SEEN_PATH, seen)
 
 
+def save_drafts(drafts: list) -> None:
+    drafts = drafts[-60:]
+    save_json(DRAFTS_PATH, {"generated_at": now_iso(), "count": len(drafts), "drafts": drafts})
+
+
 def main() -> None:
     items = load_json(LATEST_PATH, {}).get("items", [])
     drafts = load_json(DRAFTS_PATH, {}).get("drafts", [])
     done = {d["id"] for d in drafts}
-    for item in items:
-        if item["id"] in done:
-            continue
+    todo = [i for i in items if i["id"] not in done]
+    started = time.time()
+    fails_in_a_row = 0
+    handled = 0
+    stopped = None
+    for n, item in enumerate(todo):
+        if handled >= MAX_NEW_PER_RUN:
+            stopped = f"reached {MAX_NEW_PER_RUN} new stories for this run"
+        elif time.time() - started > RUN_BUDGET_SECONDS:
+            stopped = f"time budget of {RUN_BUDGET_SECONDS}s used"
+        elif fails_in_a_row >= MAX_FAILS_IN_A_ROW:
+            stopped = f"{MAX_FAILS_IN_A_ROW} AI failures in a row (providers down or out of quota)"
+        if stopped:
+            print(f"[STOP] {stopped}. Releasing {len(todo) - n} stories to retry next run.")
+            for rest in todo[n:]:
+                release_seen(rest)
+            break
+        handled += 1
         recent = [d["headline"] for d in drafts[-RECENT_COUNT:]]
         fields, provider, score, note = draft(item, recent)
         if not fields:
             print(f"[{note.upper()[:12]}] {item['title'][:60]} (score={score})")
             if note == "failed":  # provider outage: retry next run. Skips/validation fails are final.
+                fails_in_a_row += 1
                 release_seen(item)
+            else:
+                fails_in_a_row = 0
             continue
+        fails_in_a_row = 0
         drafts.append({
             "id": item["id"], "category": item["category"], "source": item["source"], "url": item["url"],
             "title_en": item["title"], "status": status_for(item), "sources_count": item.get("sources_count", 1),
             "provider": provider, "score": score, "created_at": now_iso(), **fields,
         })
+        save_drafts(drafts)  # save after every story, so a killed run keeps its work
         print(f"[OK] {item['category']} score={score}: {fields['headline'][:50]} ({provider})")
-    drafts = drafts[-60:]
-    save_json(DRAFTS_PATH, {"generated_at": now_iso(), "count": len(drafts), "drafts": drafts})
+    save_drafts(drafts)
+    print(f"[DONE] {handled} stories handled in {int(time.time() - started)}s.")
 
 
 if __name__ == "__main__":
