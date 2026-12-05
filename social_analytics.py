@@ -4,6 +4,9 @@ Required GitHub Actions secrets:
   FB_PAGE_TOKEN, FB_PAGE_ID, IG_USER_ID,
   FIREBASE_SERVICE_ACCOUNT_JSON (or FIREBASE_SERVICE_ACCOUNT)
 
+FB_PAGE_TOKEN may be a Page token or a user token. If it is a user token, the real
+Page token is looked up automatically (same idea as poster.py).
+
 The Facebook metric page_total_media_view_unique is labelled as unique media
 viewers, not legacy Page Reach. Meta deprecated page_impressions_unique in
 Graph API v25+.
@@ -19,6 +22,7 @@ GRAPH_VERSION = os.environ.get("META_GRAPH_VERSION", "v27.0")
 GRAPH = f"https://graph.facebook.com/{GRAPH_VERSION}"
 TIMEOUT = 45
 BD_TZ = ZoneInfo("Asia/Dhaka")
+IG_METRICS = ["reach", "views", "accounts_engaged", "total_interactions", "profile_views"]
 
 
 class MetaAPIError(RuntimeError):
@@ -48,23 +52,35 @@ def graph_get(path: str, token: str, params: dict | None = None) -> dict:
 
 
 def latest_metric_value(data: list, metric_name: str):
+    """Reads both response shapes: total_value.value (day + total_value) and values[-1].value."""
     for metric in data:
         if metric.get("name") != metric_name:
             continue
+        total = metric.get("total_value")
+        if isinstance(total, dict) and "value" in total:
+            return total["value"]
         values = metric.get("values") or []
         if not values:
             return None
-        # total_over_range and weekly metrics normally return one aggregate value.
         return values[-1].get("value")
     return None
 
 
+def resolve_page_token(token: str, page_id: str) -> str:
+    """If the token is a user token, ask Meta for the Page token. Otherwise keep it as is."""
+    try:
+        body = graph_get(page_id, token, {"fields": "access_token"})
+        page_token = body.get("access_token")
+        if page_token:
+            print("[Facebook] Using Page token resolved from the supplied token.")
+            return page_token
+    except MetaAPIError as exc:
+        print(f"[Facebook] Page token lookup skipped: {exc}")
+    return token
+
+
 def collect_instagram(token: str, ig_user_id: str, since: int, until: int) -> dict:
-    account = graph_get(
-        ig_user_id,
-        token,
-        {"fields": "username,followers_count"},
-    )
+    account = graph_get(ig_user_id, token, {"fields": "username,followers_count"})
     result = {
         "username": account.get("username"),
         "followers": account.get("followers_count"),
@@ -74,29 +90,31 @@ def collect_instagram(token: str, ig_user_id: str, since: int, until: int) -> di
         "accounts_engaged": None,
         "total_interactions": None,
         "profile_views": None,
+        "metric_errors": {},
     }
-    metrics = ["reach", "views", "accounts_engaged", "total_interactions", "profile_views"]
-    try:
-        insights = graph_get(
-            f"{ig_user_id}/insights",
-            token,
-            {
-                "metric": ",".join(metrics),
-                "period": "total_over_range",
-                "since": since,
-                "until": until,
-            },
-        )
-        rows = insights.get("data", [])
-        for metric in metrics:
-            result[metric] = latest_metric_value(rows, metric)
-    except MetaAPIError as exc:
-        result["insights_error"] = str(exc)
+    # One call per metric, so one unsupported metric cannot hide the others.
+    for metric in IG_METRICS:
+        try:
+            insights = graph_get(
+                f"{ig_user_id}/insights",
+                token,
+                {
+                    "metric": metric,
+                    "period": "day",
+                    "metric_type": "total_value",
+                    "since": since,
+                    "until": until,
+                },
+            )
+            result[metric] = latest_metric_value(insights.get("data", []), metric)
+        except MetaAPIError as exc:
+            result["metric_errors"][metric] = str(exc)
     return result
 
 
 def collect_facebook(token: str, page_id: str, since: int, until: int) -> dict:
-    page = graph_get(page_id, token, {"fields": "name,followers_count"})
+    page_token = resolve_page_token(token, page_id)
+    page = graph_get(page_id, page_token, {"fields": "name,followers_count"})
     result = {
         "page_name": page.get("name"),
         "followers": page.get("followers_count"),
@@ -110,7 +128,7 @@ def collect_facebook(token: str, page_id: str, since: int, until: int) -> dict:
     try:
         insights = graph_get(
             f"{page_id}/insights",
-            token,
+            page_token,
             {
                 "metric": "page_total_media_view_unique",
                 "period": "week",
@@ -158,22 +176,26 @@ def main() -> None:
 
     if ig_user_id:
         try:
-            snapshot["instagram"] = collect_instagram(token, ig_user_id, since, until)
-            if snapshot["instagram"].get("insights_error"):
-                print(f"[Instagram INSIGHTS WARNING] {snapshot['instagram']['insights_error']}")
-            else:
-                print("[Instagram] 7-day insights collected.")
+            ig = collect_instagram(token, ig_user_id, since, until)
+            snapshot["instagram"] = ig
+            print(
+                f"[Instagram] followers={ig['followers']} reach={ig['reach']} views={ig['views']} "
+                f"engaged={ig['accounts_engaged']} interactions={ig['total_interactions']} "
+                f"profile_views={ig['profile_views']}"
+            )
+            for metric, err in ig["metric_errors"].items():
+                print(f"[Instagram WARNING] {metric}: {err}")
         except Exception as exc:
             snapshot["errors"]["instagram"] = str(exc)
             print(f"[Instagram ERROR] {exc}")
 
     if page_id:
         try:
-            snapshot["facebook"] = collect_facebook(token, page_id, since, until)
-            if snapshot["facebook"].get("insights_error"):
-                print(f"[Facebook INSIGHTS WARNING] {snapshot['facebook']['insights_error']}")
-            else:
-                print("[Facebook] Followers and 7-day unique media viewers collected.")
+            fb = collect_facebook(token, page_id, since, until)
+            snapshot["facebook"] = fb
+            print(f"[Facebook] followers={fb['followers']} unique_media_viewers={fb['unique_media_viewers']}")
+            if fb.get("insights_error"):
+                print(f"[Facebook WARNING] {fb['insights_error']}")
         except Exception as exc:
             snapshot["errors"]["facebook"] = str(exc)
             print(f"[Facebook ERROR] {exc}")
