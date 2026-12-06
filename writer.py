@@ -1,5 +1,7 @@
-"""BAAYAN writer v2: judges usefulness, writes natural Bangla, validates facts, polishes.
-Provider order: Gemini -> Groq -> OpenRouter (Gemini is the best of the three at Bangla)."""
+"""BAAYAN writer v4: Gemini only. Judges usefulness, writes natural Bangla, validates facts, polishes.
+Trial rules (Day 3): no Groq/OpenRouter fallback, action is always empty, no relative time words in
+headline/card_text, money digits stay Latin as in the source, unresolved-outcome headlines get "আপডেট চলছে".
+On its first run it also purges the old queue (idempotent, safe to run every time)."""
 import json
 import os
 import re
@@ -8,7 +10,7 @@ import time
 
 import requests
 
-from common import DRAFTS_PATH, LATEST_PATH, SEEN_PATH, load_json, now_iso, save_json
+from common import DRAFTS_PATH, LATEST_PATH, POSTED_PATH, SEEN_PATH, load_json, now_iso, save_json
 
 try:
     sys.stdout.reconfigure(line_buffering=True)  # log lines appear at once, even if the run is killed
@@ -19,10 +21,11 @@ TIMEOUT = 30  # max seconds for one AI request (shrinks when the story or run de
 STORY_SECONDS = int(os.environ.get("WRITER_STORY_SECONDS", "90"))  # hard cap for one story (all providers, retries, polish)
 RUN_BUDGET_SECONDS = int(os.environ.get("WRITER_BUDGET_SECONDS", "420"))  # stop writing after 7 minutes
 MAX_NEW_PER_RUN = 8  # at most 8 new stories per run (supply is ~22 drafts/day for 6 posts)
-MAX_FAILS_IN_A_ROW = 3  # AI providers are down or out of quota: stop and retry next run
+MAX_FAILS_IN_A_ROW = 3  # Gemini is down or out of quota: stop and retry next run (stories are released)
+POLISH = os.environ.get("WRITER_POLISH", "1") == "1"  # 1 = extra Gemini call per story for better Bangla
 MIN_SCORE = 7  # usefulness 0-10; below this the story is skipped, not posted (raised from 6: ~30 drafts/day vs 6 posts/day)
 RECENT_COUNT = 25  # last N headlines shown to the AI so it can skip repeats of the same story
-LIMITS = {"headline": 90, "card_text": 190, "what": 320, "why": 320, "action": 260}
+LIMITS = {"headline": 90, "card_text": 190, "what": 320, "why": 320}
 
 
 class OutOfTime(Exception):
@@ -41,18 +44,18 @@ def req_timeout() -> tuple:
 
 
 FOCUS = {
-    "AI": "Is it free or paid? What can a student or freelancer do with it? What do they need (account, phone, language)?",
-    "Tech": "Price, who can buy/use it, what changes for a normal user, what they need to do.",
+    "AI": "Is it free or paid? What does it do? What does it need (account, phone, language), only if the article says so?",
+    "Tech": "Price, who can buy/use it, what changes for a normal user.",
     "Business": "What changes in money, prices, jobs or startups for a young reader. Explain the one hard term, only if needed.",
     "Sports": "What is at stake: table position, title race, what the result changes, who the player/club is. Do not explain basic sports terms.",
-    "Jobs": "Which roles or skills are affected and what a young Bangladeshi can do about it.",
+    "Jobs": "Which roles or skills are affected and what changes for them.",
 }
 
 SYSTEM_PROMPT = """You write for BAAYAN (বয়ান): Bangla news cards for young Bangladeshis (16-30) who care about tech, AI, business and sports.
-After reading, the reader should think "good that I know this" or "I can use this today".
+After reading, the reader should think "good that I know this".
 
 STEP 1 - JUDGE. Give "score" 0-10 for usefulness to this reader.
-9-10: something they can use or do this week (free tool/model, price drop, new job skill, money change).
+9-10: something that directly affects them this week (free tool/model, price drop, new job skill, money change).
 6-8: real news they would talk about with friends.
 0-5: niche, gossip, foreign-only drama, or no clear value for them.
 Shopping deals and discounts on consumer products in US stores (speakers, games, gadgets): score 0-3.
@@ -64,13 +67,16 @@ STEP 2 - WRITE (score 7+). Fields:
 - headline (max 85 chars): who + did what + the number/effect that matters. No question mark, no emoji.
 - card_text (max 180 chars): 1-2 short sentences shown on the image. Say what it means for the reader. Must add something the headline does not.
 - what (max 300): 2-3 short sentences. What happened, with the key numbers.
-- why (max 300): why a young Bangladeshi should care. Practical: cost, access, skill, money, what changes.
-- action (max 250): one concrete thing they can do or watch for. Use "" if there is truly nothing. Empty is better than generic advice such as "watch the match", "follow the news", "check the website", "use a hashtag". Never give investment or buying advice (no "grab the opportunity", "invest now").
+- why (max 300): why this matters, using ONLY consequences the article states or that follow directly from its numbers (cost, access, skill, money, what changes). Never invent a benefit, use case or promotion.
+- action: ALWAYS an empty string "". Never tell the reader what to do. No advice, no "you can", no "try", no "check", no buying or investing tips.
 
 FACTS
 - Use ONLY facts in the article text. Never invent numbers, dates, names, quotes, prices or Bangladesh availability.
 - You may add a plain one-clause explanation of a hard term a 16-year-old may not know (inflation, IPO, tariff, open-source model). NEVER explain obvious things (a currency name, knockout round, what a club is).
 - Bangladesh: mention it only if the article does. Otherwise give the angle that applies to any reader (free or paid, what you need, languages). Do not claim it works or is sold in Bangladesh unless stated.
+- No relative time words in headline or card_text: never আজ, আজই, আজকের, আগামীকাল, গতকাল, কাল, পরশু, today, tomorrow, yesterday, tonight. Use the real date or weekday from the article, or leave time out.
+- If the outcome is still unresolved (visa pending, deal stuck, decision not made), the headline must say so with a word like অনিশ্চিত or আটকে. Never state it as settled.
+- Do not use an English phrase where a plain Bangla word works. English stays only for names and the popular tech words listed below.
 - Rumor, plan or prediction: say so plainly ("প্রতিবেদন অনুযায়ী", "এখনো নিশ্চিত নয়").
 - Neutral: no hype, no opinion, no clickbait, no emotional words, no framing by nationality or religion.
 - The headline must say exactly what the article says. Never reverse or stretch it (if an update lets you set key A to act as key B, say that, not "key B was remapped"). State a cause as fact ONLY if the article states it; otherwise write "প্রতিবেদন অনুযায়ী" or "বলা হচ্ছে". Never add reasons, benefits or use cases the article does not mention.
@@ -83,16 +89,17 @@ BANGLA STYLE
 - Religious and cultural terms stay in Bangla: রমজান, ঈদ, ইফতার (never Ramadan, Eid, Iftar). Suffixes on Bangla words are joined with no hyphen: চিনির, দামের (never চিনি-র). No space before %: ২২%.
 - Correct spellings: বেড়েছে (never বাড়েছে), কমেছে, বেড়ে।
 - Keep popular English words as people say them: AI, chip, app, free, startup, update, model, account.
-- Counts, years and scores in Bengali digits (২-১, ২০২৭, ৫১%). Money as in the source ($830,000).
+- Counts, years and scores in Bengali digits (২-১, ২০২৭, ৫১%). Money keeps the source's currency sign and Latin digits exactly ($830,000, $245.19 মিলিয়ন, €26 মিলিয়ন, Tk 125.95). Never write money in Bengali digits.
+- A change from one level to another: write "৬৫% থেকে ৮৫%" (from-to). Never write a bare "৮৫% বাড়ানো" when 85% is the new level, not the increase.
 - Never convert units. Keep "million" and "billion" as মিলিয়ন and বিলিয়ন. Never turn them into লাখ or কোটি (a wrong conversion makes a false number). Use কোটি or লাখ only if the article itself uses taka crore or lakh.
 - Do not put a suffix on every item in a list. Use "Docs, Sheets ও Slides", not "Docs-র, Sheets-র, Slides-র". Write "Dots agent", not "Dots-এজেন্ট".
 
-Return ONLY valid JSON: {"score": 8, "headline": "...", "card_text": "...", "what": "...", "why": "...", "action": "..."}
+Return ONLY valid JSON: {"score": 8, "headline": "...", "card_text": "...", "what": "...", "why": "...", "action": ""}
 
 EXAMPLES (style only, never reuse their facts)
 
 Article: "OpenAI makes its new model free for all ChatGPT users. Students get higher message limits. Previously only paid subscribers could use it."
-{"score": 9, "headline": "ChatGPT-তে সবার জন্য free হলো নতুন মডেল, শিক্ষার্থীরা পাবে বেশি লিমিট", "card_text": "আগে শুধু টাকা দিয়ে চালানো যেত। এখন free account-এই নতুন মডেল ব্যবহার করা যাবে।", "what": "OpenAI তাদের নতুন মডেল ChatGPT-র সব free ব্যবহারকারীর জন্য খুলে দিয়েছে। শিক্ষার্থীরা প্রতিদিন বেশি মেসেজ পাঠাতে পারবে।", "why": "এতদিন এই মডেল ব্যবহার করতে মাসিক subscription লাগত। এখন পড়াশোনা বা ফ্রিল্যান্সের কাজে খরচ ছাড়াই চেষ্টা করা যাবে।", "action": "ChatGPT-তে লগইন করে মডেলের তালিকা থেকে নতুন মডেলটি বেছে নিন।"}
+{"score": 9, "headline": "ChatGPT-তে সবার জন্য free হলো নতুন মডেল, শিক্ষার্থীরা পাবে বেশি লিমিট", "card_text": "আগে শুধু টাকা দিয়ে চালানো যেত। এখন free account-এই নতুন মডেল ব্যবহার করা যাবে।", "what": "OpenAI তাদের নতুন মডেল ChatGPT-র সব free ব্যবহারকারীর জন্য খুলে দিয়েছে। শিক্ষার্থীরা প্রতিদিন বেশি মেসেজ পাঠাতে পারবে।", "why": "এতদিন এই মডেল ব্যবহার করতে মাসিক subscription লাগত। এখন free account-এই তা পাওয়া যাবে।", "action": ""}
 
 Article: "Real Madrid beat Barcelona 3-2 in El Clasico on Sunday and now lead La Liga by four points."
 {"score": 7, "headline": "Real Madrid ৩-২ গোলে Barcelona-কে হারিয়ে লা লিগায় চার পয়েন্টে এগিয়ে", "card_text": "El Clasico জিতে শিরোপার দৌড়ে Real Madrid এখন সামনে। ব্যবধান চার পয়েন্টের।", "what": "রোববার El Clasico-তে Real Madrid ৩-২ গোলে জিতেছে। জয়ের পর তারা Barcelona-র চেয়ে চার পয়েন্ট এগিয়ে।", "why": "লিগের শীর্ষ দুই দলের এই ব্যবধান শিরোপার লড়াইকে এখন Real Madrid-এর দিকে ঝুঁকিয়ে দিয়েছে।", "action": ""}
@@ -102,8 +109,8 @@ Article: "Seattle crossed line with wife insults, says 49ers player."
 
 POLISH_PROMPT = """You are the Bangla editor of BAAYAN. Below is a JSON draft. Rewrite ONLY the Bangla wording so it reads natural and fluent, like a smart Bangladeshi friend explaining it.
 Fix grammar, verb forms, wrong suffixes (a sentence subject takes no -কে/-র suffix) and stiff translated phrasing.
-Do NOT change any fact, number, name or meaning. Do not add information. Never convert million/billion into লাখ/কোটি. Keep English names in English letters with hyphen suffixes (Nvidia-র). Keep every length limit: headline 85, card_text 180, what 300, why 300, action 250 characters. Keep action empty if it is empty.
-Return ONLY the same JSON shape: {"headline": "...", "card_text": "...", "what": "...", "why": "...", "action": "..."}"""
+Do NOT change any fact, number, name or meaning. Do not add information. Never convert million/billion into লাখ/কোটি. Keep English names in English letters with hyphen suffixes (Nvidia-র). Keep every length limit: headline 85, card_text 180, what 300, why 300 characters. Keep action as an empty string. Do not add relative time words (আজ, আগামীকাল, গতকাল). Keep money in Latin digits with its currency sign.
+Return ONLY the same JSON shape: {"headline": "...", "card_text": "...", "what": "...", "why": "...", "action": ""}"""
 
 # ---------- status (decided by code, not AI) ----------
 RUMOR_RE = re.compile(
@@ -120,6 +127,10 @@ REPUTABLE = {"BBC", "BBC Sport", "BBC Cricket", "BBC Football", "CNBC", "TechCru
              "Ars Technica", "ESPN", "The Daily Star", "TBS News", "Dhaka Tribune"}
 DEVELOPING_RE = re.compile(r"\b(live updates?|developing|ongoing|breaking)\b")
 TRUSTED_RESULTS = {"BBC Sport", "BBC Cricket", "BBC Football", "ESPN"}
+# Bangla headline says the outcome is not settled -> label must be "আপডেট চলছে", never "নিশ্চিত"
+UNRESOLVED_RE = re.compile(
+    r"অনিশ্চিত|অনিশ্চয়তা|আটকে|আটকা|ঝুলে|ঝুলছে|জটিলতা|অমীমাংসিত|"
+    r"এখনো\s*(?:নিশ্চিত নয়|সিদ্ধান্ত হয়নি|ঠিক হয়নি|চূড়ান্ত নয়|পায়নি|পাননি)")
 
 
 def status_for(item: dict) -> str:
@@ -145,6 +156,13 @@ def status_for(item: dict) -> str:
     return "আপডেট চলছে"
 
 
+def final_status(item: dict, headline: str) -> str:
+    s = status_for(item)
+    if s == "নিশ্চিত" and UNRESOLVED_RE.search(headline):
+        return "আপডেট চলছে"
+    return s
+
+
 # ---------- validation ----------
 FILLER = ["বলা হয়নি", "জানানো হয়নি", "জানা যায়নি", "উল্লেখ নেই", "প্রভাব পড়তে পারে", "এ বিষয়ে এখনো",
           "নির্দেশ করে", "গুরুত্বপূর্ণ ভূমিকা", "খবরে কিছু", "বিস্তারিত জানা"]
@@ -153,11 +171,17 @@ BANGLA_NAMES = ["নভিডিয়া", "অ্যাপল", "গুগল"
                 "রিয়াল মাদ্রিদ", "সিইও", "চ্যাটজিপিটি", "অ্যান্থ্রপিক", "ইলন মাস্ক"]
 LATIN_CULTURAL = ["Ramadan", "Ramzan", "Eid ", "Iftar"]
 BAD_SPELLINGS = {"বাড়েছ": "বেড়েছ"}
-GENERIC_ACTION_RE = re.compile(r"নিয়মিত অনুসরণ|অনুসরণ করুন|নজর রাখুন|খবর দেখুন|সময়সূচি দেখে নিন")
 BN_HYPHEN_RE = re.compile(r"[\u0980-\u09FF][-\u2011](র|এর|কে|এ|য়)(?![\u0980-\u09FF])")
 PCT_SPACE_RE = re.compile(r"\d\s%")
 BN_DIGITS = str.maketrans("০১২৩৪৫৬৭৮৯", "0123456789")
 FIELDS = ["headline", "card_text", "what", "why", "action"]
+# relative time words are banned in headline and card_text (a post must stay true when read later)
+REL_TIME_RE = re.compile(
+    r"(?<![\u0980-\u09FF])(?:আজ|আজই|আজকে|আজকের|আজকাল|আগামীকাল|আগামীকালই|আগামীকালের|গতকাল|গতকালের|"
+    r"কাল|কালকে|পরশু|গতরাত|গতরাতে|আজরাতে)(?![\u0980-\u09FF])"
+    r"|\b(?:today|tomorrow|yesterday|tonight)\b", re.I)
+# money must keep Latin digits next to its currency sign, as in the source
+MONEY_BN_RE = re.compile(r"(?:[$€£¥৳]|\bTk\.?|\bBDT\b|\bUSD\b|\bEUR\b)\s?[০-৯]")
 
 
 def numbers(text: str) -> set[str]:
@@ -185,7 +209,7 @@ def problems(d: dict, source_text: str) -> list[str]:
     for w in BANGLA_NAMES:
         if w in joined:
             out.append(f"'{w}' must be written in English letters")
-    if "?" in d.get("headline", "") or "?" in d.get("card_text", "") or "?" in d.get("headline", "")[:0]:
+    if "?" in d.get("headline", "") or "?" in d.get("card_text", ""):
         out.append("no question marks in headline or card_text")
     for w in LATIN_CULTURAL:
         if w in joined + " ":
@@ -198,8 +222,12 @@ def problems(d: dict, source_text: str) -> list[str]:
         out.append("no hyphen before a suffix on a Bangla word (চিনির, not চিনি-র)")
     if PCT_SPACE_RE.search(joined.translate(BN_DIGITS)):
         out.append("no space before the % sign")
-    if d.get("action") and GENERIC_ACTION_RE.search(d["action"]):
-        out.append("action is generic advice; use an empty string instead")
+    for f in ("headline", "card_text"):
+        m = REL_TIME_RE.search(d.get(f, ""))
+        if m:
+            out.append(f"{f} has the relative time word '{m.group(0)}': use the real date/weekday or remove it")
+    if MONEY_BN_RE.search(joined):
+        out.append("money must use Latin digits with the source's currency sign ($245.19, €26, Tk 125.95), not Bengali digits")
     src = source_text.translate(BN_DIGITS).replace(",", "")
     for n in numbers(joined):
         if n not in src:
@@ -223,14 +251,12 @@ def parse(text: str | None) -> dict | None:
 
 
 def clean_fields(d: dict) -> dict:
-    return {f: str(d.get(f, "") or "").strip() for f in FIELDS}
+    out = {f: str(d.get(f, "") or "").strip() for f in FIELDS}
+    out["action"] = ""  # trial rule: cards never carry an action line
+    return out
 
 
-# ---------- providers ----------
-def _err(provider: str, model: str, r) -> None:
-    print(f"[WARN] {provider} {model} -> {r.status_code}: {r.text[:160].replace(chr(10), ' ')}")
-
-
+# ---------- Gemini (the only provider) ----------
 def gemini_models(key: str) -> list[str]:
     found = []
     tmo = req_timeout()
@@ -254,10 +280,16 @@ def gemini_models(key: str) -> list[str]:
     return out
 
 
+_MODELS: list[str] = []  # model list is fetched once per run, not once per call
+
+
 def call_gemini(system: str, prompt: str, key: str) -> str | None:
     if not key:
+        print("[WARN] GEMINI_API_KEY is missing")
         return None
-    for model in gemini_models(key)[:3]:
+    if not _MODELS:
+        _MODELS.extend(gemini_models(key)[:3])
+    for model in _MODELS:
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
         payload = {
             "system_instruction": {"parts": [{"text": system}]},
@@ -267,11 +299,13 @@ def call_gemini(system: str, prompt: str, key: str) -> str | None:
         tmo = req_timeout()
         try:
             r = requests.post(url, json=payload, timeout=tmo)
+        except OutOfTime:
+            raise
         except Exception as exc:
             print(f"[WARN] Gemini {model} -> {exc}")
             continue
         if not r.ok:
-            _err("Gemini", model, r)
+            print(f"[WARN] Gemini {model} -> {r.status_code}: {r.text[:160].replace(chr(10), ' ')}")
             continue
         cands = r.json().get("candidates", [])
         if cands:
@@ -282,86 +316,15 @@ def call_gemini(system: str, prompt: str, key: str) -> str | None:
     return None
 
 
-def rank_models(ids: list[str], prefs: list[str], bad: list[str]) -> list[str]:
-    ids = [i for i in ids if not any(b in i.lower() for b in bad)]
-
-    def score(i: str) -> int:
-        for n, p in enumerate(prefs):
-            if p in i.lower():
-                return n
-        return len(prefs)
-    return sorted(ids, key=score)[:3]
-
-
-def call_openai_style(provider, base, key, prefs, system, prompt, free_only=False) -> str | None:
-    if not key:
-        return None
-    headers = {"Authorization": f"Bearer {key}"}
-    tmo = req_timeout()
+def ask(system: str, prompt: str) -> dict | None:
+    """Gemini only. None = Gemini is down/out of quota/out of time: the caller skips and releases the story."""
     try:
-        lr = requests.get(f"{base}/models", headers=headers, timeout=tmo)
+        return parse(call_gemini(system, prompt, os.environ.get("GEMINI_API_KEY", "")))
+    except OutOfTime:
+        print("[WARN] story or run time is up, stopping AI calls for this story")
     except Exception as exc:
-        print(f"[WARN] {provider} model list -> {exc}")
-        return None
-    if not lr.ok:
-        _err(provider, "model-list", lr)
-        return None
-    ids = [m["id"] for m in lr.json().get("data", [])]
-    if free_only:
-        ids = [i for i in ids if i.endswith(":free")]
-    for model in rank_models(ids, prefs, ["whisper", "guard", "tts", "embed", "vision", "image", "audio", "safeguard"]):
-        for json_mode in (True, False):
-            payload = {"model": model, "temperature": 0.3,
-                       "messages": [{"role": "system", "content": system}, {"role": "user", "content": prompt}]}
-            if json_mode:
-                payload["response_format"] = {"type": "json_object"}
-            tmo = req_timeout()
-            try:
-                r = requests.post(f"{base}/chat/completions", headers=headers, json=payload, timeout=tmo)
-            except Exception as exc:
-                print(f"[WARN] {provider} {model} -> {exc}")
-                break
-            if r.ok:
-                try:
-                    text = r.json()["choices"][0]["message"]["content"].strip()
-                except Exception:
-                    break
-                if text:
-                    return text
-                break
-            _err(provider, model, r)
-            if r.status_code != 400:
-                break
+        print(f"[WARN] Gemini failed: {exc}")
     return None
-
-
-def providers(system: str, prompt: str) -> list[tuple[str, callable]]:
-    env = os.environ.get
-    return [
-        ("gemini", lambda: call_gemini(system, prompt, env("GEMINI_API_KEY", ""))),
-        ("groq", lambda: call_openai_style("Groq", "https://api.groq.com/openai/v1", env("GROQ_API_KEY", ""),
-                                           ["llama-3.3-70b", "gpt-oss-120b", "70b", "llama"], system, prompt)),
-        ("openrouter", lambda: call_openai_style("OpenRouter", "https://openrouter.ai/api/v1", env("OPENROUTER_API_KEY", ""),
-                                                 ["llama-3.3-70b", "gpt-oss", "qwen", "gemma", "deepseek", "llama"],
-                                                 system, prompt, free_only=True)),
-    ]
-
-
-def ask(system: str, prompt: str, first: str | None = None) -> tuple[dict | None, str | None]:
-    plist = providers(system, prompt)
-    if first:
-        plist.sort(key=lambda p: p[0] != first)
-    for name, fn in plist:
-        try:
-            d = parse(fn())
-            if d:
-                return d, name
-        except OutOfTime:
-            print("[WARN] story or run time is up, stopping AI calls for this story")
-            return None, None
-        except Exception as exc:
-            print(f"[WARN] {name} failed: {exc}")
-    return None, None
 
 
 # ---------- drafting ----------
@@ -381,9 +344,9 @@ def draft(item: dict, recent: list[str] | None = None) -> tuple[dict | None, str
     """Returns (fields, provider, score, note). fields None = skipped or failed."""
     source_text = f"{item['title']} {item.get('text') or item.get('summary', '')}"
     feedback = None
-    provider = None
+    score = 0
     for attempt in range(2):
-        d, provider = ask(SYSTEM_PROMPT, build_prompt(item, feedback, recent))
+        d = ask(SYSTEM_PROMPT, build_prompt(item, feedback, recent))
         if not d:
             return None, None, None, "failed"
         try:
@@ -391,22 +354,23 @@ def draft(item: dict, recent: list[str] | None = None) -> tuple[dict | None, str
         except Exception:
             score = 0
         if score < MIN_SCORE:
-            return None, provider, score, f"skip: {d.get('skip_reason', 'low value')}"
+            return None, "gemini", score, f"skip: {d.get('skip_reason', 'low value')}"
         fields = clean_fields(d)
         feedback = problems(fields, source_text)
         if not feedback:
             break
         print(f"[RETRY] {item['title'][:50]}: {feedback[:3]}")
     else:
-        return None, provider, score, "failed validation"
+        return None, "gemini", score, "failed validation"
 
-    # polish pass: better Bangla, facts must stay identical
-    polished, _ = ask(POLISH_PROMPT, json.dumps(fields, ensure_ascii=False), first=provider)
-    if polished:
-        pf = clean_fields(polished)
-        if not problems(pf, source_text) and numbers(" ".join(pf.values())) == numbers(" ".join(fields.values())):
-            fields = pf
-    return fields, provider, score, "ok"
+    # polish pass: better Bangla, facts must stay identical (if Gemini is down here, keep the unpolished draft)
+    if POLISH:
+        polished = ask(POLISH_PROMPT, json.dumps(fields, ensure_ascii=False))
+        if polished:
+            pf = clean_fields(polished)
+            if not problems(pf, source_text) and numbers(" ".join(pf.values())) == numbers(" ".join(fields.values())):
+                fields = pf
+    return fields, "gemini", score, "ok"
 
 
 def release_seen(item: dict) -> None:
@@ -421,9 +385,47 @@ def save_drafts(drafts: list) -> None:
     save_json(DRAFTS_PATH, {"generated_at": now_iso(), "count": len(drafts), "drafts": drafts})
 
 
+# ---------- one-time queue purge (Day 3 audit; safe to run every time) ----------
+# Unposted drafts are removed if written by Groq/OpenRouter or if they failed the audit.
+# Already-posted drafts are never touched. Kept drafts get an empty action and the corrected status.
+REMOVE_IDS = {
+    "4dafd80f5e",  # India/Gambhir: opinion and feud, headline stretches the article
+    "8b74ab21a9",  # Android 17: broken Bangla headline, label contradicts it
+    "4dbdfaaab6",  # Perplexity: headline implies a week-long attack the source does not say
+    "cc1f9018dd",  # Gemini API: niche developer story, English phrase in headline
+    "db6cc05b77",  # Spotify Audio Twin: near-duplicate of 7db609614a
+}
+STATUS_FIX = {
+    "f738488548": "নিশ্চিত",   # Bangladesh Bank auction, Daily Star
+    "179f3baca0": "নিশ্চিত",   # Amazon AI toy rules, Ars Technica
+    "f8314fc637": "নিশ্চিত",   # Trade Organisations Rules 2026, Daily Star
+    "130b8dddd7": "অনিশ্চিত",  # Endrick loan: rumor
+}
+
+
+def purge_queue(drafts: list) -> list:
+    posted = load_json(POSTED_PATH, {})
+    kept, removed = [], 0
+    for d in drafts:
+        if d["id"] in posted:
+            kept.append(d)
+            continue
+        if d.get("provider") != "gemini" or d["id"] in REMOVE_IDS:
+            removed += 1
+            continue
+        d["action"] = ""
+        if d["id"] in STATUS_FIX:
+            d["status"] = STATUS_FIX[d["id"]]
+        kept.append(d)
+    if removed:
+        print(f"[PURGE] removed {removed} unposted drafts, {len(kept)} remain")
+    return kept
+
+
 def main() -> None:
     items = load_json(LATEST_PATH, {}).get("items", [])
-    drafts = load_json(DRAFTS_PATH, {}).get("drafts", [])
+    drafts = purge_queue(load_json(DRAFTS_PATH, {}).get("drafts", []))
+    save_drafts(drafts)
     done = {d["id"] for d in drafts}
     todo = [i for i in items if i["id"] not in done]
     started = time.time()
@@ -437,7 +439,7 @@ def main() -> None:
         elif time.time() - started > RUN_BUDGET_SECONDS:
             stopped = f"time budget of {RUN_BUDGET_SECONDS}s used"
         elif fails_in_a_row >= MAX_FAILS_IN_A_ROW:
-            stopped = f"{MAX_FAILS_IN_A_ROW} AI failures in a row (providers down or out of quota)"
+            stopped = f"{MAX_FAILS_IN_A_ROW} Gemini failures in a row (down or out of quota)"
         if stopped:
             print(f"[STOP] {stopped}. Releasing {len(todo) - n} stories to retry next run.")
             for rest in todo[n:]:
@@ -449,7 +451,7 @@ def main() -> None:
         fields, provider, score, note = draft(item, recent)
         if not fields:
             print(f"[{note.upper()[:12]}] {item['title'][:60]} (score={score})")
-            if note == "failed":  # provider outage: retry next run. Skips/validation fails are final.
+            if note == "failed":  # Gemini outage: release the story, retry next run. Skips/validation fails are final.
                 fails_in_a_row += 1
                 release_seen(item)
             else:
@@ -458,13 +460,14 @@ def main() -> None:
         fails_in_a_row = 0
         drafts.append({
             "id": item["id"], "category": item["category"], "source": item["source"], "url": item["url"],
-            "title_en": item["title"], "status": status_for(item), "sources_count": item.get("sources_count", 1),
+            "title_en": item["title"], "status": final_status(item, fields["headline"]),
+            "sources_count": item.get("sources_count", 1),
             "provider": provider, "score": score, "created_at": now_iso(), **fields,
         })
         save_drafts(drafts)  # save after every story, so a killed run keeps its work
         print(f"[OK] {item['category']} score={score}: {fields['headline'][:50]} ({provider})")
     save_drafts(drafts)
-    print(f"[DONE] {handled} stories handled in {int(time.time() - started)}s.")
+    print(f"[DONE] {handled} stories handled in {int(time.time() - started)}s, {len(drafts)} drafts in file.")
 
 
 if __name__ == "__main__":
