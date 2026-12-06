@@ -1,0 +1,21 @@
+[
+  {
+    "date_bd": "2026-12-06",
+    "collected_at_bd": "2026-12-06T20:08:15.324476+06:00",
+    "ig_followers": 2,
+    "fb_followers": 0,
+    "followers_organic": 1,
+    "ig_reach_trial": null,
+    "fb_viewers_trial_daily_sum": null,
+    "reach_total_trial": null,
+    "ig_views_trial": null,
+    "site_pageviews": null,
+    "site_visitors": null,
+    "goal_followers_floor_met": false,
+    "goal_reach_floor_met": null,
+    "stretch_followers_met": false,
+    "stretch_site_visits_met": null,
+    "notes": "followers_organic = IG + FB followers minus baselines; reach = IG deduplicated window + FB daily sum (can double count); site = Vercel lifetime totals.",
+    "errors": {}
+  }
+]
