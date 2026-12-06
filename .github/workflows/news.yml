@@ -78,13 +78,26 @@ jobs:
           git pull --rebase
           git push
 
-      - name: Collect Facebook and Instagram analytics
+      - name: Collect Instagram, Facebook and website analytics
         continue-on-error: true  # Analytics must never block news publishing.
         env:
-          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          PYTHONUNBUFFERED: "1"
+          # Uses the separate analytics token when it exists, so the posting token is never touched.
+          FB_PAGE_TOKEN: ${{ secrets.FB_ANALYTICS_TOKEN || secrets.FB_PAGE_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+          VERCEL_TEAM_ID: ${{ secrets.VERCEL_TEAM_ID }}
           FIREBASE_SERVICE_ACCOUNT_JSON: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_JSON || secrets.FIREBASE_SERVICE_ACCOUNT }}
           FIREBASE_DATABASE_ID: "(default)"
           META_GRAPH_VERSION: "v27.0"
-        run: python social_analytics.py
+        run: python -u social_analytics.py
+
+      - name: Commit metrics log
+        continue-on-error: true
+        run: |
+          git add data/metrics_log.json
+          git diff --staged --quiet || git commit -m "chore: metrics log"
+          git pull --rebase
+          git push
