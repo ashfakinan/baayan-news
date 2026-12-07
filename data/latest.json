@@ -1,6 +1,6 @@
 {
-  "collected_at": "2026-12-07T02:01:50.630233+00:00",
-  "count": 9,
+  "collected_at": "2026-12-07T06:01:50.373292+00:00",
+  "count": 10,
   "items": [
     {
       "id": "fdb314835e",
@@ -9,8 +9,8 @@
       "title": "Graduate jobless rate doubles in a decade: BIDS study",
       "url": "https://www.thedailystar.net/business/economy/news/graduate-jobless-rate-doubles-decade-bids-study-4354376",
       "published": "Mon, 07 Dec 26 00:00:00 +0600",
-      "summary": "Unemployment among graduates has doubled over the past decade even as the country’s overall jobless rate declined, exposing a widening mismatch between the education system and the labour market, a study has found.",
-      "score": 70.98592533479135,
+      "summary": "Joblessness among tertiary-educated (meaning education at college or university level) people rose to 13.5 percent in 2024 from 6.7 percent in 2013",
+      "score": 67.98636972337961,
       "sources": [
         "The Daily Star"
       ],
@@ -25,27 +25,12 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
       "published": "2026-12-06T11:21:15-05:00",
       "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
-      "score": 46.162820214993424,
+      "score": 44.16328807986445,
       "sources": [
         "The Verge"
       ],
       "sources_count": 1,
       "text": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It’s also launching a new likeness detection tool for flagging AI imitators that steal artists’ voices. YouTube already had likeness detection for videos, but now it will cover singing voices too. YouTube is demonetizing AI music Google is also launching an AI likeness detection tool for singing voices. Google is also launching an AI likeness detection tool for singing voices. In a blog post announcing the move, Universal Music Group’s Chief Digital Officer Michael Nash, said that “YouTube is taking a very meaningful step by excluding fully AI-generated tracks from subscription payouts. Its new tool will also help artists who opt in flag deceptive imitations of their singing voices for removal.” This decision to exclude AI music from subscription payouts comes as the backlash to AI music from the industry, artists, and listeners continues to grow. Tidal initially demonetized AI music only to ban it outright just a few months later."
-    },
-    {
-      "id": "de9e873ad9",
-      "category": "AI",
-      "source": "The Verge",
-      "title": "Apple could build an App Store for AI agents",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "published": "2026-12-06T14:11:59-05:00",
-      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling […]",
-      "score": 40.585598246686985,
-      "sources": [
-        "The Verge"
-      ],
-      "sources_count": 1,
-      "text": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg’s Mark Gurman suggests the company might go further, essentially bundling an app with its own AI agent that Siri could hook into. Apple could build an App Store for AI agents Bloomberg’s Mark Gurman says Apple is embracing a ‘legacy approach to software’ Bloomberg’s Mark Gurman says Apple is embracing a ‘legacy approach to software’ This would let Apple update its model for the AI age without fully abandoning the App Store model that has been so successful for it. But Gurman suggests that might not be enough to help the company catch up, calling it a “legacy approach to software.” He says the HomeView is a perfect example of how the company is failing to be forward-thinking enough: The HomeView would be considerably more interesting if it were built around AI agents, serving as an autonomous household manager capable of proactively providing users with relevant information throughout the day and getting things done on their behalf, in part by sensing what’s happening around it. Instead, the HomeView’s operating system is a mashup of iOS, tvOS and CarPlay, complete with a home screen grid of apps, widgets and iPhone-like touch app interfaces."
     },
     {
       "id": "f336363ab7",
@@ -55,12 +40,42 @@
       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
       "published": "Sun, 06 Dec 2026 21:42:49 +0000",
       "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "score": 37.84255656960938,
+      "score": 35.84302572657664,
       "sources": [
         "TechCrunch"
       ],
       "sources_count": 1,
       "text": "Anything, a San Francisco-based vibe-coding startup, is shutting down its AI-powered app builder just over a year after raising funding at a $100 million valuation. The startup notified users of the shutdown in an email over the weekend. In a notice on its website, it also said it will disable its app editor on December 11 and discontinue hosting services on January 4, 2027, taking apps running on the platform offline. Users will have until March 4 to export or migrate their projects before their code, databases, and other assets are permanently deleted, the startup said. On its website, Anything is recommending that users migrate their apps to rival vibe-coding platform Replit. Users can alternatively export their code, databases, assets, and secrets in a single ZIP file and transfer their domains to another registrar. Anything competes with the likes of Lovable and Replit in the crowded vibe-coding market, where users can build apps by describing what they want in plain English. Founded by Dhruv Amin and Marcus Lowe, the startup raised $11 million at a $100 million valuation last year from investors including Footwork, Uncork Capital, Bessemer Venture Partners, and M13. At the time, it said it had hit a $2 million revenue run rate within two weeks of launching its vibe-coding platform. The startup also spent $2 million in December last year just to acquire the Anything.com domain as part of its push to help users build apps and make money online. Earlier this year, Anything clashed with Apple, as the iPhone maker twice removed the startup’s app from the App Store. Anything publicly criticized Apple in April after months of unsuccessful attempts to resolve the dispute. The startup also began exploring alternative ways for users to build iPhone apps, including through iMessage. Anything expanded beyond vibe coding in August with the launch of Skydive, a platform that lets users build and deploy AI agents. However, in a separate announcement late last week, Skydive said it had decided to take the product in a new direction and would wind down its existing platform on January 4. Skydive said it would refund users any unused prepaid credits by January 4 and give them until March 5 to export their agents before permanently deleting all remaining data by April 4. “We’ve made the hard decision to take Anything in a new direction. It will no longer be an AI app builder,” the startup said in the email to its users. Anything touts a community of 1.5 million builders on its website. It is unclear what prompted the startup to shut down its app builder and wind down Skydive’s existing platform, or what it plans to do next. Anything’s co-founders and investors Footwork and Bessemer Venture Partners did not respond to emailed requests for comment. The latest decision from Anything comes just days after Indian vibe-coding startup Rocket announced it was shutting down after a proposed funding round fell through. Unlike Rocket, Anything has not disclosed whether financial constraints played a role. Meanwhile, Replit and Emergent, two other vibe-coding platforms, have recently ventured into advertising, letting users create and run Google Ads campaigns without leaving their platforms. The expansion comes as AI startups look for new ways to generate revenue and keep users coming back to their products."
+    },
+    {
+      "id": "1280a6591c",
+      "category": "AI",
+      "source": "TechCrunch",
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "published": "Sun, 06 Dec 2026 21:03:40 +0000",
+      "summary": "This was probably inevitable.",
+      "score": 34.51677550736401,
+      "sources": [
+        "TechCrunch"
+      ],
+      "sources_count": 1,
+      "text": "It was probably inevitable that this weekend’s episode of Saturday Night Live would open with a sketch about Nvidia CEO Jensen Huang’s hearing with the U.S. Senate. SNL has been paying closer attention to tech executives this season, featuring impressions of Dario Amodei, Elon Musk, and even squeezing all the biggest names into a single sketch. The show’s version of the Huang hearing is a little less biting — in fact, it’s kind of a mess, maybe because the real hearing was already so over-the-top. But if nothing else, it’s an excuse for SNL to welcome some popular former cast members back into the fold. First, we have Bowen Yang returning as Huang, who in his opening statement declares, “Throughout my entire testimony today I will be making two points very clear: One, I am the only person who can run my company. And two, I have no idea how that company works.” Yang soon cedes the spotlight to Senator Elizabeth Warren — who’s dramatically revealed to be played by Kate McKinnon. “Yeah, I’m back, kiddos,” she says. “I’ve been waiting a long time for this one. This [is] my GTA VI.”"
+    },
+    {
+      "id": "34999fe11b",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "title": "Cyberattacks hamper Asia Inc, from factory floors to IPO plans",
+      "url": "https://www.thedailystar.net/news/technology/news/cyberattacks-hamper-asia-inc-factory-floors-ipo-plans-4354621",
+      "published": "Mon, 07 Dec 26 10:24:06 +0600",
+      "summary": "In South Korea, LG Energy Solution 373220.KSsaid on Monday it has shut down battery production at home and abroad following a cyberattack a day earlier, sending its shares down 3%.",
+      "score": 79.18672697060637,
+      "sources": [
+        "The Daily Star"
+      ],
+      "sources_count": 1,
+      "text": "Cyberattacks hamper Asia Inc, from factory floors to IPO plans Cyberattacks are hindering operations at companies across Asia from a South Korean battery maker halting plant operations globally to a Japanese software company whose listing plans have been disrupted, as company defences struggle against AI-enabled hacks. In South Korea, LG Energy Solution 373220.KSsaid on Monday it has shut down battery production at home and abroad following a cyberattack a day earlier, sending its shares down 3%. And in Japan, Bain Capital-backed WHI Holdings 679A.T is unlikely to be ready to announce pricing for its initial public offering as scheduled, following a cyberattack last week, Reuters reported citing people familiar with the matter. The incidents underscore the wider impact of increasingly frequent cybersecurity attacks, moving beyond unauthorised access of corporate systems to undermine real-world operations and fundraising plans. With advanced AI tools threatening cryptographic systems and making hacking faster, cheaper and harder to detect, major US tech firms last week urged organisations to adopt more advanced encryption \"as soon as possible\". Companies have been forced to spend more time and money responding to the rising number of cyberattacks, but only some attacks are being disclosed, said Nobuo Miwa, president of Tokyo-based cybersecurity firm S&J Corp 5599.T. \"What's actually becoming public is only a tiny fraction of what's happening,\" he said. Companies in areas including finance and entertainment continue to report attacks. Multiplex chain 109 Cinemas, which is owned by Tokyu 9005.T, said on Saturday it will close locations for three days this week following a hack. Japan's space agency JAXA said late last month an attack had accessed satellite data and user information."
     },
     {
       "id": "86c09723bd",
@@ -70,7 +85,7 @@
       "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
       "published": "2026-12-06T20:05:21-05:00",
       "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
-      "score": 39.530313294331236,
+      "score": 37.53077769362264,
       "sources": [
         "The Verge"
       ],
@@ -85,7 +100,7 @@
       "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
       "published": "Sun, 06 Dec 2026 20:29:22 +0000",
       "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "score": 35.230443379580976,
+      "score": 33.23090735624234,
       "sources": [
         "TechCrunch"
       ],
@@ -100,7 +115,7 @@
       "url": "https://www.thedailystar.net/business/economy/news/banks-barred-asking-clients-arrange-dollar-4354361",
       "published": "Mon, 07 Dec 26 00:00:00 +0600",
       "summary": "Bangladesh Bank (BB) has directed banks to arrange foreign currency themselves for import payments and other permitted overseas transactions, banning them from asking customers to get dollars directly from other banks under “corporate deals.”",
-      "score": 89.98543324861262,
+      "score": 86.9858316671186,
       "sources": [
         "The Daily Star"
       ],
@@ -115,7 +130,7 @@
       "url": "https://www.thedailystar.net/business/economy/news/four-exporters-win-hsbc-excellence-awards-4354386",
       "published": "Mon, 07 Dec 26 00:00:00 +0600",
       "summary": "The Hongkong and Shanghai Banking Corporation (HSBC) in Bangladesh has honoured four local companies for their contributions to export growth and efforts to strengthen the country’s position in global markets.",
-      "score": 87.98543370909161,
+      "score": 84.98583204888635,
       "sources": [
         "The Daily Star"
       ],
@@ -123,19 +138,19 @@
       "text": "Four exporters win HSBC excellence awards The Hongkong and Shanghai Banking Corporation (HSBC) in Bangladesh has honoured four local companies for their contributions to export growth and efforts to strengthen the country’s position in global markets. The winners of the “HSBC Export Excellence Awards 2026” are Ayesha Clothing Company Ltd, Envoy Textiles PLC, Karupannya Rangpur Ltd and Commure Bangladesh. Khandakar Abdul Muktadir, minister for commerce, industries, textiles and jute, attended the ceremony as the chief guest and handed over the awards at Sheraton Dhaka in Banani yesterday. The awards were received by Nafis Sikder, managing director of Ayesha Clothing Company; Kutubuddin Ahmed, founder and chairman of Envoy Textiles and chairman of Sheltech Group; Shafiqul Alam Selim, founder of Karupannya Rangpur; and Mohammad Abdul Hannan Russell, director of BD MDS Operations at Commure Bangladesh. The event was organised in partnership with the Ministry of Commerce and the British High Commission in Dhaka. EY (Ernst & Young) served as the technical partner and conducted the audit. Speaking at the ceremony, Muktadir said Bangladesh aimed to build a diversified and competitive export economy with stronger links to global trade. “To achieve this, the commerce ministry is focusing on diversifying exports, simplifying business processes, opening up new markets and strengthening backward-linkage industries,” he said. He added that initiatives such as the awards recognise successful exporters and encourage new entrepreneurs to innovate, invest and expand into international markets. Sarah Cooke, British high commissioner to Bangladesh, and Md Mahbub ur Rahman, chief executive officer and head of banking at HSBC Bangladesh, attended the event as guests of honour. Sarah said the British High Commission was proud to work with HSBC and the commerce ministry to recognise businesses that create jobs, enter new markets and strengthen Bangladesh’s position in the global economy. “UK businesses such as HSBC have long been partners in Bangladesh’s growth and success. As a reliable, long-term economic partner, the UK remains committed to supporting trade, investment and economic growth in Bangladesh for the prosperity of both countries,” she said. Mahbub said Bangladeshi exporters had repeatedly turned challenges into opportunities despite shifting supply chains, changing regulations and economic uncertainties. “The next phase of export growth will require greater product diversification, both within the RMG sector and beyond it, as well as tapping the potential of emerging consumer markets,” he said. The ceremony also featured a special address by Mark Green, former executive vice-president of PVH Corp, which owns Calvin Klein and Tommy Hilfiger, and former vice-president of Walmart. He is currently the chief executive officer of Value Chain Architecture. WINNERS REFLECT GROWING EXPORT DIVERSITY According to an HSBC statement, the winners were selected based on their annual contributions to national exports and the wider economy, product diversity, responsible and sustainable business practices, corporate governance and regulatory compliance. Ayesha Clothing Company won in the readymade garment (RMG) category for exporters with annual revenue of $100 million or more. A concern of Palmal Group of Industries, the company manufactures knitwear and woven apparel, including polo shirts, T-shirts, sweatshirts, jackets, trousers and activewear. Its international clients include Levi’s, GAP, Walmart Canada, George and Morrisons. Its major production facilities are located in Ashulia, Savar. Envoy Textiles won in the RMG backward-linkage category for exporters with annual revenue of $50 million or more. One of the country’s major denim fabric manufacturers, the company operates an integrated spinning and weaving facility in Bhaluka, Mymensingh. Listed on the Dhaka Stock Exchange, it supplies denim fabrics to international fashion brands, with a focus o"
     },
     {
-      "id": "6185b128f0",
+      "id": "7c4e7bf3a8",
       "category": "Sports",
       "source": "The Daily Star",
-      "title": "A Tk 65cr makeover, but little sport to show for it",
-      "url": "https://www.thedailystar.net/sports/more-sports/news/tk-65cr-makeover-little-sport-show-it-4354236",
-      "published": "Mon, 07 Dec 26 08:00:00 +0600",
-      "summary": "Regular competitions have all but disappeared, leaving local players with few opportunities to progress. The Bangladesh Cricket Board's (BCB) six-team Domestic Three (D3) T20 tournament, beginning on December 22, will bring competitive cricket to the venue. But one 15-day event cannot reverse years of inactivity.",
-      "score": 79.98512337621716,
+      "title": "Tigers search for relief as ODI series whitewash looms",
+      "url": "https://www.thedailystar.net/sports/cricket/news/tigers-search-relief-odi-series-whitewash-looms-4354636",
+      "published": "Mon, 07 Dec 26 10:42:16 +0600",
+      "summary": "The defeat in the second ODI not only handed South Africa an unassailable lead but also extended Bangladesh's winless run across formats to 13 matches",
+      "score": 79.33776986850633,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1,
-      "text": "A Tk 65cr makeover, but little sport to show for it Beside the Kirtankhola river, Kabi Jibanananda Das Stadium sits in a picturesque setting. Opened as Barishal Stadium in 1966 and renamed twice, it has undergone a Tk 65 crore makeover. Renovated galleries, a revamped pavilion and media building, a three-storey hostel and floodlights complete the facelift. What remains missing is the sport. Regular competitions have all but disappeared, leaving local players with few opportunities to progress. The Bangladesh Cricket Board's (BCB) six-team Domestic Three (D3) T20 tournament, beginning on December 22, will bring competitive cricket to the venue. But one 15-day event cannot reverse years of inactivity. Former players say the Barishal Divisional Sports Association has organised no divisional cricket or football league in 13 years. “Improving the glamour and appearance of the stadium is not enough. Opportunities must be created for local players. First, second and third-division cricket leagues must be organised regularly. Otherwise, good players will not emerge,” said Ejaz Al Mahmud, a former Barishal divisional team player and local cricket coach. Mir Hasan Morshed, general secretary of the Barishal Former Cricketers Club, said player selection and team management needed transparency, and appointments should follow the BCB constitution. It was also learnt that there is no separate cricket ground for regular practice. With the main stadium under BCB control, local organisers had little scope to stage competitions there. Alternative grounds were needed for cricket and football. The D3 tournament offers a short-term opening. The 15-day event will feature six corporate-backed teams and cricketers from across the division.. “After the D3 competition, we are considering introducing school-level tournaments and second- and first-division leagues so that Barishal can regain its sporting tradition and the stadium can eventually become an international venue,” Mizanur Rahman, a BCB director and coordinator for player selection in Barishal Division, said. He acknowledged the gaps in player development and practice facilities. Talks are under way to arrange training through an understanding with the Bangladesh Krira Shikkha Protishtan (BKSP). But these plans will count for little unless they lead to a sustained calendar of competition. The stadium's makeover has itself been a lengthy process. Renovation began in 2021 and was scheduled for completion by December 2023. The deadline was extended to June 2026, but work remains unfinished. Mohammad Raihan Gazi, assistant engineer of contractor MS Kohinoor Enterprise, said around 95 per cent had been completed, with the remainder expected by the first week of December. An international venue remains distant. Anwarul Haque, member secretary of the divisional sports association, said more was needed to host major events. “Having floodlights, galleries and a media building is not enough to become an international venue. We need an international-standard pitch and outfield, better accommodation for players, security, broadcasting facilities, spectator management and the capacity to organise major tournaments,” he said. Former BCB councillor Pradip Kumar Ganguly said five international-standard pitches had been developed under the supervision of Tony Hemming. Yet, the venue has hosted only one international match, a Bangladesh-Sri Lanka Under-19 fixture in 2013. District Sports Officer Saidul Islam Shuvo said no other international match had been held there since; the Nitol-Tata tournament was the only other competition hosted at the stadium between 2000 and 2005. The Tk 3.75 crore swimming pool, opened in 2000, has also gone largely unused. Officials are discussing removing it to create another playing field. On December 22, the stadium will finally have a tournament to host. But Barishal's sporting revival cannot be measured in 15 days of T20 cricket. It will take regular leagues, accessible practice"
+      "text": "Tigers search for relief as ODI series whitewash looms Nothing seems to be going right for Bangladesh. From a comprehensive Test series defeat to another disappointing ODI campaign, the Tigers have endured one setback after another on their ongoing tour of South Africa. With a 2-0 series deficit already confirmed, they now face the daunting prospect of a whitewash in the third and final ODI at Newlands in Cape Town today. The third ODI begins at 5:30pm Bangladesh time. The defeat in the second ODI not only handed South Africa an unassailable lead but also extended Bangladesh's winless run across formats to 13 matches. All four matches on the ongoing South Africa tour have ended in defeat, leaving the visitors with little more than pride to play for in the final encounter. And as if the results were not disappointing enough, Bangladesh's injury concerns have continued to pile up, raising serious questions about the workload management of their fast bowlers. Shoriful Islam has been ruled out of the remainder of the tour after sustaining a side strain during the second ODI. He joins frontline pacers Nahid Rana, Hasan Mahmud and Tanzim Sakib on the injury list, leaving Bangladesh increasingly short of options in the pace department. Pace-bowling coach Talha Jubair acknowledged that the workload on the fast bowlers had been excessive, with the same group featuring regularly across a demanding run of matches. “We have been continuously playing for a while. We have played in many conditions where the fast bowlers took most of the wickets. Naturally, they bowled more. And the same group of fast bowlers have been playing regularly,” he told reporters in South Africa. With the bowling attack depleted and the batting unit struggling to deliver consistently, Bangladesh have found themselves fighting problems on multiple fronts. Talha, however, believes the batters must take greater responsibility if the Tigers are to avoid another defeat and return home with at least one victory. “The conditions in South Africa are not something we regularly face. But batting in modern cricket has gone to a position where if batters don’t score, it will be difficult,” he said. Admitting that a series victory is no longer possible, Talha insisted the team would still give its best in the final ODI. “In the last match, we want to overcome the problem areas. We won’t be winning the series if we win the game, but at least we will be able to beat South Africa in one match, so we will be giving hundred per cent effort,” he added. For South Africa, the final ODI presents an opportunity to complete a clean sweep and underline their dominance at home. For Bangladesh, the objective is far more modest -- simply to get on the board and put an end to a miserable run. Newlands, meanwhile, offers the Tigers another challenge. The venue made headlines last week over concerns about the safety of its pitch, although such a scenario is considered highly unlikely for an ODI. Instead, the teams are expected to encounter the sporting surface traditionally associated with white-ball cricket at the ground. The match will also mark Bangladesh's first ODI appearance in Cape Town. Their previous outings at the venue have been limited to three matches across formats, all during the 2007 World Twenty20. Ripon Mondol has been brought into the squad as Shoriful's replacement, offering Bangladesh another pace-bowling option ahead of the series finale. With the series already lost, key fast bowlers sidelined and confidence seemingly running low, Bangladesh have plenty to fix. A consolation victory may not erase the disappointments of the tour, but it would at least offer a small measure of relief after a campaign in which almost nothing has gone their way."
     }
   ]
 }
