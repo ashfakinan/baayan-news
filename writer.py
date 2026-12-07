@@ -1,5 +1,5 @@
-"""BAAYAN writer v4: Gemini only. Judges usefulness, writes natural Bangla, validates facts, polishes.
-Trial rules (Day 3): no Groq/OpenRouter fallback, action is always empty, no relative time words in
+"""BAAYAN writer v5: Gemini only (two API keys). Judges usefulness, writes natural Bangla, validates facts, polishes.
+Trial rules (Day 3, v5 adds a second Gemini key and a 503 retry): no Groq/OpenRouter fallback, action is always empty, no relative time words in
 headline/card_text, money digits stay Latin as in the source, unresolved-outcome headlines get "আপডেট চলছে".
 On its first run it also purges the old queue (idempotent, safe to run every time)."""
 import json
@@ -18,7 +18,7 @@ except Exception:
     pass
 
 TIMEOUT = 30  # max seconds for one AI request (shrinks when the story or run deadline is close)
-STORY_SECONDS = int(os.environ.get("WRITER_STORY_SECONDS", "90"))  # hard cap for one story (all providers, retries, polish)
+STORY_SECONDS = int(os.environ.get("WRITER_STORY_SECONDS", "120"))  # hard cap for one story (all keys, retries, polish)
 RUN_BUDGET_SECONDS = int(os.environ.get("WRITER_BUDGET_SECONDS", "420"))  # stop writing after 7 minutes
 MAX_NEW_PER_RUN = 8  # at most 8 new stories per run (supply is ~22 drafts/day for 6 posts)
 MAX_FAILS_IN_A_ROW = 3  # Gemini is down or out of quota: stop and retry next run (stories are released)
@@ -256,7 +256,7 @@ def clean_fields(d: dict) -> dict:
     return out
 
 
-# ---------- Gemini (the only provider) ----------
+# ---------- Gemini (the only provider, up to two keys) ----------
 def gemini_models(key: str) -> list[str]:
     found = []
     tmo = req_timeout()
@@ -281,45 +281,72 @@ def gemini_models(key: str) -> list[str]:
 
 
 _MODELS: list[str] = []  # model list is fetched once per run, not once per call
+_DEAD_KEYS: set[int] = set()  # keys that are out of quota for the rest of this run
 
 
-def call_gemini(system: str, prompt: str, key: str) -> str | None:
-    if not key:
+def gemini_keys() -> list[tuple[int, str]]:
+    keys = []
+    for n, name in enumerate(("GEMINI_API_KEY", "GEMINI_API_KEY_2"), start=1):
+        k = os.environ.get(name, "").strip()
+        if k and k not in [x for _, x in keys]:
+            keys.append((n, k))
+    return keys
+
+
+def call_gemini(system: str, prompt: str) -> str | None:
+    keys = gemini_keys()
+    if not keys:
         print("[WARN] GEMINI_API_KEY is missing")
         return None
     if not _MODELS:
-        _MODELS.extend(gemini_models(key)[:3])
-    for model in _MODELS:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
-        payload = {
-            "system_instruction": {"parts": [{"text": system}]},
-            "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"},
-        }
-        tmo = req_timeout()
-        try:
-            r = requests.post(url, json=payload, timeout=tmo)
-        except OutOfTime:
-            raise
-        except Exception as exc:
-            print(f"[WARN] Gemini {model} -> {exc}")
+        _MODELS.extend(gemini_models(keys[0][1])[:3])
+    payload = {
+        "system_instruction": {"parts": [{"text": system}]},
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"},
+    }
+    for kn, key in keys:
+        if kn in _DEAD_KEYS:
             continue
-        if not r.ok:
-            print(f"[WARN] Gemini {model} -> {r.status_code}: {r.text[:160].replace(chr(10), ' ')}")
-            continue
-        cands = r.json().get("candidates", [])
-        if cands:
-            parts = cands[0].get("content", {}).get("parts", [])
-            text = "".join(p.get("text", "") for p in parts).strip()
-            if text:
-                return text
+        quota_hits = 0
+        tried = 0
+        for model in _MODELS:
+            url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
+            for attempt in range(2):  # a 503 ("high demand") gets one retry after a short wait
+                tmo = req_timeout()
+                try:
+                    r = requests.post(url, json=payload, timeout=tmo)
+                except OutOfTime:
+                    raise
+                except Exception as exc:
+                    print(f"[WARN] Gemini key{kn} {model} -> {exc}")
+                    break
+                if r.ok:
+                    cands = r.json().get("candidates", [])
+                    if cands:
+                        parts = cands[0].get("content", {}).get("parts", [])
+                        text = "".join(p.get("text", "") for p in parts).strip()
+                        if text:
+                            return text
+                    break
+                print(f"[WARN] Gemini key{kn} {model} -> {r.status_code}: {r.text[:120].replace(chr(10), ' ')}")
+                if r.status_code == 503 and attempt == 0 and min(_END["run"], _END["story"]) - time.time() > 15:
+                    time.sleep(4)
+                    continue
+                if r.status_code == 429:
+                    quota_hits += 1
+                break
+            tried += 1
+        if tried and quota_hits >= tried:
+            _DEAD_KEYS.add(kn)
+            print(f"[KEY] key{kn} is out of quota for this run, skipping it from now on")
     return None
 
 
 def ask(system: str, prompt: str) -> dict | None:
     """Gemini only. None = Gemini is down/out of quota/out of time: the caller skips and releases the story."""
     try:
-        return parse(call_gemini(system, prompt, os.environ.get("GEMINI_API_KEY", "")))
+        return parse(call_gemini(system, prompt))
     except OutOfTime:
         print("[WARN] story or run time is up, stopping AI calls for this story")
     except Exception as exc:
@@ -430,6 +457,7 @@ def main() -> None:
     todo = [i for i in items if i["id"] not in done]
     started = time.time()
     _END["run"] = started + RUN_BUDGET_SECONDS
+    print(f"[KEYS] {len(gemini_keys())} Gemini key(s) available")
     fails_in_a_row = 0
     handled = 0
     stopped = None
