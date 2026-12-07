@@ -1,22 +1,7 @@
 {
-  "collected_at": "2026-12-07T06:01:50.373292+00:00",
-  "count": 10,
+  "collected_at": "2026-12-07T09:01:50.290075+00:00",
+  "count": 9,
   "items": [
-    {
-      "id": "fdb314835e",
-      "category": "Jobs",
-      "source": "The Daily Star",
-      "title": "Graduate jobless rate doubles in a decade: BIDS study",
-      "url": "https://www.thedailystar.net/business/economy/news/graduate-jobless-rate-doubles-decade-bids-study-4354376",
-      "published": "Mon, 07 Dec 26 00:00:00 +0600",
-      "summary": "Joblessness among tertiary-educated (meaning education at college or university level) people rose to 13.5 percent in 2024 from 6.7 percent in 2013",
-      "score": 67.98636972337961,
-      "sources": [
-        "The Daily Star"
-      ],
-      "sources_count": 1,
-      "text": "Graduate jobless rate doubles in a decade: BIDS study Unemployment among graduates has doubled over the past decade even as the country’s overall jobless rate declined, exposing a widening mismatch between the education system and the labour market, a study has found. Joblessness among tertiary-educated (meaning education at college or university level) people rose to 13.5 percent in 2024 from 6.7 percent in 2013, while the country’s overall unemployment rate fell to 3.7 percent from 4.3 percent, according to a study by the Bangladesh Institute of Development Studies (BIDS). SM Zulfiqar Ali, research director at BIDS, presented the findings at the institute’s annual conference in Dhaka yesterday. Graduates accounted for 33.7 percent of all unemployed people in 2024, up from 9.9 percent in 2013. Nearly 9 lakh unemployed people held tertiary qualifications, highlighting the growing difficulty of finding jobs despite the expansion of higher education. Tertiary enrolment rose from 19 lakh in 2010 to 42 lakh in 2023, but job creation has failed to keep pace. Around 84 percent of jobs are informal, while industry’s share of employment fell to 17.4 percent in 2024 from 20.4 percent in 2016-17. The study identified weak demand for graduates, a mismatch between academic subjects and employer requirements, a preference for government jobs, and families’ ability to support unemployed graduates as key reasons behind the trend. The mismatch between education and employer requirements is particularly evident at National University (NU), where 63 percent of students study arts or social sciences. Employers, however, require ICT and English skills for 90 percent of jobs, communication skills for 78 percent and problem-solving skills for 75 percent. NU graduates in permanent jobs earned an average of Tk 15,974 a month, while those in temporary jobs earned Tk 7,305, according to a previous BIDS study. Unemployed graduates expected monthly salaries of Tk 25,000 to Tk 35,000, but most entry-level private-sector jobs paid less than Tk 25,000. Meanwhile, 43 percent of unemployed NU graduates preferred government jobs, prolonging their job searches. A Bangladesh Civil Service (BCS) recruitment cycle takes more than three years, while some graduates spend four to five years preparing for the examinations. The problem is also reflected in the duration of unemployment. Some 32.4 percent of unemployed tertiary-educated youth had been jobless for more than a year. Women face greater difficulties in securing employment. Unemployment among tertiary-educated women stood at 20.4 percent, compared with 11.3 percent among men. Rushidan Islam Rahman, a former BIDS research director, called for greater attention to young people who are neither in education nor employed. She said about one million men aged 15-20 were neither studying nor seeking work, compared with around six million women. “If we cannot bring them into alternative training programmes and provide them with income-generating opportunities, there could be serious consequences,” she said. Disengaged young men could turn to antisocial activities, including terrorism and extortion, she warned. On informal workers, she raised questions about potential social protection measures for them. “What kinds of insurance or other benefits can be introduced for them? When they finish their working lives, can they be brought under a savings or pension scheme?” she asked. She added that both jobs and education were failing to serve as pathways to upward mobility. Imran Matin, executive director of BRAC Institute of Governance and Development (BIGD), said researchers should look beyond conventional data. “We should consider a job diary approach to examine graduates’ employment experiences, including job quality and where people get stuck,” he said. He called for an industrialisation agenda, saying it was closely linked to job creation and that progress would be difficult without such a policy. He added that relianc"
-    },
     {
       "id": "59c6f2f7c7",
       "category": "AI",
@@ -25,7 +10,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
       "published": "2026-12-06T11:21:15-05:00",
       "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators that steal artists' voices. YouTube already had likeness detection for videos, […]",
-      "score": 44.16328807986445,
+      "score": 42.66317913883262,
       "sources": [
         "The Verge"
       ],
@@ -40,7 +25,7 @@
       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
       "published": "Sun, 06 Dec 2026 21:42:49 +0000",
       "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "score": 35.84302572657664,
+      "score": 34.34291577617327,
       "sources": [
         "TechCrunch"
       ],
@@ -55,12 +40,27 @@
       "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
       "published": "Sun, 06 Dec 2026 21:03:40 +0000",
       "summary": "This was probably inevitable.",
-      "score": 34.51677550736401,
+      "score": 33.01666554927826,
       "sources": [
         "TechCrunch"
       ],
       "sources_count": 1,
       "text": "It was probably inevitable that this weekend’s episode of Saturday Night Live would open with a sketch about Nvidia CEO Jensen Huang’s hearing with the U.S. Senate. SNL has been paying closer attention to tech executives this season, featuring impressions of Dario Amodei, Elon Musk, and even squeezing all the biggest names into a single sketch. The show’s version of the Huang hearing is a little less biting — in fact, it’s kind of a mess, maybe because the real hearing was already so over-the-top. But if nothing else, it’s an excuse for SNL to welcome some popular former cast members back into the fold. First, we have Bowen Yang returning as Huang, who in his opening statement declares, “Throughout my entire testimony today I will be making two points very clear: One, I am the only person who can run my company. And two, I have no idea how that company works.” Yang soon cedes the spotlight to Senator Elizabeth Warren — who’s dramatically revealed to be played by Kate McKinnon. “Yeah, I’m back, kiddos,” she says. “I’ve been waiting a long time for this one. This [is] my GTA VI.”"
+    },
+    {
+      "id": "adf2fef28d",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "title": "CD Projekt RED to grow development team by over 20%",
+      "url": "https://www.thedailystar.net/news/technology/news/cd-projekt-red-grow-development-team-over-20-4354761",
+      "published": "Mon, 07 Dec 26 14:36:33 +0600",
+      "summary": "CD Projekt RED, the Poland-based game developer behind The Witcher series and Cyberpunk 2077, plans to grow its development workforce by more than 20% by the end of 2027, chief financial officer Piotr Nielubowicz told Reuters.",
+      "score": 78.79043652511305,
+      "sources": [
+        "The Daily Star"
+      ],
+      "sources_count": 1,
+      "text": "CD Projekt RED to grow development team by over 20% CD Projekt RED, the Poland-based game developer behind The Witcher series and Cyberpunk 2077, plans to grow its development workforce by more than 20% by the end of 2027, chief financial officer Piotr Nielubowicz told Reuters. The company aims to employ more than 1,300 developers, up from around 1,050 currently, while total group headcount is expected to rise from over 1,500 to more than 1,800. The expansion follows a shift to developing multiple titles at once across its Witcher and Cyberpunk franchises, alongside a new original project code-named Hadar. Nielubowicz said to Reuters that the company is satisfied with progress on The Witcher 4, targeting a 2028 release, while a remake of the original Witcher game won't resume until later in that title's production. He ruled out further expansions to Cyberpunk 2077. The Witcher 4 marks a shift to Unreal Engine, replacing the studio's old REDengine, which Nielubowicz called the right choice for reducing technical and operational risk. The company is also developing AI tools to boost efficiency, while insisting creative work, including story, graphics, animation, and music, stays entirely human-made. As per Reuters, CD Projekt RED is open to acquiring other franchises and is developing its first multiplayer project, code-named Sirius. Nielubowicz also said the studio has no intention of becoming an acquisition target itself."
     },
     {
       "id": "34999fe11b",
@@ -70,7 +70,7 @@
       "url": "https://www.thedailystar.net/news/technology/news/cyberattacks-hamper-asia-inc-factory-floors-ipo-plans-4354621",
       "published": "Mon, 07 Dec 26 10:24:06 +0600",
       "summary": "In South Korea, LG Energy Solution 373220.KSsaid on Monday it has shut down battery production at home and abroad following a cyberattack a day earlier, sending its shares down 3%.",
-      "score": 79.18672697060637,
+      "score": 75.68668634487523,
       "sources": [
         "The Daily Star"
       ],
@@ -85,7 +85,7 @@
       "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
       "published": "2026-12-06T20:05:21-05:00",
       "summary": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups […]",
-      "score": 37.53077769362264,
+      "score": 35.03067081779241,
       "sources": [
         "The Verge"
       ],
@@ -93,19 +93,19 @@
       "text": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking of DC, including the stalled arch project and the White House ballroom. The Times notes that these sorts of settlements are normally either deposited into the US Treasury or paid directly to groups harmed by the defendants. Instead, a Justice Department spokesperson told The Times that the money was placed in a National Park Service bank account, specifically set up to collect anonymous donations for Trump’s pet projects. Trump reportedly used TikTok settlement to fund DC arch and ballroom projects The $400 million settlement over accusations of violating childrens’ privacy was used to fund Trump’s DC makeover. The $400 million settlement over accusations of violating childrens’ privacy was used to fund Trump’s DC makeover. The Times also pointed out that there was no public acknowledgment that the 2024 settlement, in which TikTok agreed to pay $400 million for alleged violations of the Children’s Online Privacy Protection Act (COPPA), would be used to fund such projects. At the time, there was no public notice that the funds had been used in this way. The settlement agreement said only that the money would be paid to the “Treasurer of the United States.” The Justice Department acknowledged the use of the TikTok payment only after The Times noticed that a mysterious $300 million had appeared in the donations account and began tracing its origins. TikTok did not respond to multiple requests for comment."
     },
     {
-      "id": "ab3860f6a0",
-      "category": "Tech",
-      "source": "TechCrunch",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "published": "Sun, 06 Dec 2026 20:29:22 +0000",
-      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "score": 33.23090735624234,
+      "id": "d66f05222b",
+      "category": "Business",
+      "source": "The Daily Star",
+      "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+      "url": "https://www.thedailystar.net/business/news/new-us-chip-curbs-prompt-tighter-bank-scrutiny-asia-ai-data-centre-financing-4354716",
+      "published": "Mon, 07 Dec 26 12:55:31 +0600",
+      "summary": "The rules, effective November 19, require licences before certain advanced chips can be exported to Indonesia, Malaysia, Singapore, Thailand and Brazil",
+      "score": 82.9484511710869,
       "sources": [
-        "TechCrunch"
+        "The Daily Star"
       ],
       "sources_count": 1,
-      "text": "U.S. Attorney General Todd Blanche appeared on multiple Sunday news shows to declare he’s seen no evidence that Nvidia has committed any crimes. “I’ve said it repeatedly, and I’ll say it again this morning: We don’t have evidence that Nvidia is violating our criminal laws, and we do view them as a good corporate citizen,” Blanche said on Meet the Press. His comments come after Nvidia CEO Jensen Huang appeared before the House and the Senate this week, with committee chairmen in the House criticizing him for “willful blindness to his role in our national security,” while Senator Elizabeth Warren suggested that Huang lied to Congress and should be prosecuted. Blanche, who was previously a defense lawyer for Huang’s ally Donald Trump, said that “based on watching the hearing,” he did not believe either Nvidia or Huang had broken any laws. He also said the Justice Department is conducting multiple investigations seeking to answer, “How are these companies getting these servers to China?” In his view, “To do that, they have to lie to Nvidia.” As for Alice Huang, the Megaspeed executive with whom Jensen Huang confessed to having an affair, Blanche said on Face the Nation, “I don’t even know that she is a spy, right?”"
+      "text": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing Washington's new chip export controls have led to more scrutiny of borrowers and delays to loan syndication plans as banks weigh the possibility that some AI infrastructure firms in Asia may not get the licences they need, people with knowledge of the matter said. The rules, effective November 19, require licences before certain advanced chips can be exported to Indonesia, Malaysia, Singapore, Thailand and Brazil — countries the US considers at higher risk of diverting chips to China. In some cases, firms in Asia that provide large amounts of computing power remotely to companies headquartered in China must also obtain licences for chips. As a result, neocloud firms, which buy chips from Nvidia and lease compute capacity to tech companies, are scrambling to secure licences, while the operators of data centres that host them are seeking clarity over licensing, said the four sources. Long delays in approving loans could fuel market concerns about AI-related credit, and potentially undermine some parts of the AI infrastructure industry, which has been strong driver of growth in the region, particularly in Southeast Asia. The new rules, for example, have prompted questions from lenders to Indonesian neocloud platform Zankore, which signed an up to $3.1 billion senior term loan facility in September to fund Nvidia-powered GPU and cloud-computing infrastructure. Lenders including Citigroup, ING, Natixis and United Overseas Bank are now asking Zankore whether the chips can be legally shipped to and used in Indonesia, including for the remote provision of computing power, said two of the people. Those lenders are also weighing the possibility of US licences being delayed, denied or withdrawn, they said. Loan syndication has stalled and Zankore, which is being jointly developed by Indosat Ooredoo Hutchison, Nokia and Nvidia, has yet to draw on the facility, they added. Zankore, Nvidia, ING and Indosat Ooredoo Hutchison did not respond to Reuters requests for comment. Representatives for Citi, UOB, Natixis and Nokia declined to comment. Similarly, lenders are also questioning whether neocloud firm PaleBlueDot needs a US licence for a South Korean site intended to serve Chinese social media platform Xiaohongshu, two people said. The Palo Alto, California-based firm is seeking about $600 million from private credit investors including Brookfield for the project, Bloomberg News reported in September. PaleBlueDot and Xiaohongshu did not respond to Reuters requests for comment. Brookfield declined to comment. Lenders are tightening loan requirements and may require borrowers to show they have a US licence before allowing them to draw funds to buy chips, said Manoj Purush, managing partner of law firm Reed Smith's Singapore office. Data centre operators may also ask customers to identify who will use the computing capacity, report changes in ownership or use, and help with licence applications, he said. Lenders may lean towards cancelling a signed but undrawn loan facility if a neocloud borrower fails to secure a licence, said two of the people. The cost of a failed contract could go beyond any exit fee, Purush said. An operator could lose a major customer but still need to pay for reserved power, construction work and interest on its loans. The additional due diligence and caution, however, do not mean lenders are retreating from Asian data centre financing, as it can still be lucrative with the right borrowers, bankers and analysts said. Nvidia has also offered financial guarantees, residual-value support and compute-rental commitments to help some AI labs and cloud and neocloud customers finance data centres and chip purchases. Such support could limit lenders' risks, people familiar with financing discussions said. Syndicated loans for Southeast Asian data centres have totalled $48 billion since 2023, according to a Natixis report. Chinese and Southeast Asian "
     },
     {
       "id": "f8bec4ebb5",
@@ -115,7 +115,7 @@
       "url": "https://www.thedailystar.net/business/economy/news/banks-barred-asking-clients-arrange-dollar-4354361",
       "published": "Mon, 07 Dec 26 00:00:00 +0600",
       "summary": "Bangladesh Bank (BB) has directed banks to arrange foreign currency themselves for import payments and other permitted overseas transactions, banning them from asking customers to get dollars directly from other banks under “corporate deals.”",
-      "score": 86.9858316671186,
+      "score": 81.48581136600839,
       "sources": [
         "The Daily Star"
       ],
@@ -123,34 +123,19 @@
       "text": "Banks barred from asking clients to arrange dollar Bangladesh Bank (BB) has directed banks to arrange foreign currency themselves for import payments and other permitted overseas transactions, banning them from asking customers to get dollars directly from other banks under “corporate deals.” The central bank issued the directive yesterday, after finding that some banks handling import transactions were asking customers to arrange foreign currency from other banks instead of sourcing it themselves. Banks are designated to handle import transactions and other permitted outward remittances. They must therefore arrange the required foreign currency through their own resources or the interbank foreign exchange market, as appropriate, the BB said. It added that banks must not advise or require customers to procure foreign currency directly from other banks through corporate deals to settle transactions they are handling. The central bank also barred banks that are not designated to handle such transactions from directly selling foreign currency through corporate deals to settle those payments."
     },
     {
-      "id": "d8d09cc869",
-      "category": "Business",
-      "source": "The Daily Star",
-      "title": "Four exporters win HSBC excellence awards",
-      "url": "https://www.thedailystar.net/business/economy/news/four-exporters-win-hsbc-excellence-awards-4354386",
-      "published": "Mon, 07 Dec 26 00:00:00 +0600",
-      "summary": "The Hongkong and Shanghai Banking Corporation (HSBC) in Bangladesh has honoured four local companies for their contributions to export growth and efforts to strengthen the country’s position in global markets.",
-      "score": 84.98583204888635,
-      "sources": [
-        "The Daily Star"
-      ],
-      "sources_count": 1,
-      "text": "Four exporters win HSBC excellence awards The Hongkong and Shanghai Banking Corporation (HSBC) in Bangladesh has honoured four local companies for their contributions to export growth and efforts to strengthen the country’s position in global markets. The winners of the “HSBC Export Excellence Awards 2026” are Ayesha Clothing Company Ltd, Envoy Textiles PLC, Karupannya Rangpur Ltd and Commure Bangladesh. Khandakar Abdul Muktadir, minister for commerce, industries, textiles and jute, attended the ceremony as the chief guest and handed over the awards at Sheraton Dhaka in Banani yesterday. The awards were received by Nafis Sikder, managing director of Ayesha Clothing Company; Kutubuddin Ahmed, founder and chairman of Envoy Textiles and chairman of Sheltech Group; Shafiqul Alam Selim, founder of Karupannya Rangpur; and Mohammad Abdul Hannan Russell, director of BD MDS Operations at Commure Bangladesh. The event was organised in partnership with the Ministry of Commerce and the British High Commission in Dhaka. EY (Ernst & Young) served as the technical partner and conducted the audit. Speaking at the ceremony, Muktadir said Bangladesh aimed to build a diversified and competitive export economy with stronger links to global trade. “To achieve this, the commerce ministry is focusing on diversifying exports, simplifying business processes, opening up new markets and strengthening backward-linkage industries,” he said. He added that initiatives such as the awards recognise successful exporters and encourage new entrepreneurs to innovate, invest and expand into international markets. Sarah Cooke, British high commissioner to Bangladesh, and Md Mahbub ur Rahman, chief executive officer and head of banking at HSBC Bangladesh, attended the event as guests of honour. Sarah said the British High Commission was proud to work with HSBC and the commerce ministry to recognise businesses that create jobs, enter new markets and strengthen Bangladesh’s position in the global economy. “UK businesses such as HSBC have long been partners in Bangladesh’s growth and success. As a reliable, long-term economic partner, the UK remains committed to supporting trade, investment and economic growth in Bangladesh for the prosperity of both countries,” she said. Mahbub said Bangladeshi exporters had repeatedly turned challenges into opportunities despite shifting supply chains, changing regulations and economic uncertainties. “The next phase of export growth will require greater product diversification, both within the RMG sector and beyond it, as well as tapping the potential of emerging consumer markets,” he said. The ceremony also featured a special address by Mark Green, former executive vice-president of PVH Corp, which owns Calvin Klein and Tommy Hilfiger, and former vice-president of Walmart. He is currently the chief executive officer of Value Chain Architecture. WINNERS REFLECT GROWING EXPORT DIVERSITY According to an HSBC statement, the winners were selected based on their annual contributions to national exports and the wider economy, product diversity, responsible and sustainable business practices, corporate governance and regulatory compliance. Ayesha Clothing Company won in the readymade garment (RMG) category for exporters with annual revenue of $100 million or more. A concern of Palmal Group of Industries, the company manufactures knitwear and woven apparel, including polo shirts, T-shirts, sweatshirts, jackets, trousers and activewear. Its international clients include Levi’s, GAP, Walmart Canada, George and Morrisons. Its major production facilities are located in Ashulia, Savar. Envoy Textiles won in the RMG backward-linkage category for exporters with annual revenue of $50 million or more. One of the country’s major denim fabric manufacturers, the company operates an integrated spinning and weaving facility in Bhaluka, Mymensingh. Listed on the Dhaka Stock Exchange, it supplies denim fabrics to international fashion brands, with a focus o"
-    },
-    {
-      "id": "7c4e7bf3a8",
+      "id": "a9fc631511",
       "category": "Sports",
       "source": "The Daily Star",
-      "title": "Tigers search for relief as ODI series whitewash looms",
-      "url": "https://www.thedailystar.net/sports/cricket/news/tigers-search-relief-odi-series-whitewash-looms-4354636",
-      "published": "Mon, 07 Dec 26 10:42:16 +0600",
-      "summary": "The defeat in the second ODI not only handed South Africa an unassailable lead but also extended Bangladesh's winless run across formats to 13 matches",
-      "score": 79.33776986850633,
+      "title": "Arteta sees Real Madrid clash as chance to end Arsenal’s draw run",
+      "url": "https://www.thedailystar.net/sports/football/news/arteta-sees-real-madrid-clash-chance-end-arsenals-draw-run-4354711",
+      "published": "Mon, 07 Dec 26 13:30:00 +0600",
+      "summary": "The Gunners have drawn five games in a row across all competitions for the first time since September 1998, including four in the Premier League.",
+      "score": 78.23550272213089,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1,
-      "text": "Tigers search for relief as ODI series whitewash looms Nothing seems to be going right for Bangladesh. From a comprehensive Test series defeat to another disappointing ODI campaign, the Tigers have endured one setback after another on their ongoing tour of South Africa. With a 2-0 series deficit already confirmed, they now face the daunting prospect of a whitewash in the third and final ODI at Newlands in Cape Town today. The third ODI begins at 5:30pm Bangladesh time. The defeat in the second ODI not only handed South Africa an unassailable lead but also extended Bangladesh's winless run across formats to 13 matches. All four matches on the ongoing South Africa tour have ended in defeat, leaving the visitors with little more than pride to play for in the final encounter. And as if the results were not disappointing enough, Bangladesh's injury concerns have continued to pile up, raising serious questions about the workload management of their fast bowlers. Shoriful Islam has been ruled out of the remainder of the tour after sustaining a side strain during the second ODI. He joins frontline pacers Nahid Rana, Hasan Mahmud and Tanzim Sakib on the injury list, leaving Bangladesh increasingly short of options in the pace department. Pace-bowling coach Talha Jubair acknowledged that the workload on the fast bowlers had been excessive, with the same group featuring regularly across a demanding run of matches. “We have been continuously playing for a while. We have played in many conditions where the fast bowlers took most of the wickets. Naturally, they bowled more. And the same group of fast bowlers have been playing regularly,” he told reporters in South Africa. With the bowling attack depleted and the batting unit struggling to deliver consistently, Bangladesh have found themselves fighting problems on multiple fronts. Talha, however, believes the batters must take greater responsibility if the Tigers are to avoid another defeat and return home with at least one victory. “The conditions in South Africa are not something we regularly face. But batting in modern cricket has gone to a position where if batters don’t score, it will be difficult,” he said. Admitting that a series victory is no longer possible, Talha insisted the team would still give its best in the final ODI. “In the last match, we want to overcome the problem areas. We won’t be winning the series if we win the game, but at least we will be able to beat South Africa in one match, so we will be giving hundred per cent effort,” he added. For South Africa, the final ODI presents an opportunity to complete a clean sweep and underline their dominance at home. For Bangladesh, the objective is far more modest -- simply to get on the board and put an end to a miserable run. Newlands, meanwhile, offers the Tigers another challenge. The venue made headlines last week over concerns about the safety of its pitch, although such a scenario is considered highly unlikely for an ODI. Instead, the teams are expected to encounter the sporting surface traditionally associated with white-ball cricket at the ground. The match will also mark Bangladesh's first ODI appearance in Cape Town. Their previous outings at the venue have been limited to three matches across formats, all during the 2007 World Twenty20. Ripon Mondol has been brought into the squad as Shoriful's replacement, offering Bangladesh another pace-bowling option ahead of the series finale. With the series already lost, key fast bowlers sidelined and confidence seemingly running low, Bangladesh have plenty to fix. A consolation victory may not erase the disappointments of the tour, but it would at least offer a small measure of relief after a campaign in which almost nothing has gone their way."
+      "text": "Arteta sees Real Madrid clash as chance to end Arsenal’s draw run Mikel Arteta said Arsenal have an \"amazing opportunity\" to break their frustrating cycle of draws against Real Madrid as he talked up his team following Sunday's 1-1 stalemate at Spurs. The Gunners have drawn five games in a row across all competitions for the first time since September 1998, including four in the Premier League. But the defending champions remain four points ahead of Manchester City and six clear of Liverpool despite their recent stumbles. Arsenal boss Arteta praised the \"incredible effort, commitment, desire and conviction\" of his team despite more dropped points at Tottenham Hotspur Stadium. Brazilian defender Gabriel Magalhaes headed an equaliser in the 74th minute to cancel out a wonder goal from Spurs winger Mohammed Kudus in the first half. The Gunners host 15-time European champions Real Madrid on Wednesday -- the Spanish team are top of the league phase of the Champions League, four points ahead of Arsenal. \"Is it not the best way to break that cycle in front of our people against a team with the biggest name, with the most trophies ever in the history of the game?\" asked Arteta. \"So that's the task, that's the opportunity that we have ahead of us and I want to just go there with that enthusiasm because those boys in that dressing room really deserve it.\" The Spaniard said he was relaxed about the level of his team's performances, stressing they were generating more \"big chances\" than last season even though they were scoring fewer goals. \"For me now, because it's what the team needs, positivity,\" he said. \"And for them to understand how exceptional they are, what they are doing, value all the effort that they put in every single match because it's been a really, really tough schedule. \"We have an amazing opportunity against Madrid to do that. I can look back to August when we played the Community Shield and we have lost one game and we are in the middle of December. \"Tell me a team in Europe that has done that, does the things that I value in the team.\""
     }
   ]
 }
