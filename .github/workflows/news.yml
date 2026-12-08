@@ -37,6 +37,7 @@ jobs:
           PYTHONUNBUFFERED: "1"
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          WRITER_POLISH: "0"    # 0 = skip the polish call: half the Gemini requests per story
         run: python -u writer.py
 
       - name: Render cards
