@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-08T06:01:51.970442+00:00",
+  "collected_at": "2026-12-08T09:02:02.162648+00:00",
   "count": 9,
   "items": [
     {
@@ -10,7 +10,7 @@
       "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
       "published": "Mon, 07 Dec 2026 14:00:00 +0000",
       "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation.",
-      "score": 50.986007803314266,
+      "score": 49.48402231713136,
       "sources": [
         "TechCrunch"
       ],
@@ -25,7 +25,7 @@
       "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
       "published": "Mon, 07 Dec 2026 21:23:35 +0000",
       "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
-      "score": 34.68253659033113,
+      "score": 33.1805511106054,
       "sources": [
         "TechCrunch"
       ],
@@ -40,12 +40,27 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
       "published": "Mon, 07 Dec 2026 18:00:00 +0000",
       "summary": "Abstract intersecting boxes",
-      "score": 33.98606303089195,
+      "score": 32.4840690136287,
       "sources": [
         "Google AI"
       ],
       "sources_count": 1,
       "text": "Join Google and Kaggle’s new AI Evaluation Intensive More than 2 million learners have joined our 5-Day AI Intensive courses with Kaggle. Now we’re launching a new course on the question every team asks after shipping an AI agent: Does it actually work? The 5-Day AI Evaluation Intensive runs January 25 to 29, 2027, at no cost. The course is for developers and AI engineers who have shipped an agent and want to move from vibe checks to rigorous, repeatable evaluation. Created by Google researchers and engineers with the teams behind public Kaggle benchmarks, it’s platform neutral, so what you learn transfers to any model, framework, or stack. Each day of the course pairs a whitepaper, companion podcast and codelab with a case study of a real Kaggle benchmark and a livestream. By the end, you’ll be ready to build an eval for your agent that measures what matters and catches failures before your users do. You can register for the course on our website."
+    },
+    {
+      "id": "fd235f6055",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "title": "IPv6 and routing security key to a resilient internet: Jia Rong Low",
+      "url": "https://www.thedailystar.net/news/technology/news/ipv6-and-routing-security-key-resilient-internet-jia-rong-low-4355616",
+      "published": "Tue, 08 Dec 26 14:53:17 +0600",
+      "summary": "APNIC's Jia Rong Low on Bangladesh's internet challenges: slow IPv6 adoption, routing security gaps, ISP constraints, and the need for policy reform and IXPs.",
+      "score": 95.9277819007304,
+      "sources": [
+        "The Daily Star"
+      ],
+      "sources_count": 1,
+      "text": "IPv6 and routing security key to a resilient internet: Jia Rong Low Bangladesh's internet ecosystem has expanded rapidly, with the number of users nearing 140 million. However, sustaining this growth will require more than expanding connectivity. Greater IPv6 adoption, stronger routing security, improved local interconnection, and investment in network infrastructure are becoming increasingly important. In this follow-up interview, Jia Rong Low, Director General of the Asia Pacific Network Information Centre (APNIC), discusses the challenges facing Bangladesh's internet ecosystem, including slow IPv6 adoption, gaps in routing security, and operational constraints faced by smaller internet service providers (ISPs). He also highlights the importance of government policy, local Internet Exchange Points (IXPs), technical capacity building, and regional collaboration in strengthening the country's digital infrastructure. Revisiting a conversation that began during APRICOT 2025 in Malaysia, Low also discusses how artificial intelligence is changing internet infrastructure requirements and what Bangladesh needs to prepare for in the coming years. The Daily Star (TDS): When we spoke in 2025, you described Bangladesh's internet growth as still being at an early stage. What has changed most in your assessment of the country's internet ecosystem since then? Jia Rong Low (JRL): Bangladesh's internet ecosystem has made significant progress over the past few years. The number of internet users has grown from around 110 million to nearly 140 million in five years, reflecting the rapid expansion of connectivity and mobile internet penetration. I would say the ecosystem has moved beyond its initial stage and is now approaching a more mature phase, although considerable work remains. From an infrastructure perspective, connectivity and network stability have improved. However, important gaps remain in the underlying internet infrastructure. For example, IPv6 adoption in Bangladesh stands at around 18%, compared with approximately 66% across South Asia. In routing security, around 97% of Bangladesh's routes are covered by RPKI signing, but route validation remains extremely low. Addressing these gaps, particularly in IPv6 adoption and routing security validation, will be crucial to ensuring resilient internet infrastructure that can support Bangladesh's future digital growth and innovation. TDS: What should Bangladesh prioritise now to move beyond simply expanding connectivity and build a more resilient, secure, and high-quality internet? JRL: Bangladesh needs to shift its focus from simply expanding connectivity to strengthening the fundamental infrastructure that makes the internet resilient, secure, and capable of supporting innovation. Two priorities are particularly important: wider IPv6 adoption and stronger routing security. IPv6 is essential for the internet to scale and support emerging technologies and growing mobile traffic. Countries such as China have already achieved more than 60% IPv6 adoption, demonstrating how it can support innovation. In Bangladesh, however, many operators still do not see an immediate business case for making the transition. This is where government policy and incentives can play an important role in encouraging investment beyond short-term commercial considerations. The second priority is routing security, particularly RPKI route validation. Connectivity alone is not enough; networks must also be secure and resilient. Strengthening these fundamentals will help Bangladesh attract investment in data centres and content delivery networks (CDNs), improve service quality, and build a stronger foundation for its digital economy. TDS: What is your latest assessment of Bangladesh's IPv6 progress, particularly among smaller ISPs and network operators? What is holding back faster adoption? JRL: IPv6 adoption in Bangladesh remains slow, particularly among smaller ISPs and network operators. Based on our engagement with"
     },
     {
       "id": "7ea82257d0",
@@ -55,7 +70,7 @@
       "url": "https://www.thedailystar.net/news/technology/news/chinas-battle-technological-independence-4355021",
       "published": "Mon, 07 Dec 26 21:11:45 +0600",
       "summary": "How US restrictions pushed Huawei to develop domestic technology as China struggles to achieve semiconductor independence.",
-      "score": 72.58359805090561,
+      "score": 70.08167051235834,
       "sources": [
         "The Daily Star"
       ],
@@ -70,27 +85,12 @@
       "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
       "published": "2026-12-07T18:51:17-05:00",
       "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was […]",
-      "score": 35.91332737763723,
+      "score": 34.41135353883108,
       "sources": [
         "The Verge"
       ],
       "sources_count": 1,
       "text": "Were you excited by the possibility of getting today’s best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you’d pay for an Intel G3 Extreme-equipped MSI? I’m afraid that’s not in the cards — turns out only Acer’s first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was slated to cost that much. Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true It already costs $150 more. It already costs $150 more. “The initial product shipment to Best Buy that was targeted at a $1,299 price sold through more quickly than anticipated. New inventory is currently priced at $1,449,” Acer spokesperson Ruth Rosene tells The Verge. That’s a $150 price hike for just about everyone, and it means that Acer’s first handheld no longer costs the same as the $1,299.99 OLED-equipped Xbox Ally X20. (And even $1,299 is a lot.) Here’s a fuller statement: Acer sets MSRPs, but each retailer ultimately determines product pricing. The initial product shipment to Best Buy that was targeted at a $1,299 price sold through more quickly than anticipated. New inventory is currently priced at $1,449. Component pricing remains volatile, and product pricing continues to shift on a frequent basis due to component costs, product supply and inventory constraints. Windows Central noticed the price tag had changed as early as November 10th, but since it wasn’t available to purchase back then, it could have been a pricing error. Now, it’s confirmed. BTW, I’ve had a couple issues with early samples of the Atlas 8, and I want to check some assumptions. If you purchased this handheld, could you do me a favor and email me (sean@theverge.com) to tell me two things? First, during first-time setup, does Windows download things and reboot several times before you get to the desktop? I’ve seen that in other handhelds, but intriguingly not in my press samples. Second, how are your speakers sounding? Thanks!"
-    },
-    {
-      "id": "7f0a590f4b",
-      "category": "Tech",
-      "source": "The Verge",
-      "title": "The Verge’s favorite holiday gifts that cost $50 or less",
-      "url": "https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026",
-      "published": "2026-12-07T16:27:55-05:00",
-      "summary": "You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it on. First off, that's actually really generous of you. While this price tier can sometimes be challenging to shop for - caught between affordable accessories and big-ticket items - there's plenty of gold […]",
-      "score": 31.718604837490453,
-      "sources": [
-        "The Verge"
-      ],
-      "sources_count": 1,
-      "text": "You’ve got $50 to spend on a friend or loved one this shopping season, and you’re not sure what to spend it on. First off, that’s actually really generous of you. While this price tier can sometimes be challenging to shop for — caught between affordable accessories and big-ticket items — there’s plenty of gold to be mined for clever shoppers. And we’re here to help. The Verge’s favorite holiday gifts that cost $50 or less If you’re on a budget but still looking for a thoughtful gift, we’ve compiled some picks from Verge staff. If you buy something from a link, The Verge may earn a commission. See our ethics statement. This guide includes a wide range of cool finds at $50 or less, from mainstream hits like KPop Demon Hunters on Blu-ray and popular tech like the DJI Mic Mini to more eccentric picks like VidaBay’s E Ink fridge magnets and the Werewolf USB-C power adapter. We think you’ll be surprised how far your $50 can stretch. If someone on your list collects Game Boy, Game Boy Color, or Game Boy Advance cartridges, the GB Operator might be the perfect gift. The slick, transparent USB-C device makes it easy to play and manage classic titles on a macOS or Windows machine via emulation, with or without achievements. OhSnap Grip Stand Pricey yet endlessly useful, the Grip Stand is the ultimate phone accessory. The ultra-thin magnetic attachment is a better gift than simpler PopSocket-style holders, especially since it can serve as an ad hoc kickstand. That makes it convenient for both video calls and YouTube. Wacaco Minipresso GR2 Espresso in the woods? Yes, please. The GR2’s magical mechanics make it possible, letting you turn 12 ounces of grounds into espresso without power. Its carrying case houses all the accessories needed to get that sweet shot of bean, making real coffee available virtually anywhere. New Zealand artist Aldous Harding has another eccentric album on her hands with this year’s Train on the Island. The slow-burning LP is gorgeously recorded and delightfully weird, and it feels tailor-made for vinyl, making it an easy pick for Harding fans (or anyone who loves quirky indie jams). Zepath USB-C batteries Rechargeable AA batteries are great for the environment and your budget, but not all models are created equally, so we did our own testing. With top-tier capacity, breezy usability, and a compact USB-C charging case, Zepath’s batteries are the best we’ve tried. Moft Invisible Laptop Stand Moft’s origami-inspired “invisible” stand provides a sleek way to prop up your tablet or laptop (up to 14 inches) and to keep your working space looking more organized. The design has features like ventilation gaps and firm grips to work on a variety of surfaces and devices. This affordable dongle kit provides an almost magical way to power nearly any DC device from a USB-C charger or portable battery. Program it from a mobile app, connect it to your old gear, then everything from a PC monitor to an original Game Boy can accept USB-C charging. Hoto 12-in-1 electric screwdriver Hoto’s electric screwdriver is a thoughtful gift for the builder in your life. The compact, easy-to-use tool includes 12 S2 steel bits, a circular LED to illuminate your project, and a soft, yet grippy handle. Three torque settings allow for a variety of jobs, and a long-lasting battery (with USB-C charging) keeps the driver going for hours. Big Walk It can be hard to keep in touch with friends, but Big Walk might be the game that gets the gang back together. The cooperative multiplayer title drops players into a wacky world as spherical humanoids who must solve puzzles by chatting and teaming up. You’ll want at least two copies, and sessions support up to 12 players. This handy Japanese organizer is a thoughtful gift for folks who prefer a physical way to keep track of everything, from upcoming events and projects to random thoughts and creative ideas. It comes in multiple sizes and can be customized with artistic covers in a variety of colors and designs"
     },
     {
       "id": "69c3229c47",
@@ -99,8 +99,8 @@
       "title": "Moody’s warns Bangladesh’s banks in ‘very weak’ shape",
       "url": "https://www.thedailystar.net/business/economy/news/moodys-warns-bangladeshs-banks-very-weak-shape-4355141",
       "published": "Tue, 08 Dec 26 00:00:00 +0600",
-      "summary": "Bangladesh’s banks operate in a “Very Weak +” environment, marked by bad loans, negative capital and a crowded field of weak lenders, Moody’s Ratings said in a report published yesterday.",
-      "score": 87.98560203678079,
+      "summary": "The country’s long-term growth prospects depend on sustained progress in structural reforms, which have so far been uneven, Moody’s said",
+      "score": 81.48368105159865,
       "sources": [
         "The Daily Star"
       ],
@@ -115,7 +115,7 @@
       "url": "https://www.thedailystar.net/business/economy/news/bangladesh-use-three-year-ldc-graduation-extension-preparations-4355271",
       "published": "Tue, 08 Dec 26 00:23:21 +0600",
       "summary": "Commerce secretary says additional time must be used to strengthen institutions, update policies and prepare for post-graduation trade challenges",
-      "score": 85.18018561419514,
+      "score": 78.67826463146342,
       "sources": [
         "The Daily Star"
       ],
@@ -123,19 +123,19 @@
       "text": "Bangladesh to use three-year LDC graduation extension for preparations Bangladesh will use the three-year extension of its least developed country (LDC) graduation period to prepare for a smooth transition and tackle challenges in the post-graduation global trading system, Commerce Secretary Sharf Uddin Ahmed Choudhury said on Monday. He said the extended period should not be seen as a time for relaxation. Rather, it should be used to consolidate economic progress, strengthen institutional capacity and prepare the necessary legal and policy frameworks. He made the remarks at the inauguration of a three-day national workshop on the World Trade Organization's (WTO) Agreement on Trade-Related Aspects of Intellectual Property Rights (TRIPS), LDC graduation, and trade and health at the CIRDAP Auditorium in Dhaka. The workshop is jointly organised by the Ministry of Commerce, the WTO and the World Health Organisation (WHO), according to a statement from the commerce ministry. The commerce secretary said Bangladesh must balance the protection of innovation and intellectual property rights with public interest, particularly affordable access to essential medicines, when implementing the TRIPS Agreement. He said the pharmaceutical industry was vital to the country's health security and export growth, making it necessary to develop an effective policy framework to sustain the sector's capabilities and safeguard public health after graduation. Additional Secretary Khadija Nazneen said 164 officials from different ministries and departments had taken part in a month-long online course organised as part of the workshop preparations. Of them, 72 completed the course and received certificates. Additional relevant officials were later included to bring the workshop's participants to 80. She said Bangladesh also needed to modernise its laws on patents, copyright, trademarks, geographical indications, industrial designs and plant variety protection. Coordination among government agencies, industries and research organisations would also have to be strengthened. Developing skilled professionals in TRIPS implementation, international notification, transparency and intellectual property enforcement was equally important, she added. Tanuja Garde, director of the WTO's Intellectual Property, Government Procurement and Competition Division, said the TRIPS Agreement could help reform laws and create a business-friendly environment to diversify Bangladesh's exports and develop new industries."
     },
     {
-      "id": "05317d6c28",
+      "id": "4eec35dc72",
       "category": "Sports",
       "source": "The Daily Star",
-      "title": "South Africa’s record Cape Town chase sends World Cup warning",
-      "url": "https://www.thedailystar.net/sports/cricket/news/south-africas-record-cape-town-chase-sends-world-cup-warning-4355461",
-      "published": "Tue, 08 Dec 26 10:40:00 +0600",
-      "summary": "The Proteas recorded the highest run chase ever in men's ODIs at the picturesque Cape Town venue, surpassing the previous best of 259/3 against England back in 2020.",
-      "score": 82.3185578659508,
+      "title": "'One day, when I retire, I'll talk about it': Emi Martinez on World Cup final",
+      "url": "https://www.thedailystar.net/sports/football/news/one-day-when-i-retire-ill-talk-about-it-emi-martinez-world-cup-final-4355531",
+      "published": "Tue, 08 Dec 26 12:29:09 +0600",
+      "summary": "Nearly five months after the 2026 World Cup final, Emiliano Martínez shed light on some of the difficulties the Argentina national team faced before taking on Spain in the match that denied them back-to-back titles.",
+      "score": 84.72644223845667,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1,
-      "text": "South Africa’s record Cape Town chase sends World Cup warning South Africa have issued a warning to opposition teams ahead of next year's ICC Men's Cricket World Cup with a record-breaking run chase and series sweep over Bangladesh in Cape Town on Monday. The Proteas successfully chased down Bangladesh's total of 271/9 with two overs remaining, ensuring a decisive 3-0 series result on home soil less than 12 months out from the next edition of the Cricket World Cup they will co-host with Zimbabwe and Namibia. Opener Sinethemba Qeshile (90) and hard-hitting batter Tristan Stubbs (56 and 3/52) were the heroes for South Africa as the side recorded the highest run chase ever in men's ODIs at the picturesque Cape Town venue, surpassing the previous best of 259/3 against England back in 2020. It bodes well for South Africa at next year's World Cup, with stand-in skipper Keshav Maharaj praising the efforts of his side following the victory. \"I think it was really tough today. We wanted to come and try and win 3-0, and it ended up a really tricky chase, but yeah, great win,\" Maharaj said after his unbeaten innings of 24 from just 11 deliveries at the death guided the Proteas home. \"I've told myself that I've not scored red-ball runs, but I was in good form in the domestic T20 competition, so I sold it to myself that I have form. You have to fake it till you make it. \"It was all about momentum and to pull off such a chase in front of a packed Newlands was awesome. I had to be more calculated. The other day was more about batting time.\" A new format awaits at the 2027 Cricket World Cup! Crystal Arnold takes us through what to expect as South Africa, Zimbabwe and Namibia prepare to co-host the tournament. Bangladesh captain Litton Das was left to rue a string of dropped catches in the field, which he believes cost his side victory in a very tight contest. \"Every game I feel we drop couple of catches in crucial moments,\" Das said. \"I have no idea (why catches were dropped). \"We try hard in our fielding sessions in practice. I hope it will become better in some time.\" Series schedule: First ODI: 1 December, KuGompo City (South Africa won by six wickets) Second ODI: 4 December, Gqeberha (South Africa won by 123 runs) Third ODI: 7 December, Cape Town (South Africa won by three wickets)"
+      "text": "'One day, when I retire, I'll talk about it': Emi Martinez on World Cup final Nearly five months after the 2026 World Cup final, Emiliano Martínez shed light on some of the difficulties the Argentina national team faced before taking on Spain in the match that denied them back-to-back titles. The goalkeeper criticised the tournament schedule, stressed the physical toll on his teammates, and hinted that he still has more to reveal about what happened during those days in the United States. In a conversation with Agustín Creevy, the Argentina shotstopper said that the squad had virtually no time to enjoy reaching a second consecutive World Cup final. The euphoria of knocking out England in the semifinals was short-lived: within hours, the team had to get moving again to prepare for their final match. “After beating England, we couldn't relax for a single day because two and a half days later we were competing again. “For me, it was madness. One day, when I retire, I'll talk about it. It's unbelievable that we didn't have one or two more days to rest,\" Dibu said. Argentina had reached the final already worn down by the extra time they had played against Cape Verde and Switzerland. Travel and the short turnaround between the last two matches only added to the strain. Spain, meanwhile, had almost 24 additional hours to recover. Martínez detailed the Argentine delegation’s itinerary after eliminating England: a trip from Dallas to Kansas for recovery work, another journey to New York that same day, a training session, and then, with virtually no time to rest, the final. The goalkeeper also revealed an incident that illustrated the condition Lionel Scaloni’s team was in heading into the decider. During the final training session, the coaching staff organised a small-sided game that had to be stopped after 10 minutes because the players were visibly exhausted. “We couldn’t lift our legs,” recalled Martínez, who was also struggling with an injury to one of his fingers. His concern for his teammates continued into the warm-up for the final. In the intense heat, Dibu spoke with Gerónimo Rulli and Juan Musso, the squad’s other two goalkeepers, and accepted that he would have an extra responsibility against opponents who could capitalise on Argentina’s fatigue. His mental preparation then focused on the need to keep his team in the game during Spain’s strongest spells. And despite the physical difficulties and the demands placed on him during the match, Martínez said he felt at his peak. “I was at my very best,” he insisted."
     }
   ]
 }
