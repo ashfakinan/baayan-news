@@ -1,4 +1,4 @@
-"""BAAYAN writer v5: Gemini only (two API keys). Judges usefulness, writes natural Bangla, validates facts, polishes.
+"""BAAYAN writer v6: Gemini only (two API keys, remembers which model works, skips dead models). Judges usefulness, writes natural Bangla, validates facts, polishes.
 Trial rules (Day 3, v5 adds a second Gemini key and a 503 retry): no Groq/OpenRouter fallback, action is always empty, no relative time words in
 headline/card_text, money digits stay Latin as in the source, unresolved-outcome headlines get "আপডেট চলছে".
 On its first run it also purges the old queue (idempotent, safe to run every time)."""
@@ -17,10 +17,10 @@ try:
 except Exception:
     pass
 
-TIMEOUT = 30  # max seconds for one AI request (shrinks when the story or run deadline is close)
+TIMEOUT = 25  # max seconds for one AI request (shrinks when the story or run deadline is close)
 STORY_SECONDS = int(os.environ.get("WRITER_STORY_SECONDS", "120"))  # hard cap for one story (all keys, retries, polish)
-RUN_BUDGET_SECONDS = int(os.environ.get("WRITER_BUDGET_SECONDS", "420"))  # stop writing after 7 minutes
-MAX_NEW_PER_RUN = 8  # at most 8 new stories per run (supply is ~22 drafts/day for 6 posts)
+RUN_BUDGET_SECONDS = int(os.environ.get("WRITER_BUDGET_SECONDS", "480"))  # stop writing after 8 minutes (the workflow step allows 10)
+MAX_NEW_PER_RUN = 10  # at most 10 new stories per run (supply is ~22 drafts/day for 6 posts)
 MAX_FAILS_IN_A_ROW = 3  # Gemini is down or out of quota: stop and retry next run (stories are released)
 POLISH = os.environ.get("WRITER_POLISH", "1") == "1"  # 1 = extra Gemini call per story for better Bangla
 MIN_SCORE = 7  # usefulness 0-10; below this the story is skipped, not posted (raised from 6: ~30 drafts/day vs 6 posts/day)
@@ -282,6 +282,17 @@ def gemini_models(key: str) -> list[str]:
 
 _MODELS: list[str] = []  # model list is fetched once per run, not once per call
 _DEAD_KEYS: set[int] = set()  # keys that are out of quota for the rest of this run
+_GOOD: list = [None]  # the model that answered last: it is tried first from then on
+_BAD: dict = {}  # model -> timeouts/503s this run; a model with 2 or more is tried last
+
+
+def ordered_models() -> list[str]:
+    ms = sorted(_MODELS, key=lambda m: (_BAD.get(m, 0) >= 2, _MODELS.index(m)))
+    g = _GOOD[0]
+    if g in ms and _BAD.get(g, 0) < 2:
+        ms.remove(g)
+        ms.insert(0, g)
+    return ms
 
 
 def gemini_keys() -> list[tuple[int, str]]:
@@ -299,7 +310,7 @@ def call_gemini(system: str, prompt: str) -> str | None:
         print("[WARN] GEMINI_API_KEY is missing")
         return None
     if not _MODELS:
-        _MODELS.extend(gemini_models(keys[0][1])[:3])
+        _MODELS.extend(gemini_models(keys[0][1])[:4])
     payload = {
         "system_instruction": {"parts": [{"text": system}]},
         "contents": [{"parts": [{"text": prompt}]}],
@@ -310,7 +321,7 @@ def call_gemini(system: str, prompt: str) -> str | None:
             continue
         quota_hits = 0
         tried = 0
-        for model in _MODELS:
+        for model in ordered_models():
             url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
             for attempt in range(2):  # a 503 ("high demand") gets one retry after a short wait
                 tmo = req_timeout()
@@ -320,6 +331,7 @@ def call_gemini(system: str, prompt: str) -> str | None:
                     raise
                 except Exception as exc:
                     print(f"[WARN] Gemini key{kn} {model} -> {exc}")
+                    _BAD[model] = _BAD.get(model, 0) + 1
                     break
                 if r.ok:
                     cands = r.json().get("candidates", [])
@@ -327,12 +339,17 @@ def call_gemini(system: str, prompt: str) -> str | None:
                         parts = cands[0].get("content", {}).get("parts", [])
                         text = "".join(p.get("text", "") for p in parts).strip()
                         if text:
+                            _GOOD[0] = model
+                            _BAD[model] = 0
                             return text
                     break
                 print(f"[WARN] Gemini key{kn} {model} -> {r.status_code}: {r.text[:120].replace(chr(10), ' ')}")
-                if r.status_code == 503 and attempt == 0 and min(_END["run"], _END["story"]) - time.time() > 15:
-                    time.sleep(4)
-                    continue
+                if r.status_code == 503:
+                    _BAD[model] = _BAD.get(model, 0) + 1
+                    # one short retry, only for a model that has not been failing in this run
+                    if attempt == 0 and _BAD[model] == 1 and min(_END["run"], _END["story"]) - time.time() > 15:
+                        time.sleep(4)
+                        continue
                 if r.status_code == 429:
                     quota_hits += 1
                 break
