@@ -21,12 +21,12 @@ SITE_URL = os.environ.get("SITE_URL", "https://baayan-omega.vercel.app").rstrip(
 POSTS_PER_RUN = int(os.environ.get("POSTS_PER_RUN", "2"))
 MAX_AGE_HOURS = 24
 FB_MAX_FAILS = 3  # stop retrying Facebook for a story after this many failed runs (stops it blocking new posts)
-# Day 6 distribution change: topic tags people actually browse, max 5 per post (Instagram's limit), no brand-only clutter.
-TAGS = {"Tech": "#Tech #BangladeshTech #প্রযুক্তি #Bangladesh #BAAYAN",
-        "AI": "#AI #ArtificialIntelligence #এআই #Bangladesh #BAAYAN",
-        "Business": "#Business #BangladeshEconomy #অর্থনীতি #Bangladesh #BAAYAN",
-        "Sports": "#Sports #খেলা #Bangladesh #BAAYAN",
-        "Jobs": "#Jobs #BangladeshJobs #চাকরি #Bangladesh #BAAYAN"}
+# Day 6 distribution change: topic tags people actually browse, 5 per post (Instagram's limit), no brand tags.
+TAGS = {"Tech": "#Tech #Technology #TechNews #BangladeshTech #প্রযুক্তি",
+        "AI": "#AI #ArtificialIntelligence #AINews #এআই #BangladeshTech",
+        "Business": "#Business #BusinessNews #Economy #BangladeshEconomy #অর্থনীতি",
+        "Sports": "#Sports #SportsNews #খেলা #Bangladesh #SportsUpdate",
+        "Jobs": "#Jobs #BangladeshJobs #চাকরি #Career #Hiring"}
 KEYWORD_LINE = "বয়ান (BAAYAN): বাংলায় টেক, এআই, বিজনেস ও স্পোর্টসের খবর"  # plain words people search for
 
 
