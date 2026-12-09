@@ -1,0 +1,39 @@
+name: Reel test
+
+on:
+  workflow_dispatch:
+    inputs:
+      card_id:
+        description: "Card id to turn into a Reel (leave empty to auto-pick the best recent card)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: baayan-reel-test
+  cancel-in-progress: true
+
+jobs:
+  reel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Build Reel
+        env:
+          REEL_LOOKBACK_HOURS: "72"
+        run: python reel_generator.py "${{ github.event.inputs.card_id }}"
+
+      - name: Upload Reel
+        uses: actions/upload-artifact@v4
+        with:
+          name: reel
+          path: reels/*.mp4
+          if-no-files-found: error
