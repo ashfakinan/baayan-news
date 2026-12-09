@@ -21,8 +21,13 @@ SITE_URL = os.environ.get("SITE_URL", "https://baayan-omega.vercel.app").rstrip(
 POSTS_PER_RUN = int(os.environ.get("POSTS_PER_RUN", "2"))
 MAX_AGE_HOURS = 24
 FB_MAX_FAILS = 3  # stop retrying Facebook for a story after this many failed runs (stops it blocking new posts)
-TAGS = {"Tech": "#টেক #Tech", "AI": "#এআই #AI", "Business": "#বিজনেস #Business",
-        "Sports": "#স্পোর্টস #Sports", "Jobs": "#চাকরি #Jobs"}
+# Day 6 distribution change: topic tags people actually browse, max 5 per post (Instagram's limit), no brand-only clutter.
+TAGS = {"Tech": "#Tech #BangladeshTech #প্রযুক্তি #Bangladesh #BAAYAN",
+        "AI": "#AI #ArtificialIntelligence #এআই #Bangladesh #BAAYAN",
+        "Business": "#Business #BangladeshEconomy #অর্থনীতি #Bangladesh #BAAYAN",
+        "Sports": "#Sports #খেলা #Bangladesh #BAAYAN",
+        "Jobs": "#Jobs #BangladeshJobs #চাকরি #Bangladesh #BAAYAN"}
+KEYWORD_LINE = "বয়ান (BAAYAN): বাংলায় টেক, এআই, বিজনেস ও স্পোর্টসের খবর"  # plain words people search for
 
 
 def site_link(d: dict) -> str:
@@ -48,7 +53,7 @@ def caption(d: dict, platform: str = "ig") -> str:
     # Instagram: comment/caption URLs are never clickable, so point to the bio link.
     # Facebook: URLs in a post caption are clickable, so the link goes straight in the caption.
     link_line = f"পুরো খবর: {site_link(d)}" if platform == "fb" else "পুরো খবর: লিংক বায়োতে 🔗"
-    tail = f"\n\n{link_line}\n\n#BAAYAN #বয়ান {TAGS.get(d['category'], '')}"
+    tail = f"\n\n{link_line}\n{KEYWORD_LINE}\n\n{TAGS.get(d['category'], TAGS['Tech'])}"
     if len(head) + len(tail) > 2000:  # trim the body, never the hashtags
         head = head[: 2000 - len(tail) - 1].rstrip() + "…"
     return head + tail
