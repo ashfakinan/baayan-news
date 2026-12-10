@@ -74,5 +74,24 @@
     "stretch_site_visits_met": false,
     "notes": "followers_organic = IG + FB followers minus baselines; reach = IG deduplicated window + FB daily sum (can double count); site = Vercel lifetime totals.",
     "errors": {}
+  },
+  {
+    "date_bd": "2026-12-10",
+    "collected_at_bd": "2026-12-10T15:03:35.407864+06:00",
+    "ig_followers": 1,
+    "fb_followers": 0,
+    "followers_organic": 0,
+    "ig_reach_trial": 1,
+    "fb_viewers_trial_daily_sum": 1,
+    "reach_total_trial": 2,
+    "ig_views_trial": 88,
+    "site_pageviews": 0,
+    "site_visitors": 0,
+    "goal_followers_floor_met": false,
+    "goal_reach_floor_met": false,
+    "stretch_followers_met": false,
+    "stretch_site_visits_met": false,
+    "notes": "followers_organic = IG + FB followers minus baselines; reach = IG deduplicated window + FB daily sum (can double count); site = Vercel lifetime totals.",
+    "errors": {}
   }
 ]
