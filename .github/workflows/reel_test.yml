@@ -18,7 +18,7 @@ concurrency:
 jobs:
   reel:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
@@ -31,6 +31,11 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg
           ffmpeg -version | head -1
+
+      - name: Install Playwright
+        run: |
+          pip install playwright==1.49.1
+          playwright install --with-deps chromium
 
       - name: Build Reel
         env:
