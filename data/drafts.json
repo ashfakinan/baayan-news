@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T12:06:23.774380+00:00",
-  "count": 58,
+  "generated_at": "2026-12-11T14:05:26.360123+00:00",
+  "count": 60,
   "drafts": [
     {
       "id": "0497202c14",
@@ -986,6 +986,40 @@
       "card_text": "একটি প্রশ্নে দুই মিনিটের বেশি টিভি দেখার সমান বিদ্যুৎ লাগে, সাথে ডেটা সেন্টার ও বিদ্যুৎ উৎপাদনে লাগে পানি। কোডিংয়ের মতো জটিল কাজে এই খরচ অনেক বাড়ে।",
       "what": "বুধবার প্রকাশিত প্রথম গবেষণায় OpenAI জানায়, ChatGPT-র প্রতি প্রশ্নে গড়ে ২.৯ ওয়াট-আওয়ার বিদ্যুৎ লাগে। এ ছাড়া ডেটা সেন্টারে প্রায় ১ মিলিলিটার ও বিদ্যুৎ উৎপাদনে আরও ১১ মিলিলিটার পানি খরচ হয়। গড় খরচ মধ্যম মানের প্রায় নয় গুণ।",
       "why": "AI ডেটা সেন্টারের ব্যাপক বিদ্যুৎ ও পানি ব্যবহারে স্থানীয় এলাকায় সেবার বিল বাড়া ও কার্বন নিঃসরণ নিয়ে উদ্বেগ রয়েছে। গবেষকদের মতে, স্বচ্ছতার দিক থেকে এটি বড় পদক্ষেপ হলেও OpenAI-র মোট পরিবেশগত প্রভাব কতটা, তা এখনো স্পষ্ট নয়।",
+      "action": ""
+    },
+    {
+      "id": "d6611e3edd",
+      "category": "AI",
+      "source": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "title_en": "New updates to SynthID Detector",
+      "status": "নিশ্চিত",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 7,
+      "created_at": "2026-12-11T14:02:28.971233+00:00",
+      "headline": "ছবি, ভিডিও ও অডিওতে C2PA ও watermark একসাথে যাচাই করবে SynthID Detector",
+      "card_text": "এখন Google, OpenAI, Apple ও HeyGen-এর মতো অংশীদারদের watermark এক জায়গায় যাচাই করা যাবে। ছবির জন্য Verify AI API-ও চালু করেছে Google Cloud।",
+      "what": "SynthID Detector এখন আপলোড করা ছবি, ভিডিও ও অডিওতে Google, OpenAI, NVIDIA, Kakao, Apple ও নতুন অংশীদার HeyGen-এর অদৃশ্য SynthID watermark-এর সাথে C2PA Content Credentials যাচাই করবে। পাশাপাশি Google Cloud ছবির জন্য Verify AI API সাধারণভাবে চালু করেছে।",
+      "why": "এর ফলে এক জায়গায়ই একাধিক প্রতিষ্ঠানের SynthID watermark ও C2PA Content Credentials (কনটেন্টের উৎস সংক্রান্ত তথ্য) সম্পর্কে বাড়তি তথ্য পাওয়া যাবে। পাশাপাশি একটি API-তেই C2PA ও বিস্তৃত AI image detection সুবিধা একসাথে মিলবে।",
+      "action": ""
+    },
+    {
+      "id": "55e4423f90",
+      "category": "AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "title_en": "Nvidia’s stock gives back its Huang bump entirely",
+      "status": "নিশ্চিত",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 7,
+      "created_at": "2026-12-11T14:05:18.556764+00:00",
+      "headline": "Jensen Huang ফেরার পর যোগ হওয়া প্রায় $1 ট্রিলিয়ন মূল্য হারাল Nvidia",
+      "card_text": "বৃহস্পতিবার Nvidia-র শেয়ার ৫.৫% কমে $125.57 হয়েছে। সম্ভাব্য রপ্তানি জরিমানা ও AI ক্লাউড অংশীদারদের অর্থ সংকটের মুখে তিন সপ্তাহের কম সময়েই এই পতন ঘটল।",
+      "what": "২৩ নভেম্বর Jensen Huang CEO হিসেবে ফেরার পর Nvidia-র বাজারমূল্যে প্রায় $1 ট্রিলিয়ন যোগ হয়েছিল। বৃহস্পতিবার শেয়ার ৫.৫% কমে $125.57 হয়েছে, যা ফেরার আগের দরের প্রায় সমান। বুধবারের এক নথিতে রপ্তানি নিয়ম নিয়ে সম্ভাব্য জরিমানার ঝুঁকির কথা জানিয়েছে প্রতিষ্ঠানটি।",
+      "why": "বিনিয়োগকারীরা আগে থেকেই AI খাত নিয়ে উদ্বিগ্ন ছিলেন। পাশাপাশি AI কম্পিউটিং ক্ষমতা ভাড়া দেওয়া নতুন অংশীদাররাও তহবিল সংগ্রহে সংকটে পড়েছে; যেমন Nscale একটি বড় ডেটা সেন্টারের কাজ স্থগিত করেছে। তাই Jensen Huang ফেরার পরের বাজার চাঙাভাব তিন সপ্তাহও টেকেনি।",
       "action": ""
     }
   ]
