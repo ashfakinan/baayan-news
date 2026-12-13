@@ -1,0 +1,61 @@
+name: Book test
+
+# Manual. Builds ONE Reel from the next book episode and gives it to you as a download.
+# Nothing is posted and nothing is saved to the repo.
+on:
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode id such as ep03 (leave empty for the next unposted episode)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+concurrency:
+  group: baayan-book-test
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-beng
+          pip install -r requirements.txt
+          playwright install --with-deps chromium
+
+      - name: Write the script
+        env:
+          PYTHONUNBUFFERED: "1"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+        run: python -u book_writer.py "${{ github.event.inputs.episode }}"
+
+      - name: Build the Reel
+        run: python -u book_reel.py "${{ github.event.inputs.episode }}"
+
+      - name: Show the script
+        if: always()
+        run: python -c "import json;d=json.load(open('data/book_episodes.json'));[print(e['id'],e.get('status'),json.dumps(e.get('script'),ensure_ascii=False,indent=1)) for e in d['episodes'][:1]]" || true
+
+      - name: Upload Reel and script
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: book-reel
+          path: |
+            reels/*.mp4
+            data/book_episodes.json
+          if-no-files-found: error
