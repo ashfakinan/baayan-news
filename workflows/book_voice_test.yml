@@ -1,0 +1,36 @@
+name: Book voice test
+
+# Manual. Makes a short Bangla sample with each free voice so you can listen and choose one.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  voices:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          pip install -r requirements.txt
+
+      - name: Make voice samples
+        run: python voice.py samples voice_samples
+
+      - name: Upload samples
+        uses: actions/upload-artifact@v4
+        with:
+          name: voice-samples
+          path: voice_samples/*.mp3
+          if-no-files-found: error
