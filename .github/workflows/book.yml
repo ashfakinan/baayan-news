@@ -1,0 +1,92 @@
+name: Baayan Book Pipeline
+
+# Triggered once a day by cron-job.org (workflow_dispatch). Writes the next episode, builds the Reel,
+# posts it to Instagram and Facebook, and saves the state.
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "true = build the Reel but post nothing"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: baayan-book
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-beng
+          pip install -r requirements.txt
+          playwright install --with-deps chromium
+
+      - name: Write the script for the next episode
+        timeout-minutes: 10
+        env:
+          PYTHONUNBUFFERED: "1"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+        run: python -u book_writer.py
+
+      - name: Save the script (so a retry never rewrites it)
+        if: always()
+        run: |
+          git config user.name "baayan-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A data
+          git diff --staged --quiet || git commit -m "chore: book script"
+          git pull --rebase
+          git push
+
+      - name: Build the Reel
+        run: python -u book_reel.py
+
+      - name: Save the render state
+        run: |
+          git add -A data
+          git diff --staged --quiet || git commit -m "chore: book rendered"
+          git pull --rebase
+          git push
+
+      - name: Post to Instagram and Facebook
+        env:
+          PYTHONUNBUFFERED: "1"
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BOOK_DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
+        run: python -u book_poster.py
+
+      - name: Commit posted state (always, so a post is never repeated)
+        if: always()
+        run: |
+          git add -A data
+          git diff --staged --quiet || git commit -m "chore: book posted state"
+          git pull --rebase
+          git push
+
+      - name: Keep the Reel file for 3 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: book-reel
+          path: reels/*.mp4
+          retention-days: 3
+          if-no-files-found: ignore
