@@ -20,7 +20,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
 
@@ -44,6 +44,10 @@ jobs:
         run: python -u book_writer.py "${{ github.event.inputs.episode }}"
 
       - name: Build the Reel
+        env:
+          PYTHONUNBUFFERED: "1"
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
         run: python -u book_reel.py "${{ github.event.inputs.episode }}"
 
       - name: Show the script
