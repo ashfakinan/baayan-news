@@ -1,5 +1,12 @@
 {
-  "voice": "bn-BD-NabanitaNeural",
+  "voice": "bn-IN-BashkarNeural",
   "rate": "+0%",
-  "cta_mode": "follow"
+  "cta_mode": "follow",
+  "use_gemini": true,
+  "gemini_model": "gemini-3.8-flash-tts",
+  "gemini_voice": "Finn",
+  "gemini_fallback_voice": "",
+  "gemini_style": "Friendly, warm and calm storyteller. Speak natural Bangla with a Bangladeshi accent, at a slightly slow, clear pace, with short natural pauses.",
+  "gemini_tempo": 1.0,
+  "gemini_min_gap_sec": 6
 }
