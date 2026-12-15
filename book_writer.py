@@ -7,14 +7,24 @@ Usage: python book_writer.py [ep_id]
 - Exit code 1 when no script could be written (the workflow then stops and GitHub emails you).
 """
 import json
+import os
 import re
 import sys
+import time
+
+import requests
 
 from book_common import (BOOK, EPISODES_PATH, find_episode, load_episodes, next_episode, now_iso,
                          plan_episodes, save_episodes, text_sha)
-import writer  # only its Gemini helper is reused; the news writer itself is untouched
+import writer  # only its key helper is reused; the news writer itself is untouched
 
-MAX_ATTEMPTS_PER_EPISODE = 3   # after this many failed runs the episode is skipped so the book never stalls
+MAX_ATTEMPTS_PER_EPISODE = 3   # after this many BAD scripts the episode is skipped so the book never stalls
+OUTAGE = "OUTAGE: "            # prefix for "Gemini was down". An outage never counts against an episode.
+
+READ_TIMEOUT = 90              # seconds to wait for one Gemini answer (the news writer uses 25, too short at busy times)
+TOTAL_BUDGET = 8 * 60          # give up after this many seconds in total
+ROUND_WAITS = (15, 30, 45, 60, 60, 60)  # pause between full rounds over all keys and models
+FALLBACK_MODELS = ["gemini-3.8-flash", "gemini-3.7-flash", "gemini-flash-latest", "gemini-4-hydrogen"]
 
 SYSTEM_PROMPT = """You write short Bangla voiceover scripts for BAAYAN (বয়ান), a Bangla learning page for young Bangladeshis (16-30).
 Each video teaches ONE idea from a public-domain book in about 40 seconds. A Bangla text-to-speech voice reads it aloud while big text shows on screen.
@@ -146,13 +156,91 @@ def validate(d: dict | None, source: str) -> tuple[dict | None, str]:
     return {"title": title, "scenes": scenes, "quote_en": quote_en, "quote_bn": quote_bn, "caption": caption}, ""
 
 
+# ---------------------------------------------------------------------------
+# Gemini call with patience: 503 "high demand" and timeouts are temporary, so wait and try again
+# ---------------------------------------------------------------------------
+def list_models(key: str) -> list[str]:
+    found = []
+    try:
+        r = requests.get(f"https://generativelanguage.googleapis.com/v1beta/models?key={key}&pageSize=200", timeout=(5, 20))
+        r.raise_for_status()
+        for m in r.json().get("models", []):
+            name = m.get("name", "").replace("models/", "")
+            if "generateContent" not in m.get("supportedGenerationMethods", []):
+                continue
+            mt = re.fullmatch(r"gemini-(\d+(?:\.\d+)?)-(?:flash|hydrogen)(-lite)?", name)
+            if mt:
+                found.append((-float(mt.group(1)), bool(mt.group(2)), name))
+    except Exception as exc:
+        print(f"[WARN] Gemini model list failed: {exc}")
+    names = [n for _, _, n in sorted(found)]
+    out = []
+    for n in [x for x in names if "lite" not in x][:3] + FALLBACK_MODELS:
+        if n not in out:
+            out.append(n)
+    return out
+
+
+def call_gemini_patient(system: str, prompt: str) -> tuple[str | None, str]:
+    """Returns (text, "") or (None, reason). Tries every key and model, then waits and does it again."""
+    keys = writer.gemini_keys()
+    if not keys:
+        return None, "GEMINI_API_KEY is missing"
+    models = list_models(keys[0][1])
+    payload = {
+        "system_instruction": {"parts": [{"text": system}]},
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"},
+    }
+    started = time.time()
+    dead: set[int] = set()
+    last = "no answer"
+    for rnd in range(len(ROUND_WAITS) + 1):
+        quota_hits = tried = 0
+        for kn, key in keys:
+            if kn in dead:
+                continue
+            for model in models:
+                if time.time() - started > TOTAL_BUDGET:
+                    return None, f"{last} (gave up after {int(time.time() - started)}s)"
+                url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
+                tried += 1
+                try:
+                    r = requests.post(url, json=payload, timeout=(8, READ_TIMEOUT))
+                except Exception as exc:
+                    last = f"{model}: {type(exc).__name__}"
+                    print(f"[WARN] Gemini key{kn} {model} -> {type(exc).__name__}")
+                    continue
+                if r.ok:
+                    cands = r.json().get("candidates", [])
+                    if cands:
+                        parts = cands[0].get("content", {}).get("parts", [])
+                        text = "".join(p.get("text", "") for p in parts).strip()
+                        if text:
+                            return text, ""
+                    last = f"{model}: empty answer"
+                    print(f"[WARN] Gemini key{kn} {model} -> empty answer")
+                    continue
+                last = f"{model}: {r.status_code}"
+                print(f"[WARN] Gemini key{kn} {model} -> {r.status_code}: {r.text[:100].replace(chr(10), ' ')}")
+                if r.status_code == 429:
+                    quota_hits += 1
+        if tried and quota_hits >= tried:
+            return None, "every key is out of quota"
+        if rnd < len(ROUND_WAITS):
+            wait = ROUND_WAITS[rnd]
+            print(f"[RETRY] Gemini is busy. Waiting {wait}s, then trying again (round {rnd + 2} of {len(ROUND_WAITS) + 1})")
+            time.sleep(wait)
+    return None, f"{last} (still busy after {len(ROUND_WAITS) + 1} rounds)"
+
+
 def write_script(source: str) -> tuple[dict | None, str]:
     prompt = f"BOOK PASSAGE:\n\n{source}"
     why = ""
     for attempt in range(2):
-        out = writer.call_gemini(SYSTEM_PROMPT, prompt + (RETRY_NOTE.format(why=why) if why else ""))
+        out, err = call_gemini_patient(SYSTEM_PROMPT, prompt + (RETRY_NOTE.format(why=why) if why else ""))
         if out is None:
-            return None, "Gemini returned nothing (quota, outage or missing key)"
+            return None, OUTAGE + err
         script, why = validate(parse_json(out), source)
         if script:
             return script, ""
@@ -196,9 +284,12 @@ def main() -> None:
     print(f"[WRITER] Writing {ep['id']} ({ep['words']} words of book text)")
     script, why = write_script(ep["source"])
     if not script:
-        ep["attempts"] = ep.get("attempts", 0) + 1
         ep["last_error"] = why
-        if ep["attempts"] >= MAX_ATTEMPTS_PER_EPISODE:
+        if why.startswith(OUTAGE):
+            print("[WARN] Gemini was down, so this does not count against the episode. Run again later.")
+        else:
+            ep["attempts"] = ep.get("attempts", 0) + 1
+        if ep.get("attempts", 0) >= MAX_ATTEMPTS_PER_EPISODE:
             ep["status"] = "skipped"
             print(f"[WRITER] {ep['id']} failed {ep['attempts']} runs, skipping it. Reason: {why}")
         save_episodes(data)
