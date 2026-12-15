@@ -1,7 +1,22 @@
 {
-  "collected_at": "2026-12-15T12:01:47.784565+00:00",
+  "collected_at": "2026-12-15T14:01:57.085348+00:00",
   "count": 9,
   "items": [
+    {
+      "id": "81906828a5",
+      "category": "AI",
+      "source": "TechCrunch",
+      "title": "Claude now lets you create widgets on iOS and Android",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "published": "Tue, 15 Dec 2026 12:24:20 +0000",
+      "summary": "Claude now lets you create custom widgets for your iOS and Android devices — essentially mini-apps that run on your device that you don't have to submit to an app store.",
+      "score": 54.18724912626875,
+      "sources": [
+        "TechCrunch"
+      ],
+      "sources_count": 1,
+      "text": "Anthropic on Tuesday rolled out a new feature for Claude that lets users create custom widgets for their iOS and Android devices — essentially mini-apps that run on your device that you don’t have to submit to an app store. The company says users can simply describe the widget to Claude, and it’ll put one together for you. Once you make the widget, it will show up as an option when you try to add a new widget to your phone’s homescreen. You can also add a widget to the home screen directly from the chat. Anthropic said a widget can use an app or website connected with Claude as a knowledge base along with the assistant itself. Multiple startups have set out to build dynamic interfaces that let users build apps on the fly, but Apple and Google’s app stores haven’t adopted that approach. Until that happens, widget creation might be the way to go: Nothing launched a widget creation feature last year; Google launched vibe-coded widget creation on Android with Gemini earlier this year; and Samsung is also reportedly prepping a similar update to its software. Claude’s widget creation feature will be available to subscribers of its Pro, Max, and Ultra plans. It works with devices running Android 12 and above, and on an iPhone or iPad with iOS 26.4 or iPadOS 26.4."
+    },
     {
       "id": "a88f38f77d",
       "category": "AI",
@@ -10,7 +25,7 @@
       "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
       "published": "2026-12-14T14:00:00-05:00",
       "summary": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click through apps, […]",
-      "score": 46.48562677343686,
+      "score": 44.484453245533835,
       "sources": [
         "The Verge"
       ],
@@ -18,50 +33,35 @@
       "text": "OpenAI is rolling out a big upgrade to ChatGPT’s macOS desktop app, saying it can now control your computer to get things done “in a fraction of the time it would take a human.” It’s calling the speedier interface Skydive, and it operates using OpenAI’s new GPT-6.1 Terra model, allowing it to click through apps, edit files, and work in your browser at 17 times the speed of its previous capabilities. OpenAI claims ChatGPT will use your computer faster than you can with Skydive ChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing. ChatGPT’s speedier Skydive interface can also place drawings or text overlays on your screen to show you what it’s doing. Anthropic, Perplexity, Google, and Microsoft have rolled out AI computer-controlling features of their own over the last few years, but OpenAI says advancements in the GPT-6 model family helped speed up Skydive beyond what was previously possible. Instead of a system that relies on interpreting a series of screenshots of your desktop, GPT-6.1 Terra is now capable of receiving a live video feed of your screen while it processes your voice directly to improve responsiveness and understand context better. In evaluations on OSWorld 2.1, a benchmark that measures how AI models perform while completing tasks in desktop software, Skydive took about two minutes to complete a task, compared to 11 minutes with the old setup. Unlike ChatGPT’s previous computer-controlling feature, Skydive can point out details using text, drawings and annotations that appear as overlays on your screen. If you need help creating layer masks in a photo-editing tool, for example, OpenAI says Skydive might circle where you need to click. You can watch Skydive while it uses apps and browsers on your computer, provide feedback or instructions, adjust the speed of its cursor, as well as turn it off at any time using the on-screen “stop” button or hitting the escape key twice. Skydive will ask for your permission before taking certain actions, like sending a message or permanently deleting files, as well. The images, videos, and audio captured by Skydive “are never stored or retained,” according to OpenAI. However, OpenAI may save a transcript of interactions with Skydive, a text-based summary of what’s on screen, or a record of Skydive’s actions, if built-in safeguards flag a potentially unsafe action, which it can block. OpenAI plans to bring Skydive to Windows, too, Bloomberg reports. Though Skydive may be much faster than ChatGPT’s previous computer-controlling capabilities, OpenAI notes that it will still have to wait for apps and websites to respond, which may slow it down. OpenAI is rolling out Skydive in the ChatGPT desktop app on macOS to all Pro users, except for those located in the European Economic Area, Switzerland, and the UK. It’s also available to all business premium users."
     },
     {
-      "id": "6766033d8d",
-      "category": "AI",
-      "source": "The Verge",
-      "title": "Apple’s iOS 27.3 update expands Siri AI",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "published": "2026-12-14T13:32:19-05:00",
-      "summary": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS […]",
-      "score": 41.25493200735913,
-      "sources": [
-        "The Verge"
-      ],
-      "sources_count": 1,
-      "text": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It’s another big software update since Apple launched its long-awaited Siri AI overhaul with iOS 27 in September, with Bloomberg reporting that even bigger multitasking-focused updates are expected for iOS 28 next year, in line with the iPhone’s 20th anniversary. Apple’s iOS 27.3 update expands Siri AI Siri can now perform more tasks in Apple own apps. Siri can now perform more tasks in Apple own apps. With iOS 27.3, Siri AI can now perform more actions across Apple’s own apps like Messages, Mail, Music, Photos, and Calendar, instead of just responding to questions or basic voice commands. That means you can ask Siri to manage your calendar events, create playlists Apple Music, schedule or unsend messages, organize your Files folders and Safari tabs, and more. The redesigned Health app that Apple previewed in September is also rolling out in this update, which provides a new Insights tab for your most relevant health data, and a new Longevity tab that gives you a “health age.” Apple also launched new features focused on the iPhone Duo, including the ability to use the front camera to unlock the phone and vertical tabs in Safari. The iPhone Duo now has more than 500,000 optimized apps, Apple says. iOS 27.3 is available for iPhone 11 and iPhone SE (2nd gen) and later devices. Apple also today launched iPadOS 27.3, macOS 27.3 Golden Gate, tvOS 27.3, HomePod 27.3, and visionOS 27.3. watchOS 27.3 is available today as well, but it does not include Siri Recap and Live Rewind; Apple said it is delaying those features in the public releases of watchOS to address feedback."
-    },
-    {
-      "id": "91f91bd975",
+      "id": "3d0dfa0d47",
       "category": "AI",
       "source": "TechCrunch",
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "published": "Mon, 14 Dec 2026 19:32:28 +0000",
-      "summary": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "score": 40.75619648413526,
+      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "published": "Tue, 15 Dec 2026 12:41:58 +0000",
+      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues",
+      "score": 43.33419383164909,
       "sources": [
-        "TechCrunch",
-        "The Verge"
-      ],
-      "sources_count": 2,
-      "text": "Apple’s latest software release brings new Siri AI features to its devices, but it doesn’t include the audio intelligence tools Siri Recap and Live Rewind. Instead, the company said the 27.3 software update will focus on making Siri AI more capable when working with apps, while also bringing the upgraded Siri to more places, including the HomePod mini 2 and the iPad’s Camera app. The two audio intelligence features will continue to be available in the developer and public betas, Apple said in Monday’s announcement. This suggests the features aren’t being killed, despite their somewhat controversial nature. The features allow users to record and transcribe live audio with the help of their Apple Watch. Though the raw recordings aren’t saved, Siri Recaps can turn a conversation into a summary of action items or key points, while Live Rewind lets users briefly go back to see a transcription of something that was just said. The decision to hold the features back from the current software update suggests Apple believes they need more polish before they’re ready for a global release. In our tests of Siri Recaps, for instance, we found that the user interface could be improved to make it easier to save only the parts of the Recap you need and discard the rest. In a statement, Apple confirmed the need to refine the features: “We are delaying the public release of Siri Recap and Live Rewind while we continue to refine them and address feedback from customers and the broader community. Both features will remain in the developer and public betas, and we look forward to bringing them to more users soon.” Though the audio Intelligence features are delayed, Siri AI is being upgraded in a number of ways. For starters, Apple is adding support for four new languages across iPhone, iPad, Mac, Apple Watch, and Apple Vision Pro — Chinese (Traditional), Norwegian, Turkish, and Vietnamese — in addition to English, French, Japanese, Korean, Portuguese, and Spanish. On Apple TV 4K, Siri AI will be supported in French, Japanese, Korean, Portuguese, and Spanish with the new release. Part of Siri AI’s original promise was to make it possible to interact with your apps and take actions just by speaking or typing to Siri using natural language. With the 27.3 update, Apple will bring that type of functionality to its own apps, including Calendar, Messages, Mail, Safari, Photos, Notes, Maps, Weather, Health, and others. That means users will be able to accomplish tasks like organizing their photos from a recent trip or moving a subset of emails into a particular folder by asking Siri, Apple explained. It could also help people better understand their health, as they’d be able to ask Siri about certain health insights, like their Sleep Score. (The company notes that it uses a combination of on-device AI and private cloud compute to protect users’ privacy.) The Health app has also been redesigned with a number of new features, including an Insights tab with personalized information and recommendations and a Longevity tab that interprets health data for deeper insights, culminating in a “Health Age” that demonstrates how certain metrics impact users’ long-term health. Apple will also introduce a feature that’s similar to Google’s Circle to Search, allowing users to circle items anywhere on the screen with their Apple Pencil to ask questions about them or take some sort of action. As on iPhone, Siri will now be available in the iPad’s Camera app, allowing users to interact with what’s in the camera’s viewfinder and use that as part of their query to Siri AI. The Safari browser is gaining an adaptive Dark Mode and support for Vertical Tabs. Meanwhile, users can ask Siri AI to help them move, sort, manage, and close their tabs. Siri can also take action on information found on a web page, like turning an online travel guide into an itinerary saved in the Notes app. iPhone Duo users gain access to Face Unlock for faster unlocking and Reachability, which temporaril"
-    },
-    {
-      "id": "553cf5a0e7",
-      "category": "Tech",
-      "source": "The Daily Star",
-      "title": "Omoda showcases E5 electric SUV in Bangladesh",
-      "url": "https://www.thedailystar.net/news/technology/news/omoda-showcases-e5-electric-suv-bangladesh-4361606",
-      "published": "Tue, 15 Dec 26 17:48:48 +0600",
-      "summary": "Asian Distributions Ltd, the distributor of Omoda and Jaecoo vehicles in Bangladesh, has unveiled the fully electric Omoda E5 at OJ Connect 2026, held on December 12.",
-      "score": 91.89223758333259,
-      "sources": [
-        "The Daily Star"
+        "TechCrunch"
       ],
       "sources_count": 1,
-      "text": "Omoda showcases E5 electric SUV in Bangladesh Asian Distributions Ltd, the distributor of Omoda and Jaecoo vehicles in Bangladesh, has unveiled the fully electric Omoda E5 at OJ Connect 2026, held on December 12. The Omoda E5 was previously introduced in the 17th Dhaka Motor Show back in 2024. According to the company, the Omoda E5 has a range of up to 430 kilometres on a full charge, a top speed of 172kph and can accelerate from zero to 100kph in 7.2 seconds. The E5 features ventilated seats and an eight-speaker Sony audio system. It is available in four colours: Cloud Blue, Carbon Black, Bloodstone Red and New Khaki White."
+      "text": "The UK’s competition regulator has told Meta to allow third-party AI agents on WhatsApp after Instinct said last week that its agent had to stop serving users on the messaging app after December 14. Meta last year unveiled a policy that bans companies from using WhatsApp’s Business API to serve general-purpose chatbots to their customers on the messaging app, and though the policy faced pushback and competition concerns from governments around the globe, several companies that provide agents, like Luzia and Zapia, were still impacted. More recently, French startup Twin was also impacted. Last week, personal AI assistant Instinct’s founder Noah Shinn said that Meta had restricted it from communicating with its users via WhatsApp, and that users will have an option to move to Signal, Telegram, iMessage, or its newly launched Android app. In response the U.K.’s Competition and Markets Authority (CMA) has told Meta to allow AI agents from other companies on WhatsApp while it continues an existing anti-competition probe into the company. CMA’s Chief Executive, Sarah Cardell, said that the competition commission is stepping in to prevent Meta from shutting out rival AI agents. “AI agents are evolving fast, with a range of products becoming available in the UK, including Meta’s Muse. We’re concerned that Meta may be preventing consumers from accessing competing AI agents through WhatsApp, reducing consumer choice and weakening competition at the critical moment these services first come to market,” Cardell said. In response, Meta criticized CMA’s move, repeating its old argument that people can still download and use AI assistants from app stores. A Meta spokesperson said its policy banning AI companies from using WhatsApp’s Business API applies to all AI assistants, and that Muse itself doesn’t use that API to serve customers. “There is no reason for the CMA to intervene in the WhatsApp Business API. There are many AI options and people can use them from app stores, operating systems, devices, websites, and industry partnerships. This logic incorrectly assumes the WhatsApp Business API is a key distribution channel for these chatbots,” the spokesperson said. In the past, Meta noted that using WhatsApp’s Business API to distribute AI agents burdens its infrastructure. Meta does allow people to connect up to five personal AI agents to WhatsApp by using an API key, but agents connected in this way cannot access anything beyond one chat with their user, so it can’t be, for example, pulled into group chats, or answer questions about other chats. This feature is also only available in a few countries. The company’s own Muse assistant can, however, do all of that and more."
+    },
+    {
+      "id": "24c57a1512",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "title": "Google launches new Gemini agent for everyday tasks",
+      "url": "https://www.thedailystar.net/news/technology/news/google-launches-new-gemini-agent-everyday-tasks-4361491",
+      "published": "Tue, 15 Dec 26 14:29:16 +0600",
+      "summary": "Google has introduced a new Gemini AI agent that handles everyday tasks in one continuous conversation, without users starting fresh each time.",
+      "score": 89.22809742927552,
+      "sources": [
+        "TechCrunch",
+        "The Daily Star"
+      ],
+      "sources_count": 2,
+      "text": "Google launches new Gemini agent for everyday tasks Google has introduced the new Gemini AI agent, designed to handle everyday tasks in one continuous conversation rather than requiring users to start fresh each time, according to the company's official announcement. The 'Agent' tab has started rolling out in the US, Canada, Australia, and South Korea, free to eligible users across Android, iOS, web, macOS, and Windows, with expansion to more countries planned early next year. Google says the Gemini agent keeps track of ongoing plans and background tasks, offering a tailored morning rundown of priorities and schedule clashes, while otherwise staying quiet unless something needs attention, such as an unpaid invoice or a double-booking. Because Gemini already connects to a user's Gmail, Calendar, Drive, and Photos, Google says no complex setup is required. With permission, Gemini can sign into accounts through Google Password Manager, make purchases using Google Pay, and even call local businesses to compare quotes or check availability, summarising the results in chat. Google says users can monitor progress in real time, step in to take over, and approve important actions such as purchases with a quick confirmation. Alongside this, Google is rolling out new agentic capabilities in Gemini Live, powered by its Gemini 4 Live model, available globally on Android and iOS in more than 70 languages. Users can point their camera or share their screen to turn what they see into organised tasks, such as building a shopping list or inventorying storage bins into a spreadsheet. Gemini can continue working on tasks like research or drafting documents even after a user locks their phone, notifying them once the work is ready."
     },
     {
       "id": "762bf24afb",
@@ -71,7 +71,7 @@
       "url": "https://www.thedailystar.net/news/technology/news/cloudflare-chief-predicts-two-years-ai-security-disruption-4361571",
       "published": "Tue, 15 Dec 26 16:33:51 +0600",
       "summary": "Cloudflare CEO warns AI will expose hidden flaws, triggering serious security incidents at unprepared banks and organisations within two years.",
-      "score": 82.26765393988954,
+      "score": 81.2662923200594,
       "sources": [
         "The Daily Star"
       ],
@@ -86,7 +86,7 @@
       "url": "https://www.thedailystar.net/news/technology/news/the-unseen-rivers-above-us-how-ultrasound-reshaping-water-harvesting-4361556",
       "published": "Tue, 15 Dec 26 16:07:56 +0600",
       "summary": "Traditionally, releasing water from these absorbent materials requires heating them under sunlight until thermal energy forces the trapped moisture to evaporate.",
-      "score": 77.05168141182926,
+      "score": 76.05031987677017,
       "sources": [
         "The Daily Star"
       ],
@@ -101,7 +101,7 @@
       "url": "https://www.thedailystar.net/business/news/bangladesh-maldives-sign-deal-start-direct-cargo-shipping-4361426",
       "published": "Tue, 15 Dec 26 12:22:47 +0600",
       "summary": "This is expected to cut transit time and costs significantly, create greater opportunities for Bangladeshi products in the Maldivian market",
-      "score": 85.17538689447774,
+      "score": 82.17402325140105,
       "sources": [
         "The Daily Star"
       ],
@@ -116,7 +116,7 @@
       "url": "https://www.thedailystar.net/business/news/rare-move-australias-central-bank-pares-gold-reserves-others-buy-4361526",
       "published": "Tue, 15 Dec 26 15:33:37 +0600",
       "summary": "The sale of 36 metric tons is modest in global terms, though the A$7.2 billion ($4.67 billion) raised would have come with a nice historical profit given the Reserve Bank of Australia has sat on the bullion for decades",
-      "score": 81.76566558433903,
+      "score": 78.7643017133077,
       "sources": [
         "The Daily Star"
       ],
@@ -124,19 +124,19 @@
       "text": "In rare move, Australia's central bank pares gold reserves as others buy Australia's central bank on Tuesday said it had sold almost half of its gold reserves to accumulate more liquid and less volatile foreign exchange assets, bucking a trend of increased gold buying by some other central banks this year. The sale of 36 metric tons is modest in global terms, though the A$7.2 billion ($4.67 billion) raised would have come with a nice historical profit given the Reserve Bank of Australia has sat on the bullion for decades. It had held 80 tons since the last sale in 1997. World Gold Council data shows that central banks globally bought 675 tons of gold in the first three quarters of this year, 6 percent more than in the same period last year, led by China and Poland. The rush to gold has been fuelled in part by a desire to diversify away from currencies, and particularly the US dollar, which could be vulnerable to policy decisions by the issuer, including tariffs and trade disputes. Instead, RBA Assistant Governor Christopher Kent said gold was far more erratic than the major currencies and the market a lot less liquid. \"Accordingly, the rising share of gold in our portfolio led to an increase in our market risk and it would have reduced our ability to quickly and effectively draw on our reserves had that been necessary,\" said Kent. \"We concluded that we should reduce gold's share of our policy capacity to be close to its average in the decade before 2020.\" Gold now has a new benchmark allocation of 10 percent of the RBA's unhedged portfolio of official reserves, which totaled roughly A$105 billion in November. Foreign currency accounted for almost A$65 billion, with gold and holdings at the IMF most of the remainder. Central banks generally hold liquid assets including foreign currency to support their currencies, while managing market stress and meeting international payment needs including government purchases of military equipment. The RBA rarely uses reserves to intervene in foreign exchange markets as it values the freely floating Australian dollar as a useful economic buffer. Thus while the currency has been slipping against the US dollar in recent weeks, this boosts earnings from Australia's major commodity exports which are priced in the greenback. Kent emphasised the sale of gold was not a wager that the metal would fall in the future. \"Our gold sales did not reflect a view on the prevailing gold price nor its future direction,\" he said. \"We sold the gold to keep Australia’s reserve assets sufficiently liquid and appropriately diversified.\""
     },
     {
-      "id": "f4f7456b52",
+      "id": "25d0e556e0",
       "category": "Sports",
-      "source": "The Daily Star",
-      "title": "Anyone can beat anyone is back: Why the Premier League is not broken",
-      "url": "https://www.thedailystar.net/sports/football/news/anyone-can-beat-anyone-back-why-the-premier-league-not-broken-4361471",
-      "published": "Tue, 15 Dec 26 14:01:15 +0600",
-      "summary": "The Premier League has gotten better. It feels as unpredictable as ever. Every team is out to get everyone, and no team seems untouchable. It feels as vintage as ever.",
-      "score": 81.99569047917922,
+      "source": "BBC Cricket",
+      "title": "Ex-England batter Trott appointed Bangladesh coach",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwx2e8lkk5v2o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 08:15:45 GMT",
+      "summary": "Bangladesh name former England batter Jonathan Trott, who left his role with England Lions after three months, as their head coach.",
+      "score": 80.11529592206081,
       "sources": [
-        "The Daily Star"
+        "BBC"
       ],
       "sources_count": 1,
-      "text": "Anyone can beat anyone is back: Why the Premier League is not broken The Premier League has gotten better. It feels as unpredictable as ever. Every team is out to get everyone, and no team seems untouchable. It feels as vintage as ever. So, can we finally put to rest the cries about the Premier League turning boring, losing its quality, or simply not being a very good watch these days? Hold on there, though. Before waving those complaints away, one must address why England’s top flight has been put in the dock and grilled so hard all of a sudden. On paper, the critics think they have an open-and-shut case. Defending champions Arsenal sit six points clear at the summit despite winning just one of their last five league games. Mikel Arteta’s side actually have just one point more than they managed at this stage last season, yet their cushion has grown by four points, with Manchester City trailing in second. Arsenal’s goal difference of +13 is the lowest by a league leader after 15 games since Leicester City in 2016, and only three leaders in Premier League history have posted a lower figure at this point. Look below them and the traditional heavyweights appear to be tripping over their own shoelaces. Second-placed Manchester City -- already carrying the cloud of appealing their guilty verdict on financial charges -- have 28 points, the joint-fewest for a side in second at this point in the competition’s history. Neither Liverpool nor Chelsea have strung together more than two straight wins all campaign; in fact, only six teams in the entire division have managed that feat. Tottenham were just beaten by newly-promoted Hull City on Monday night. And as for Manchester United, the less said the better, as they languish in 19th. No wonder the cynics have been sharpening their knives, as all of this, they say, screams decline. However, read those complaints again, and a glaring flaw jumps off the page. Since Pep Guardiola's arrival at Manchester City in 2016-17, we spent a decade watching one or two juggernauts dominate the rest of the division, stringing together ruthless winning runs, handing out thrashings, and routinely mounting 95-point campaigns. Chelsea did win the title in Guardiola's first season in charge, though that proved something of an exception. In the seasons that followed, the title conversation was largely dominated by Guardiola's City and Jurgen Klopp's Liverpool, with Mikel Arteta's Arsenal forcing their way into the mix in more recent years. In six of those 10 seasons, including 2016-17, the eventual champions finished with 90 or more points. It was impressive, almost mechanical, but it also bred a sense of entitlement; any season that failed to produce a ruthless procession in a two-horse title race was often dismissed as a drop in standards, and any weekend the Big Six dropped points was largely blamed on their own incompetence rather than the quality of the opposition. Strip away that traditional Big Six lens, and the very numbers being used to indict this season actually prove the opposite. After 15 matches, just eight points separate second place from 12th. That is the second-tightest gap in Premier League history at this stage – beaten only by 2000-01 and 1998-99. And as for that modest +13 goal difference Arsenal have right now, the last time a leader sat on a number like that, Leicester City were writing arguably the greatest underdog story the sport has ever seen. The truth is not that the top clubs suddenly dropped off a cliff, but quite simply, the rest of the league has caught up. \"The Premier League, in two years, has completely changed,\" Manchester City boss Enzo Maresca admitted. \"Teams are playing man-to-man all over the pitch. There is no one to pass to, apart from the goalkeeper.\" Declan Rice went even further. \"For me, it’s the hardest the Premier League has been,\" the Arsenal midfielder said. \"Every team now is pretty much man-to-man, every team is physical, every team is strong, every team ha"
+      "text": "Ex-England batter Trott appointed Bangladesh coach - Published Bangladesh have appointed former England batter Jonathan Trott as their head coach following the departure of Phil Simmons. Trott left his role with England Lions at the start of December after just three months in charge and will officially begin his new position in early January. The 45-year-old's first assignment will be Bangladesh's two home Tests against England in February. He coached Afghanistan for four years, during which time he led them to the semi-finals of the 2024 T20 World Cup. \"[We] reached an agreement that will see him lead the national team until the ICC T20 World Cup in Australia and New Zealand in October-November 2028,\" the Bangladesh Cricket Board said. Simmons stepped down despite having almost a year remaining on a three-year deal after Bangladesh lost in all three formats during their recent tour of South Africa. Trott, who made 52 Test appearances for England, has also been a batting coach for Glamorgan. The England Lions won every game of their West Indies tour in November under Trott - picking up eight victories in white-ball cricket, five 50-over wins and three in T20. Related topics - Published28 August"
     }
   ]
 }
