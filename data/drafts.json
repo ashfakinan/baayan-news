@@ -1,24 +1,7 @@
 {
-  "generated_at": "2026-12-15T14:05:25.940773+00:00",
+  "generated_at": "2026-12-16T09:09:58.406628+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "3a38e772f5",
-      "category": "Tech",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/technology/news/google-and-mozilla-move-away-key-encryption-standard-4353211",
-      "title_en": "Google and Mozilla to move away from a key encryption standard",
-      "status": "আপডেট চলছে",
-      "sources_count": 1,
-      "provider": "gemini",
-      "score": 8,
-      "created_at": "2026-12-05T09:05:39.599388+00:00",
-      "headline": "P-256 থেকে সরে আসছে Google ও Mozilla; ১৫ মার্চ থেকে Chrome-এ সতর্কবার্তা",
-      "card_text": "গত মাসে ইস্যু হওয়া অর্ধেকের বেশি সাইট সার্টিফিকেটে P-256 ছিল। ১৫ মার্চের পর এমন সাইটে ঢুকলে Chrome-এ পুরো স্ক্রিনজুড়ে সতর্কবার্তা দেখা যাবে।",
-      "what": "Reuters-এর প্রতিবেদন অনুযায়ী, NSA-র সতর্কবার্তার পর P-256 সার্টিফিকেট থেকে সরে আসছে Google ও Mozilla। ১৫ মার্চের পর P-256 ব্যবহার করা সাইটে Chrome পুরো পেজের সতর্কবার্তা দেখাবে, তবে Mozilla এখনো সময়সীমা জানায়নি।",
-      "why": "অর্ধেকের বেশি ওয়েব সার্টিফিকেট ও ৬০টির বেশি প্রদানকারী প্রতিষ্ঠান P-256 ব্যবহার করে। তাই ১৫ মার্চের পর সাধারণ ব্যবহারকারীরা অনেক সাইটেই Chrome-এ সতর্কবার্তা দেখতে পারেন। তবে গবেষক Nadim Kobeissi বলেছেন, বাস্তবে P-256 ভাঙার কোনো লক্ষণ এখনো দেখা যায়নি।",
-      "action": "নিজের কোনো ওয়েবসাইট থাকলে সেটি P-256 ডিজিটাল সার্টিফিকেট ব্যবহার করছে কি না, ১৫ মার্চের আগেই যাচাই করে নিন।"
-    },
     {
       "id": "77f75956c0",
       "category": "Sports",
@@ -1020,6 +1003,23 @@
       "card_text": "iPhone-এর ২০ বছর পূর্তিতে এই বড় তালিকার পরিকল্পনা করা হচ্ছে। সব ডিভাইসের কেন্দ্রে থাকবে Siri ও উন্নত AI সেবা, তবে নাম ও সময় এখনো চূড়ান্ত নয়।",
       "what": "Bloomberg-এর প্রতিবেদন অনুযায়ী, ২০২৭ সালের শুরুতে কম দামের iPhone 18 ও 18e এবং পরে iPhone Air 2 আসতে পারে। বছরের শেষ দিকে iPhone 20 Pro, iPhone 20 Pro Max ও iPhone Duo 2 ছাড়াও প্রথম স্মার্ট চশমা আনার পরিকল্পনা আছে। সাথে M7 chip, ক্যামেরাযুক্ত AirPods ও রোবটিক HomeView থাকতে পারে।",
       "why": "এই পরিকল্পনার কেন্দ্রে রয়েছে Siri ও Apple Intelligence-এর মানোন্নয়ন, যার জন্য Apple নতুন সার্ভার চালুর পরিকল্পনা করছে। পাশাপাশি একই বছরে আগের যেকোনো সময়ের চেয়ে বেশি iPhone আনার লক্ষ্য নিয়েছে প্রতিষ্ঠানটি। তবে স্মার্ট চশমা আসা নির্ভর করবে গোপনীয়তা-সংক্রান্ত উদ্বেগ সমাধানের ওপর।",
+      "action": ""
+    },
+    {
+      "id": "bdbf3bef21",
+      "category": "AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "title_en": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "status": "নিশ্চিত",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 7,
+      "created_at": "2026-12-16T09:07:06.231621+00:00",
+      "headline": "WhatsApp থেকে অন্য AI সরিয়ে ভারতে Muse agent আনল Meta, প্রাথমিক ব্যবহার free",
+      "card_text": "শুরুতে iOS ও WhatsApp-এ মিলবে এই agent, পরে আসবে Android-এ। Gmail, Drive, GitHub ও Spotify যুক্ত করে শিডিউল, ইমেইল ও কেনাকাটার কাজ করা যাবে।",
+      "what": "যুক্তরাষ্ট্রে চালুর তিন মাস পর ভারতে Muse agent আনল Meta। এর মূল সুবিধা free হলেও বাড়তি ব্যবহারের জন্য মাসে ₹1,599 ও ₹8,999-এর প্ল্যান রয়েছে। Instinct ও Twin-এর মতো প্রতিদ্বন্দ্বী AI agent-কে WhatsApp থেকে সরানোর পরই এটি চালু হলো।",
+      "why": "৫০০ মিলিয়নের বেশি WhatsApp ব্যবহারকারীর বাজারে free সুবিধায় দ্রুত গ্রাহক টানতে চাইছে Meta। তবে প্রতিদ্বন্দ্বী startup-গুলোকে WhatsApp থেকে বাদ দেওয়ায় ব্যবহারকারীদের মধ্যে উদ্বেগ তৈরি হয়েছে, কারণ আলাদা app ছাড়াই সেবা পাওয়ার পথ বন্ধ হয়েছে।",
       "action": ""
     }
   ]
