@@ -1,41 +1,7 @@
 {
-  "generated_at": "2026-12-17T09:06:59.848658+00:00",
+  "generated_at": "2026-12-17T12:09:59.288348+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "dfaf717206",
-      "category": "Business",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/business/news/shopup-generated-46-million-export-earnings-bangladesh-10-months-4353411",
-      "title_en": "ShopUp generated $4.6 million in export earnings from Bangladesh in 10 months",
-      "status": "নিশ্চিত",
-      "sources_count": 1,
-      "provider": "groq",
-      "score": 7,
-      "created_at": "2026-12-05T14:03:45.270120+00:00",
-      "headline": "ShopUp ১০ মাসে $৪.৬ মিলিয়ন রপ্তানি আয় করেছে",
-      "card_text": "স্থানীয় সরবরাহকারীরা গালফ ও মধ্যপ্রাচ্যের বাজারে পণ্য রপ্তানি করে আয় বাড়াতে পারেন।",
-      "what": "ShopUp জানুয়ারি থেকে অক্টোবর ২০২৬ পর্যন্ত $৪.৬ মিলিয়ন রপ্তানি আয় করেছে, যার মধ্যে ৪৬৫ টন সুগন্ধি চাল $৮০০,৯০০ মূল্যে রপ্তানী করা হয়েছে। কোম্পানি শিপিং ব্যাঘাতের মাঝেও সরকারী রপ্তানি বরাদ্দ পূরণ করেছে।",
-      "why": "এটি দেখায় যে বাংলাদেশি কৃষি পণ্য গালফ বাজারে চাহিদা পাচ্ছে এবং B2B প্ল্যাটফর্মের মাধ্যমে সরবরাহকারীদের নতুন আয়ের পথ খুলে দিচ্ছে। তরুণ উদ্যোক্তা ও কর্মসংস্থান সন্ধানকারীরা এ ধরনের প্ল্যাটফর্মে যোগ দিয়ে রপ্তানি ব্যবসা শুরু করতে পারেন।",
-      "action": "ShopUp-র সাপ্লায়ার পোর্টালে রেজিস্টার করে আপনার পণ্য গালফ ও মধ্যপ্রাচ্যের ক্রেতাদের কাছে তুলে ধরুন।"
-    },
-    {
-      "id": "b1f9ac2ebc",
-      "category": "Tech",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/technology/news/bangladeshi-astrophotographers-image-made-nasas-picture-the-day-4353836",
-      "title_en": "Bangladeshi astrophotographer's image made NASA's Picture of the Day",
-      "status": "নিশ্চিত",
-      "sources_count": 1,
-      "provider": "gemini",
-      "score": 8,
-      "created_at": "2026-12-06T06:04:57.903335+00:00",
-      "headline": "NASA-র Picture of the Day-তে স্থান পেল বাংলাদেশি Zubuyer Kaolin-এর ছবি",
-      "card_text": "টেলিস্কোপ ছাড়াই ১৩৫ mm ক্যামেরা লেন্সে পূর্ণিমার চাঁদ ও Pleiades তারাপুঞ্জের ছবিটি তোলা। তাঁর মতে, বাংলাদেশ থেকে এটিই প্রথম এমন স্বীকৃতি হতে পারে।",
-      "what": "৩০ নভেম্বর NASA-র Astronomy Picture of the Day-তে প্রকাশিত হয়েছে বাংলাদেশি আলোকচিত্রী Zubuyer Kaolin-এর 'Supermoon Before Star Cluster' ছবিটি। সাত বছর ধরে রাতের আকাশের ছবি তোলা Zubuyer টেলিস্কোপ ছাড়াই ১৩৫ mm ক্যামেরা লেন্সে দুই সেট ছবি মিলিয়ে এটি তৈরি করেছেন।",
-      "why": "Zubuyer-এর মতে, বাংলাদেশ থেকে এটিই প্রথম এমন স্বীকৃতি হতে পারে। বিশ্বজুড়ে পরিচিত APOD প্ল্যাটফর্মে Hubble ও James Webb টেলিস্কোপের ছবির পাশে তাঁর কাজ জায়গা পেয়েছে। টেলিস্কোপ ছাড়া শুধু ক্যামেরা লেন্স দিয়েও যে এমন astrophotography করা সম্ভব, তা এই ছবিতে উঠে এসেছে।",
-      "action": ""
-    },
     {
       "id": "6ffa089409",
       "category": "Tech",
@@ -1020,6 +986,40 @@
       "card_text": "চীনে আরও chip রপ্তানির ইঙ্গিত দিয়েছেন Donald Trump। এছাড়া বৈঠকে AI-এর ঝুঁকি ও ১০ জানুয়ারি শেষ হতে যাওয়া বাণিজ্যবিরতি নিয়ে আলোচনা হয়েছে।",
       "what": "ফ্লোরিডার মায়ামিতে বৈঠকে সেমিকন্ডাক্টর খাতে পারস্পরিক সহযোগিতায় সম্মত হয়েছে যুক্তরাষ্ট্র ও চীন। চীনা প্রেসিডেন্ট Xi Jinping-এর সাথে বৈঠকে মার্কিন প্রেসিডেন্ট Donald Trump চীনে আরও chip রপ্তানির ইচ্ছা প্রকাশ করেন। এছাড়া সাইবার হামলার মতো AI ঝুঁকি নিয়েও আলোচনা হয়।",
       "why": "১০ জানুয়ারি দুই দেশের মধ্যকার বাণিজ্যবিরতির মেয়াদ শেষ হওয়ার কথা, যা বাড়ানোর ইঙ্গিত দিয়েছেন Trump। এর আগে পাল্টাপাল্টি লড়াইয়ে দুই দেশের বিভিন্ন পণ্যে শুল্ক ১০০% ছাড়িয়েছিল।",
+      "action": ""
+    },
+    {
+      "id": "5d5f694a88",
+      "category": "AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "title_en": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "status": "নিশ্চিত",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 7,
+      "created_at": "2026-12-17T12:07:02.816269+00:00",
+      "headline": "নিরাপত্তা মানদণ্ড শিথিল করেছিল OpenAI ও Anthropic: সাবেক গবেষকদের অভিযোগ",
+      "card_text": "চার অঙ্গরাজ্যের মামলায় আদালতে জমা দেওয়া হলফনামায় বলা হয়েছে, বাণিজ্যিক চাপে AI মডেল ছাড়ার আগে নিরাপত্তা মানদণ্ড শিথিল ও ত্রুটি আড়াল করা হয়েছিল।",
+      "what": "যুক্তরাষ্ট্রের চার অঙ্গরাজ্যের মামলায় OpenAI ও Anthropic-এর সাবেক গবেষকেরা বুধবার হলফনামা দিয়েছেন। অভিযোগ অনুযায়ী, ২০২৫ সালের মে মাসে Claude Opus 4 ছাড়ার ৮ দিন আগে Anthropic নিরাপত্তা নীতিমালা শিথিল করে। OpenAI-তে লঞ্চ দল নিজেরাই নিরাপত্তা অনুমোদন দিত।",
+      "why": "অভিযোগগুলো সত্য হলে বাণিজ্যিক চাপে কোম্পানিগুলোর নিজস্ব নিরাপত্তা মানদণ্ড নিয়ে প্রশ্ন ওঠে। স্বাধীন যাচাই ছাড়া শক্তিশালী AI উন্নয়ন বন্ধ রাখতে এই মামলা হয়েছে। OpenAI কোনো মন্তব্য করেনি, আর Anthropic মামলাটির বিরোধিতা করেছে।",
+      "action": ""
+    },
+    {
+      "id": "c98b55e0e4",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/technology/news/281-oracle-flaws-put-bangladeshi-organisations-risk-cirt-warns-4363271",
+      "title_en": "281 Oracle flaws put Bangladeshi organisations at risk, CIRT warns",
+      "status": "নিশ্চিত",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 7,
+      "created_at": "2026-12-17T12:07:20.184818+00:00",
+      "headline": "Oracle-এর ২৮১ ত্রুটি নিয়ে বাংলাদেশের প্রতিষ্ঠানগুলোকে সতর্ক করল CIRT",
+      "card_text": "টেলিকম ও ব্যবসায়িক কাজে ব্যবহৃত Oracle সফটওয়্যারে ৩৬টি গুরুতর ত্রুটি মিলেছে। update না করলে তথ্য ফাঁস, অননুমোদিত প্রবেশ ও সেবাবিঘ্নের ঝুঁকি রয়েছে।",
+      "what": "১৬ ডিসেম্বর BGD e-GOV CIRT জানায়, Oracle ২১টি পণ্য পরিবারের ২৮১টি ত্রুটি সারাতে ৩০৫টি নিরাপত্তা update ছেড়েছে। এর মধ্যে ৩৬টি ত্রুটি গুরুতর, আর ১৭৩টি update পাসওয়ার্ড ছাড়াই দূর থেকে হামলাযোগ্য ত্রুটির। Oracle Communications ও Database Server-সহ নানা পণ্যে এসব ত্রুটি ছিল।",
+      "why": "এসব ত্রুটির সুযোগে হামলাকারীরা পাসওয়ার্ড ছাড়াই সিস্টেমের নিয়ন্ত্রণ নিতে, তথ্য ফাঁস করতে বা সেবা বিঘ্নিত করতে পারে। Oracle জানিয়েছে, আগেও সময়মতো update না করায় গ্রাহকেরা হামলার শিকার হয়েছেন। এছাড়া পুরোনো সংস্করণের পণ্যগুলো এই update পাবে না।",
       "action": ""
     }
   ]
