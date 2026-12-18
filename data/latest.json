@@ -1,7 +1,22 @@
 {
-  "collected_at": "2026-12-18T12:01:50.448685+00:00",
+  "collected_at": "2026-12-18T14:02:48.386478+00:00",
   "count": 9,
   "items": [
+    {
+      "id": "2d01740fb7",
+      "category": "AI",
+      "source": "The Verge",
+      "title": "Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "published": "2026-12-18T08:00:03-05:00",
+      "summary": "Anthropic says its Claude AI agents have generated \"tens of thousands\" of potential discoveries in biology. Now, the company needs human scientists to help test Claude's \"conjectures\" out in the real world, and is offering up to $100 million in grants to encourage them to do so. In a blog post published Thursday, the AI […]",
+      "score": 43.47825858910878,
+      "sources": [
+        "The Verge"
+      ],
+      "sources_count": 1,
+      "text": "Anthropic says its Claude AI agents have generated “tens of thousands” of potential discoveries in biology. Now, the company needs human scientists to help test Claude’s “conjectures” out in the real world, and is offering up to $100 million in grants to encourage them to do so. Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’ Anthropic’s program is offering up to $100 million for scientists to pursue Claude’s ‘conjectures.’ Anthropic’s program is offering up to $100 million for scientists to pursue Claude’s ‘conjectures.’ In a blog post published Thursday, the AI company said its in-house scientists used teams of “thousands of Claude agents” to analyze publicly available genomics data and suggest new hypotheses. The agents were usually only given “high-level guidance” to search for “anything that looks novel, unusual, or unprecedented that would, if true, change our understanding of biology or provide us with a lead for a new tool,” it said, adding that the agents organized themselves. The potential discoveries, some of which have been published in an open catalog called Claude Conjectures, “spans the tree of life,” Anthropic said, with ideas concerning animals, plants, viruses, fungi, archaea, and bacteria, as well as broader topics like the origins of complex cells and the chemistry of DNA. The conjectures include a potentially new group of shark smell receptors, unique aspects of hummingbird immune systems, unusual hippo antibodies, and a host of possibly gene-editing enzymes. Lab work will be needed to confirm Claude’s ideas and Anthropic said that it has already begun testing some of them itself (the company opened its own biolab earlier this year). It says it already has preliminary evidence to support four conjectures, including a DNA-cutting enzyme in corals and what it claims could be “the first described ‘self-splicing’ proteins in animals.” Anthropic said use of the term “conjecture” is a deliberate choice, referring to “statements that are supported by strong evidence, but that haven’t been confirmed by experiment.” Each conjecture has been reviewed and refined by its own scientists, the company added, meaning they are “more developed” than hypotheses. Nevertheless, the company acknowledges that some of the conjectures will “undoubtedly prove false,” while others “may already be known to scientists.” Scientists wanting to explore a conjecture can apply for a grant on the catalog website, Anthropic said, though only one will be awarded per conjecture. Awards will take the form of cash — up to $120,000 — and $100,000 in Claude credits through the company’s AI for Science program. The approach stands in stark contrast to how Anthropic and other AI labs have engaged with other scientific disciplines. For months, OpenAI and Anthropic have plundered open problems in mathematics and aligned disciplines to demonstrate the impressive abilities of their models. The results, which have included solutions to some of the most formidable mathematical problems (like the Riemann hypothesis), are undeniably impressive, but the sheer volume of breakthroughs, sloppy or withheld evidence, and poorly handled announcements, has left mathematicians scrambling to keep up. Anthropic’s acknowledgement that some of its results may already be known or incorrect is, in a way, a continuation of that approach, albeit with recognition that validating scientific hypotheses entails experimental costs and overheads that mathematics does not face to the same degree. But it will likely compound a growing unease among experts I’ve spoken to that their field is on the precipice of a similar deluge and that their discipline, much like mathematics this year, could find itself at the mercy of AI companies racing to prove the value of their latest models. More conjectures are likely on the way and the company has made little secret over its ambitions in the life sciences and related areas like drug discovery. Anthropic said ma"
+    },
     {
       "id": "fbd471c91c",
       "category": "AI",
@@ -10,7 +25,7 @@
       "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "published": "Thu, 17 Dec 2026 17:00:00 +0000",
       "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "score": 40.48542830556631,
+      "score": 39.477856580250794,
       "sources": [
         "TechCrunch"
       ],
@@ -25,7 +40,7 @@
       "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "published": "Thu, 17 Dec 2026 18:09:35 +0000",
       "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "score": 35.065290266374745,
+      "score": 34.057718885375394,
       "sources": [
         "TechCrunch"
       ],
@@ -33,19 +48,19 @@
       "text": "Lovable, the no-code AI builder, announced on Thursday that it now lets users to build and launch native iOS and Android apps, not just web applications. The new offering, which is being made available across all of Lovable’s subscription plans, will allow users to build software for app store distribution using the same prompt-based experience. The move into native app building follows the company’s April launch of its own mobile app for iOS and Android, which allowed users to vibe-code web apps using voice or text prompts. While making native app building simpler is a win for those with ideas but without programming or design skills, it could also lead to slower review times at the app stores due to a flood of new entrants. The expansion also brings Lovable into closer competition with other vibe-coding platforms like Replit, which added native mobile app building in January, as well as startups like Rork that focused on AI-powered mobile app development. Another rival, Anything, shut down its AI app builder earlier this month, after clashes with Apple’s App Store over its own native app. With Lovable’s new functionality, users will be able to turn their existing web apps into native applications, or create new native apps from scratch, the company says. To do so, it brings several functions into one app-building experience, including the prompt-based creation of an app and its backend, account setup, app testing, and app store submission steps. The latter can be a complicated process for newcomers, as it involves signing certificates, creating a store listing with screenshots and promotional text, entering information about the app’s privacy practices, creating a test account for reviewers, and wading through the app submission process, Lovable explains. The company says that builders will be able to test their apps on their own phones, and Lovable will flag store requirements as they work, allowing them to address issues as they go. If an app reviewer sends feedback, users can paste those notes into Lovable so it can fix whatever the reviewer flagged. The apps themselves are built with Expo and React Native, which use the phone’s native interface components, Lovable notes. Its team has already used the service to create several apps as side projects and published them to the app stores, including apps like Reforest: Plant Real Trees, Nota: Split Bills, Afterglow Flight, and Dots and Boxes: Pyramid. Lovable says that building a native mobile app uses regular credits, the same as when building on the web. However, from now through the end of the year, adding a first mobile app is free (up to 20 credits, once per account)."
     },
     {
-      "id": "51ece29d8d",
-      "category": "AI",
-      "source": "The Verge",
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "published": "2026-12-17T21:01:55-05:00",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
-      "score": 35.001380573246216,
+      "id": "4b47a791a8",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "title": "Bangladesh-raised founder’s US health AI venture secures $70 million",
+      "url": "https://www.thedailystar.net/news/technology/news/bangladesh-raised-founders-us-health-ai-venture-secures-70-million-4364006",
+      "published": "Fri, 18 Dec 26 18:13:12 +0600",
+      "summary": "San Francisco-based health technology company Ellipsis Health, led by Bangladesh-raised founder Mainul Mondal, has raised $70 million in a Series B funding round to expand its artificial intelligence-powered patient care services into specialist and chronic conditions, beginning with complex heart diseases.",
+      "score": 91.08765091141065,
       "sources": [
-        "The Verge"
+        "The Daily Star"
       ],
       "sources_count": 1,
-      "text": "To power Meta’s planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It’s an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. Meta’s massive AI data center is putting Congress’ new permitting law to the test State regulators approved plans to build seven more gas plants to power Meta’s data center. Some advocates say the proposal fails to meet requirements under the new bipartisan permitting law. State regulators approved plans to build seven more gas plants to power Meta’s data center. Some advocates say the proposal fails to meet requirements under the new bipartisan permitting law. The Louisiana Public Service Commission (LPSC) approved Entergy’s proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents’ utility bills. Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipartisan American Affordability and Jobs Act (BAAJA). The legislation changes the way utilities spread out the costs of new infrastructure among customers, carving out new rules for data centers to ensure that they’re on the hook to pay for energy projects built specifically to serve them. The Sierra Club says the LPSC’s approval of Entergy’s plan is “unlawful” under BAAJA. The Sierra Club says the LPSC’s approval of Entergy’s plan is “unlawful” under BAAJA. And the lone LPSC commissioner who voted against Entergy’s proposal agrees that it isn’t yet in line with mandates under the new law. “I do not think at this moment, the evidence supports that the Commission is complying with BAAJA,” LPSC Commissioner Davante Lewis tells The Verge. “This was probably the center of the debate … is whether or not this proposal as proposed actually does comply with BAAJA.” Lewis says he believes this is the first time a state regulatory body has approved a large data center application since BAAJA came into effect, making it the first test of whether a commission correctly interpreted the new rules. As such, he expects the decision to face legal challenges moving forward. Prior to the vote, the Sierra Club filed a legal motion asking the LPSC “to start over on Entergy’s proposal” because “federal law now says we must ensure that no portion of the costs to serve Meta are passed on to customers.” Other commissioners, however, found that the terms of Entergy and Meta’s agreement — in which Meta has agreed to cover infrastructure costs over 20 years — comply with BAAJA. Entergy says the agreement will lead to $4 billion in customer benefits over the two-decade contract, potentially lowering electric bills by an average of $100 per year. As part of the deal, Meta has also agreed to fund community benefits including $3 million annually for bill assistance to other customers. “Meta pays for the power and infrastructure our Richland Parish data center will use. Costs are not passed to Louisiana families or businesses - but cost savings are,” Meta spokesperson Francis Brennan said in an email to The Verge. Entergy didn’t immediately respond to a request for comment from The Verge. In a press release, Entergy Louisiana President and CEO Phillip May says, “Today’s action delivers meaningful, long-term benefits for our customers while strengthening the system that powers Louisiana’s homes and businesses.” Lewis is concerned about what happens after the 20-year contract. The new infrastructure won’t be completely paid off, and he worries that other customers could be left with the tab if Meta decides not to renew the contract. And one analysis by consumer and environmental advocacy groups opposing the plan found that if the project goes over budget by even 3.5 percent from Entergy’s cost projections, it could eliminate any projected cost savings. “The statute itself"
+      "text": "Bangladesh-raised founder’s US health AI venture secures $70 million San Francisco-based health technology company Ellipsis Health, led by Bangladesh-raised founder Mainul Mondal, has raised $70 million in a Series B funding round to expand its artificial intelligence-powered patient care services into specialist and chronic conditions, beginning with complex heart diseases. The round was co-led by CVS Health Ventures and Salesforce, with participation from Khosla Ventures, AME Cloud Ventures, Mitsui & Co., Nemours Children’s Health, E12 Ventures and Green Sands Equity, the company announced on December 17. The funding will support the expansion of Sage, Ellipsis Health’s AI care manager, which contacts patients by phone and text between clinical appointments to monitor medication use, conduct health assessments and coordinate follow-up care. The company also plans to develop AI agents to help clinicians identify at-risk patients and assess disease risks. Sage uses an AI system called Empathy Engine to analyse patients’ voices for signs of emotional distress and adjust its interactions accordingly. Cases requiring medical attention are referred to clinical professionals. The system was trained on more than three million clinical conversations, according to Ellipsis. Ellipsis previously raised $45 million in June 2025 and $26 million in a Series A round in 2021. It acquired New York-based care coordination company Kouper Health in November, gaining access to hospital electronic health records and tools for appointment scheduling and patient referrals. Mondal grew up in Bangladesh, where he helped his sister monitor their mother's health while their father was at work, according to the company. Ellipsis currently operates in the US and has not announced plans to expand into Bangladesh."
     },
     {
       "id": "cd88f0bf82",
@@ -55,27 +70,12 @@
       "url": "https://www.thedailystar.net/news/technology/news/google-launches-titanium-its-first-dedicated-cyber-model-only-vetted-defenders-4363376",
       "published": "Thu, 17 Dec 26 19:26:21 +0600",
       "summary": "Google has released Gemini Titanium, its first artificial intelligence (AI) model built specifically for cybersecurity work, and is keeping it on a short leash.",
-      "score": 81.70494015183714,
+      "score": 79.69723327285713,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1,
       "text": "Google launches Titanium, its first dedicated cyber model, but only for vetted defenders Google has released Gemini Titanium, its first artificial intelligence (AI) model built specifically for cybersecurity work, and is keeping it on a short leash. Announced on December 16 by Google DeepMind, Titanium is available only to approved partners through Fairwind Beacon, a new and more tightly governed tier of the company’s Fairwind Program for cyber defenders. Google says Beacon is reserved for critical infrastructure operators, allied governments, and authorised red-team and security research providers, all of whom face extra vetting before they get access. The model is trained for seven kinds of security work: vulnerability discovery, exploitation, penetration testing, patching, malware reverse engineering, support for security operations teams, and red-teaming of AI systems. The last three had never before been trained into a Gemini model. More than 100 zero-days in 48 hours Google’s headline claim rests on a short pre-launch trial. The company gave five outside cyber researchers or research groups 48 hours with Titanium, and between them they reported more than 100 zero-day vulnerabilities, flaws unknown to the vendors responsible, in what Google called “critical systems”. Google did not name the five or the affected systems, and says all the findings are going through responsible disclosure. Inside Google, the model was put to work through CodeMender, the company’s automated patching agent, where it found 140 previously unknown vulnerabilities in Chrome. Security firm Wiz, which spent three months training and testing the model with DeepMind, says Titanium broke into a hardened cloud software target in 15 minutes by chaining a critical flaw into a full bypass. Earlier AI agents had spent more than 370 combined hours on the same target without a critical finding. “Gemini Titanium is by far the strongest cyber security model I’ve ever had the pleasure of using,” said Justin Gardner, a security researcher quoted in Google’s announcement. Dan Lorenc, chief executive of software supply-chain security firm Chainguard, said the model had left his company with “a lot more bugs to fix” in code it had already scanned. Benchmarks against OpenAI and Anthropic Google is pitching Titanium as stronger than rival cyber models from OpenAI and Anthropic. On ExploitBench PLUS, which tests whether a model can turn a bug in Chrome into working code execution, Google put Titanium at 63.5 per cent, against 40.4 per cent for OpenAI’s GPT-6.2 Astra and 36.5 per cent for Anthropic’s Claude Mythos 5.2. Google’s own general-purpose Gemini 4 Neon managed 7.7 per cent. The gap was far narrower on patching. On CWE-Bench v2, Titanium scored about 77 per cent, against 75 per cent for Anthropic’s Claude Fable 5.2 and 72.3 per cent for OpenAI’s GPT-6.3 Astra. Google also reported 92.2 per cent on SEC-bench Pro, a vulnerability-discovery test, and 99.2 per cent on SRE-Bench, which measures malware reverse engineering. The figures are Google’s own. The company says ExploitBench’s authors independently validated Titanium’s score on that test, but most of the other results have not been checked by outside parties. Google’s main comparison table also leaves out OpenAI’s dedicated cyber model, GPT-6 Cyber. Guardrails loosened for vetted users Titanium costs $6 per million input tokens and $30 per million output tokens, double the price of Gemini 4 Neon. The first Beacon partners include Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake, and Zscaler. Google says more partners, government agencies, and critical infrastructure providers will get API access as the roll-out widens, and that Titanium will arrive in CodeMender in the coming weeks. There are no current plans to release it as a mainstream Gemini model. Within Beacon, the controls Google normally applies against cyber misuse can be configured for authorised "
-    },
-    {
-      "id": "feeb7f3ebc",
-      "category": "Tech",
-      "source": "The Daily Star",
-      "title": "Theranos founder Elizabeth Holmes moves to vacate fraud convictions",
-      "url": "https://www.thedailystar.net/news/technology/news/theranos-founder-elizabeth-holmes-moves-vacate-fraud-convictions-4363861",
-      "published": "Fri, 18 Dec 26 10:13:39 +0600",
-      "summary": "Former Theranos CEO Elizabeth Holmes filed a motion Thursday to vacate her sentence after being convicted of four counts of defrauding investors who backed her company's supposedly revolutionary blood-testing technology.",
-      "score": 76.09910751498407,
-      "sources": [
-        "The Daily Star"
-      ],
-      "sources_count": 1,
-      "text": "Theranos founder Elizabeth Holmes moves to vacate fraud convictions Former Theranos CEO Elizabeth Holmes filed a motion Thursday to vacate her sentence after being convicted of four counts of defrauding investors who backed her company's supposedly revolutionary blood-testing technology. The disgraced Silicon Valley entrepreneur was recently the subject of the hit documentary \"You Can See Everything,\" a three-hour-long film that has offered an intimate look at her life after she was convicted in federal court. Thursday's filing with the US District Court for the Northern District of California alleges a \"recent discovery of critical data that was central to Holmes's defense but that the Government falsely and repeatedly characterized to this Court and to Holmes as unavailable, lost or even destroyed by Theranos.\" The filing claims a third-party cloud-based file-sharing platform has preserved \"17.9 terabytes of data containing more than 13 million files\" that were allegedly \"suppressed\" by federal prosecutors on the case. Holmes maintained her innocence in a statement posted to her X account Thursday, saying \"I refused to plea to crimes I did not commit.\" \"Prosecutors told the jury my statements to investors were fraudulent because, they said, the technology never worked. And they told the Court our data was lost or destroyed,\" the post said. \"I believe to this day our inventions worked and that Theranos preserved its data.\" At the end of her social media statement, Holmes said: \"Now you can see everything,\" a reference to the title of the documentary about her. The film has wowed audiences and outperformed typical documentaries at the box office by providing a deep dive into Holmes's life and marriage. Thursday's filing said federal prosecutors made false representations of data they suppressed. \"The Government offered testimony about seven failed tests -- even though, during the relevant period, Theranos had conducted eight million tests,\" the filing alleged."
     },
     {
       "id": "221297fad6",
@@ -85,7 +85,7 @@
       "url": "https://www.thedailystar.net/news/technology/news/apple-lets-vision-pro-wind-down-store-staff-call-it-dead-product-4363391",
       "published": "Thu, 17 Dec 26 19:42:22 +0600",
       "summary": "Apple is quietly letting its Vision Pro headset run down in its own shops, less than three years after it went on sale, with one retail employee telling Bloomberg that the device “honestly feels like a dead product”.",
-      "score": 70.838412609001,
+      "score": 68.83070581979221,
       "sources": [
         "The Daily Star"
       ],
@@ -100,7 +100,7 @@
       "url": "https://www.thedailystar.net/business/organisation-news/news/brac-bank-prothom-alo-launch-women-entrepreneur-awards-4363591",
       "published": "Fri, 18 Dec 26 00:00:00 +0600",
       "summary": "BRAC Bank and Prothom Alo have launched an award programme to recognise women entrepreneurs for their contributions to business, innovation and the economy.",
-      "score": 83.98531099289656,
+      "score": 82.97759468979305,
       "sources": [
         "The Daily Star"
       ],
@@ -115,7 +115,7 @@
       "url": "https://www.thedailystar.net/business/economy/news/khalilur-rahman-made-chairman-al-arafah-islami-bank-4363576",
       "published": "Fri, 18 Dec 26 00:00:00 +0600",
       "summary": "Khalilur Rahman, chairman of KDS Group, has been elected chairman of Al-Arafah Islami Bank PLC.",
-      "score": 68.98531076818705,
+      "score": 67.9775943907102,
       "sources": [
         "The Daily Star"
       ],
@@ -123,19 +123,19 @@
       "text": "Khalilur Rahman made chairman of Al-Arafah Islami Bank Khalilur Rahman, chairman of KDS Group, has been elected chairman of Al-Arafah Islami Bank PLC. The election was held at the bank’s 473rd meeting of the board of directors in Dhaka on Tuesday, according to a press release. He is one of the founding entrepreneurs of Al-Arafah Islami Bank. A prominent industrialist and business figure, Khalilur is the president of the Chattogram Metropolitan Chamber of Commerce and Industry and the Bangladesh Inland Container Depots Association, and chairman of the Bangladesh CR Coil Manufacturers and Exporters Association. He is a shareholder of Pragati Insurance Limited and Pragati Life Insurance Limited. He is the founding chairman of Southern University Bangladesh. He is a life member of Bhatiary Golf and Country Club, Chattogram Club Limited, Chattogram Metropolitan Lions Club, Chattogram Institute Limited (Seniors’ Club), and Chattogram Maa-O-Shishu Hospital. Khalilur serves as the president of Khalilur Rahman Women’s College, Khalil Mir Degree College, Khalil Rahman Girls’ High School and Kartala Belkhain Mahabodhi High School."
     },
     {
-      "id": "3b46812a53",
+      "id": "821802bac8",
       "category": "Sports",
       "source": "The Daily Star",
-      "title": "Bashundhara Kings storm to top with 8-1 demolition of Brothers",
-      "url": "https://www.thedailystar.net/sports/football/news/bashundhara-kings-storm-top-8-1-demolition-brothers-4363991",
-      "published": "Fri, 18 Dec 26 17:06:59 +0600",
-      "summary": "Robson Robinho, Anjan Bista and Emeka Ogbugh bagged a brace apiece as Bashundhara Kings moved to the top of the Bangladesh Football League table with an 8-1 thrashing of Brothers Union in Manikganj on Friday.",
-      "score": 79.54336276061005,
+      "title": "Bangladesh clinch bronze medal at Asian Youth Archery",
+      "url": "https://www.thedailystar.net/sports/more-sports/news/bangladesh-clinch-bronze-medal-asian-youth-archery-4364036",
+      "published": "Fri, 18 Dec 26 19:16:30 +0600",
+      "summary": "The Bangladesh archery team secured its first bronze medal at the ongoing Asian Youth Archery Championship in Sharjah on Friday, beating Indian in the third-place deciding match by 4–2 set points in recurve men’s team event.",
+      "score": 81.61482530729639,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1,
-      "text": "Bashundhara Kings storm to top with 8-1 demolition of Brothers Robson Robinho, Anjan Bista and Emeka Ogbugh bagged a brace apiece as Bashundhara Kings moved to the top of the Bangladesh Football League table with an 8-1 thrashing of Brothers Union in Manikganj on Friday. The defending champions produced their most emphatic performance of the season, scoring six times without reply before substitute Nigerian striker Emeka Ogbugh added two late goals. Pakistani striker Syed Ali Reza pulled one back for Brothers in stoppage time, making it the highest-scoring match of the league. Mohammad Abdullah opened the scoring in the fifth minute, slashing home Taj Uddin's low cross from the right before Bista doubled the lead three minutes later, capitalising on a failed clearance by Brothers goalkeeper Mohammad Rajib. Brothers replaced Rajib with Emon in goal and the new goalkeeper blocked Sohel Rana's attempt in the 23rd minute, but Robson volleyed home the rebound to make it 3-0. Bista then struck his second in the 26th minute with a powerful left-footed effort from inside the box. Caique Jesus added a fifth in the 34th minute, heading home Bista's cross from the right to leave Brothers facing an uphill task. Robinho completed his brace four minutes after the restart, scoring from a free-kick in the 49th minute. The Brazilian's eighth league goal took him level with Fortis FC captain Pa Omar Babou at the top of the scoring chart. Emeka, introduced as a substitute, joined the scoring party with a powerful header in the 86th minute before completing his brace four minutes later, tapping in Taj Uddin's cross. Reza then scored Brothers' consolation goal on the stroke of the final whistle, his seventh of the campaign, as Kings wrapped up their biggest victory of the season. The victory took Kings to 22 points from eight matches, two clear of early pace-setters Bangladesh Police. Meanwhile, Fortis FC moved to third place with 16 points from seven matches following a 2-0 victory over PWD SC at the Bashundhara Kings Arena. Elsewhere, Rahmatganj MFS defeated Chattogram City FC 2-0, while Wanderers Club and Young Men's Fakirerpool Club playedout a 1-1 draw."
+      "text": "Bangladesh clinch bronze medal at Asian Youth Archery The Bangladesh archery team secured its first bronze medal at the ongoing Asian Youth Archery Championship in Sharjah on Friday, beating India by 4-2 set points in the third-place deciding match in recurve men’s team event. The bronze medal-winning Bangladesh team featured Abdur Rahman Alif, Sagor Islam, and Abdulla Al Mohammad Rafi. Earlier, Bangladesh advanced to the semifinals after defeating Saudi Arabia by 5-4 set points in a thrilling shoot-off. Despite losing to Chinese Taipei by 3-5 set points in the semifinals, the Bangladeshi archers made an impressive comeback in the bronze medal match. Bangladesh will compete for two more bronze medals on Saturday."
     }
   ]
 }
