@@ -1,24 +1,7 @@
 {
-  "generated_at": "2026-12-17T14:09:58.698560+00:00",
+  "generated_at": "2026-12-18T09:08:32.750615+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "54f2d0770b",
-      "category": "Tech",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/technology/news/new-font-makes-your-writing-invisible-ai-not-humans-4354031",
-      "title_en": "New font makes your writing invisible to AI, but not to humans",
-      "status": "নিশ্চিত",
-      "sources_count": 1,
-      "provider": "gemini",
-      "score": 9,
-      "created_at": "2026-12-06T12:03:56.622243+00:00",
-      "headline": "RMIT University আনল free টুল Sans AI, স্ক্র্যাপ করলে AI পাবে অর্থহীন কোড",
-      "card_text": "মানুষ স্বাভাবিক টেক্সটই দেখবে, কিন্তু বট কপি বা স্ক্র্যাপ করলে পাবে অর্থহীন কোড। কোনো account বা আপলোড ছাড়াই নিজের কম্পিউটারে এটি ব্যবহার করা যাবে।",
-      "what": "অস্ট্রেলিয়ার RMIT University-র দল Sans AI নামে একটি টুল এনেছে, যার ফন্ট প্রতিটি অক্ষরকে গোপন কোডে বদলে দেয়। মানুষ স্বাভাবিক লেখা দেখলেও কপি বা স্ক্র্যাপ করলে এলোমেলো কোড আসে। এর free Chrome extension নিজের কম্পিউটারেই চলে, account বা আপলোড লাগে না। সাথে একটি PDF কনভার্টারও আছে।",
-      "why": "যারা নিজেদের চিত্রনাট্য, পাণ্ডুলিপি বা ওয়েব পেজের লেখা গণহারে AI স্ক্র্যাপিং থেকে বাঁচাতে চান, তারা এটি ব্যবহার করতে পারবেন। তবে এটি স্ক্রিনশট আটকাতে পারে না এবং আগেই স্ক্র্যাপ হওয়া লেখা ফেরাতে পারে না। কপি, সার্চ ও অটো-ট্রান্সলেশনেও সমস্যা হতে পারে।",
-      "action": "ডকুমেন্ট বা পেজে Sans AI ব্যবহারের আগে কপি, সার্চ ও অটো-ট্রান্সলেশন টুলগুলো এতে ঠিকমতো কাজ করে কি না তা পরীক্ষা করে নিন।"
-    },
     {
       "id": "f4e2748f4b",
       "category": "Business",
@@ -1020,6 +1003,23 @@
       "card_text": "নতুন নির্দেশে অপ্রাপ্তবয়স্কদের রাতে app ব্যবহার বন্ধ ও infinite scroll সরাতে বলেছে EU। জরিমানার বিরুদ্ধে আদালতে যাবে TikTok।",
       "what": "বৃহস্পতিবার Digital Services Act-এর আওতায় TikTok-কে রেকর্ড €1.91 বিলিয়ন ($2.04 বিলিয়ন) জরিমানা করেছে EU। মে মাসের মধ্যে infinite scroll ও autoplay-এর মতো ফিচার বদলানোর পরিকল্পনা দিতে বলা হয়েছে। তা না হলে দৈনিক বিশ্বব্যাপী আয়ের ৫% পর্যন্ত বাড়তি জরিমানা হতে পারে।",
       "why": "EU-তে TikTok-এর ১৮৯ মিলিয়ন ব্যবহারকারী রয়েছে, যেখানে ১৫% অপ্রাপ্তবয়স্ক দিনে ৪ ঘণ্টার বেশি সময় কাটায়। এই নির্দেশ কার্যকর হলে গ্রীষ্মের মধ্যে সেখানে স্ক্রিন টাইম বিরতি ও রাতে ব্যবহার সীমিত করার মতো পরিবর্তন দেখা যাবে।",
+      "action": ""
+    },
+    {
+      "id": "1fd9096066",
+      "category": "AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "title_en": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "status": "নিশ্চিত",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 7,
+      "created_at": "2026-12-18T09:02:32.598639+00:00",
+      "headline": "Mira Murati-র Thinking Machines আনল real-time AI মডেল Inkling Interaction",
+      "card_text": "একই সঙ্গে কথা শোনা ও বলার সুবিধার এই মডেলের free web demo চালু হয়েছে যুক্তরাষ্ট্রে। দিনে ১৫ বার ৬ মিনিট করে ব্যবহার করা যাবে।",
+      "what": "Mira Murati-র startup Thinking Machines Lab উন্মোচন করেছে তাদের ৪১০ বিলিয়ন প্যারামিটারের real-time AI মডেল 'Inkling Interaction'। ভয়েস, ভিডিও ও স্ক্রিন-শেয়ারিং সুবিধার এই মডেল কথা শোনার পাশাপাশি একই সঙ্গে উত্তর দিতে পারে। বর্তমানে যুক্তরাষ্ট্রে এর free web demo চলছে।",
+      "why": "কোম্পানির দাবি অনুযায়ী, স্পিচ বেঞ্চমার্কে এটি Google-এর Gemini 4 Live-কে সামান্য ব্যবধানে পেছনে ফেলেছে। ডেভেলপারদের জন্য আপাতত waitlist রাখা হলেও আগামী কয়েক মাসে সবার জন্য মডেলটির অ্যাক্সেস উন্মুক্ত করার পরিকল্পনা রয়েছে।",
       "action": ""
     }
   ]
