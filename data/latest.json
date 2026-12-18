@@ -1,22 +1,7 @@
 {
-  "collected_at": "2026-12-18T09:01:57.523396+00:00",
+  "collected_at": "2026-12-18T12:01:50.448685+00:00",
   "count": 9,
   "items": [
-    {
-      "id": "1fd9096066",
-      "category": "AI",
-      "source": "TechCrunch",
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "published": "Fri, 18 Dec 2026 01:32:25 +0000",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
-      "score": 56.25566380252441,
-      "sources": [
-        "TechCrunch"
-      ],
-      "sources_count": 1,
-      "text": "Mira Murati wants to be known for doing what she says she’ll do. On that front, her company, Thinking Machines Lab (TML), just fulfilled a small promise made in spring by releasing a limited public preview of its real-time AI model. People in the U.S. can now play around with its free web demo. Called Inkling Interaction, the voice, video, and screen-sharing model listens and talks at the same time. It stays on continuously, decides based on the context whether to jump in or keep quiet, and can hand harder tasks to background agents while the conversation continues, according to the company. In video examples embedded in the company’s blog post, a tutor built by the online learning platform Brilliant politely interrupts and redirects a “student” (a Brilliant employee) as he walks through a math equation so that he’ll get to the right answer himself. Separately, a spoken idea is turned into a chart, a 3D model, and a web page at once. Murati is trying to move her company forward, but she keeps getting pulled back to the OpenAI turmoil of late 2023, when she briefly served as interim CEO. Next week, that moment reaches the big screen in “Artificial,” a film in which she is played by Bay Area native Monica Barbaro. It’s a portrayal she didn’t ask for, hasn’t seen, and generally finds “odd,” as she told Wired’s Steven Levy in an interview published this week. When Levy, who has seen the film, described her character to her as helping to build the case against Sam Altman, then switching sides as Altman’s return gathers force, she said she did not betray anyone during the episode. In fact, asked by Levy how Thinking Machines will itself earn trust, she answered, “By consistently doing what I say that I will do.” It’s difficult to tell how things are going at TML. Wired reports that the company is raising money at a valuation of about $40 billion, less than the $50 billion it was reportedly targeting earlier, though still a hefty figure for a company that’s not quite two years old. Numerous co-founders have left the startup this year, departures Murati described to Wired as “very painful.” Meanwhile, the new model isn’t widely available yet. People in the U.S. can try it in the web demo, but developers who want to build products on it have to join a waitlist. The company says it plans to open that access to everyone in the coming months. How well the model works is harder to judge. By the company’s own benchmarks, it narrowly beats Google’s Gemini 4 Live on a speech-to-speech index, 86.9 to 86.6, though it’s slower to start speaking, at about 0.55 seconds versus 0.41. The company acknowledges other limits, too. It says the model often waits until the user stops talking before it starts a task (like, say, looking something up), and in the web demo it can miss fast movement because it checks video only once per second. The demo lets each person try it for up to six minutes at a time, up to 15 times a day. In May, the company said to expect a limited preview within months and larger models by the end of the year. Thursday’s release is both, and the new model is bigger, at about 410 billion parameters, up from 276 billion in May."
-    },
     {
       "id": "fbd471c91c",
       "category": "AI",
@@ -25,7 +10,7 @@
       "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
       "published": "Thu, 17 Dec 2026 17:00:00 +0000",
       "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "score": 41.9855221134093,
+      "score": 40.48542830556631,
       "sources": [
         "TechCrunch"
       ],
@@ -40,12 +25,27 @@
       "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
       "published": "Thu, 17 Dec 2026 18:09:35 +0000",
       "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "score": 36.565384150842824,
+      "score": 35.065290266374745,
       "sources": [
         "TechCrunch"
       ],
       "sources_count": 1,
       "text": "Lovable, the no-code AI builder, announced on Thursday that it now lets users to build and launch native iOS and Android apps, not just web applications. The new offering, which is being made available across all of Lovable’s subscription plans, will allow users to build software for app store distribution using the same prompt-based experience. The move into native app building follows the company’s April launch of its own mobile app for iOS and Android, which allowed users to vibe-code web apps using voice or text prompts. While making native app building simpler is a win for those with ideas but without programming or design skills, it could also lead to slower review times at the app stores due to a flood of new entrants. The expansion also brings Lovable into closer competition with other vibe-coding platforms like Replit, which added native mobile app building in January, as well as startups like Rork that focused on AI-powered mobile app development. Another rival, Anything, shut down its AI app builder earlier this month, after clashes with Apple’s App Store over its own native app. With Lovable’s new functionality, users will be able to turn their existing web apps into native applications, or create new native apps from scratch, the company says. To do so, it brings several functions into one app-building experience, including the prompt-based creation of an app and its backend, account setup, app testing, and app store submission steps. The latter can be a complicated process for newcomers, as it involves signing certificates, creating a store listing with screenshots and promotional text, entering information about the app’s privacy practices, creating a test account for reviewers, and wading through the app submission process, Lovable explains. The company says that builders will be able to test their apps on their own phones, and Lovable will flag store requirements as they work, allowing them to address issues as they go. If an app reviewer sends feedback, users can paste those notes into Lovable so it can fix whatever the reviewer flagged. The apps themselves are built with Expo and React Native, which use the phone’s native interface components, Lovable notes. Its team has already used the service to create several apps as side projects and published them to the app stores, including apps like Reforest: Plant Real Trees, Nota: Split Bills, Afterglow Flight, and Dots and Boxes: Pyramid. Lovable says that building a native mobile app uses regular credits, the same as when building on the web. However, from now through the end of the year, adding a first mobile app is free (up to 20 credits, once per account)."
+    },
+    {
+      "id": "51ece29d8d",
+      "category": "AI",
+      "source": "The Verge",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "published": "2026-12-17T21:01:55-05:00",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+      "score": 35.001380573246216,
+      "sources": [
+        "The Verge"
+      ],
+      "sources_count": 1,
+      "text": "To power Meta’s planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It’s an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. Meta’s massive AI data center is putting Congress’ new permitting law to the test State regulators approved plans to build seven more gas plants to power Meta’s data center. Some advocates say the proposal fails to meet requirements under the new bipartisan permitting law. State regulators approved plans to build seven more gas plants to power Meta’s data center. Some advocates say the proposal fails to meet requirements under the new bipartisan permitting law. The Louisiana Public Service Commission (LPSC) approved Entergy’s proposal on Wednesday after heated debate over whether the companies are in compliance with rules Congress just passed to prevent data centers from raising residents’ utility bills. Donald Trump signed a sweeping permitting bill into law earlier this month, called the Bipartisan American Affordability and Jobs Act (BAAJA). The legislation changes the way utilities spread out the costs of new infrastructure among customers, carving out new rules for data centers to ensure that they’re on the hook to pay for energy projects built specifically to serve them. The Sierra Club says the LPSC’s approval of Entergy’s plan is “unlawful” under BAAJA. The Sierra Club says the LPSC’s approval of Entergy’s plan is “unlawful” under BAAJA. And the lone LPSC commissioner who voted against Entergy’s proposal agrees that it isn’t yet in line with mandates under the new law. “I do not think at this moment, the evidence supports that the Commission is complying with BAAJA,” LPSC Commissioner Davante Lewis tells The Verge. “This was probably the center of the debate … is whether or not this proposal as proposed actually does comply with BAAJA.” Lewis says he believes this is the first time a state regulatory body has approved a large data center application since BAAJA came into effect, making it the first test of whether a commission correctly interpreted the new rules. As such, he expects the decision to face legal challenges moving forward. Prior to the vote, the Sierra Club filed a legal motion asking the LPSC “to start over on Entergy’s proposal” because “federal law now says we must ensure that no portion of the costs to serve Meta are passed on to customers.” Other commissioners, however, found that the terms of Entergy and Meta’s agreement — in which Meta has agreed to cover infrastructure costs over 20 years — comply with BAAJA. Entergy says the agreement will lead to $4 billion in customer benefits over the two-decade contract, potentially lowering electric bills by an average of $100 per year. As part of the deal, Meta has also agreed to fund community benefits including $3 million annually for bill assistance to other customers. “Meta pays for the power and infrastructure our Richland Parish data center will use. Costs are not passed to Louisiana families or businesses - but cost savings are,” Meta spokesperson Francis Brennan said in an email to The Verge. Entergy didn’t immediately respond to a request for comment from The Verge. In a press release, Entergy Louisiana President and CEO Phillip May says, “Today’s action delivers meaningful, long-term benefits for our customers while strengthening the system that powers Louisiana’s homes and businesses.” Lewis is concerned about what happens after the 20-year contract. The new infrastructure won’t be completely paid off, and he worries that other customers could be left with the tab if Meta decides not to renew the contract. And one analysis by consumer and environmental advocacy groups opposing the plan found that if the project goes over budget by even 3.5 percent from Entergy’s cost projections, it could eliminate any projected cost savings. “The statute itself"
     },
     {
       "id": "cd88f0bf82",
@@ -55,7 +55,7 @@
       "url": "https://www.thedailystar.net/news/technology/news/google-launches-titanium-its-first-dedicated-cyber-model-only-vetted-defenders-4363376",
       "published": "Thu, 17 Dec 26 19:26:21 +0600",
       "summary": "Google has released Gemini Titanium, its first artificial intelligence (AI) model built specifically for cybersecurity work, and is keeping it on a short leash.",
-      "score": 83.2047919199533,
+      "score": 81.70494015183714,
       "sources": [
         "The Daily Star"
       ],
@@ -70,7 +70,7 @@
       "url": "https://www.thedailystar.net/news/technology/news/theranos-founder-elizabeth-holmes-moves-vacate-fraud-convictions-4363861",
       "published": "Fri, 18 Dec 26 10:13:39 +0600",
       "summary": "Former Theranos CEO Elizabeth Holmes filed a motion Thursday to vacate her sentence after being convicted of four counts of defrauding investors who backed her company's supposedly revolutionary blood-testing technology.",
-      "score": 77.5989593255851,
+      "score": 76.09910751498407,
       "sources": [
         "The Daily Star"
       ],
@@ -85,7 +85,7 @@
       "url": "https://www.thedailystar.net/news/technology/news/apple-lets-vision-pro-wind-down-store-staff-call-it-dead-product-4363391",
       "published": "Thu, 17 Dec 26 19:42:22 +0600",
       "summary": "Apple is quietly letting its Vision Pro headset run down in its own shops, less than three years after it went on sale, with one retail employee telling Bloomberg that the device “honestly feels like a dead product”.",
-      "score": 72.33826439185275,
+      "score": 70.838412609001,
       "sources": [
         "The Daily Star"
       ],
@@ -100,7 +100,7 @@
       "url": "https://www.thedailystar.net/business/organisation-news/news/brac-bank-prothom-alo-launch-women-entrepreneur-awards-4363591",
       "published": "Fri, 18 Dec 26 00:00:00 +0600",
       "summary": "BRAC Bank and Prothom Alo have launched an award programme to recognise women entrepreneurs for their contributions to business, innovation and the economy.",
-      "score": 85.48516390052106,
+      "score": 83.98531099289656,
       "sources": [
         "The Daily Star"
       ],
@@ -115,7 +115,7 @@
       "url": "https://www.thedailystar.net/business/economy/news/khalilur-rahman-made-chairman-al-arafah-islami-bank-4363576",
       "published": "Fri, 18 Dec 26 00:00:00 +0600",
       "summary": "Khalilur Rahman, chairman of KDS Group, has been elected chairman of Al-Arafah Islami Bank PLC.",
-      "score": 70.48516367667251,
+      "score": 68.98531076818705,
       "sources": [
         "The Daily Star"
       ],
@@ -123,19 +123,19 @@
       "text": "Khalilur Rahman made chairman of Al-Arafah Islami Bank Khalilur Rahman, chairman of KDS Group, has been elected chairman of Al-Arafah Islami Bank PLC. The election was held at the bank’s 473rd meeting of the board of directors in Dhaka on Tuesday, according to a press release. He is one of the founding entrepreneurs of Al-Arafah Islami Bank. A prominent industrialist and business figure, Khalilur is the president of the Chattogram Metropolitan Chamber of Commerce and Industry and the Bangladesh Inland Container Depots Association, and chairman of the Bangladesh CR Coil Manufacturers and Exporters Association. He is a shareholder of Pragati Insurance Limited and Pragati Life Insurance Limited. He is the founding chairman of Southern University Bangladesh. He is a life member of Bhatiary Golf and Country Club, Chattogram Club Limited, Chattogram Metropolitan Lions Club, Chattogram Institute Limited (Seniors’ Club), and Chattogram Maa-O-Shishu Hospital. Khalilur serves as the president of Khalilur Rahman Women’s College, Khalil Mir Degree College, Khalil Rahman Girls’ High School and Kartala Belkhain Mahabodhi High School."
     },
     {
-      "id": "0b266f16df",
+      "id": "3b46812a53",
       "category": "Sports",
       "source": "The Daily Star",
-      "title": "‘Small and fat’: Ronaldo faces scrutiny over alleged remarks to stadium steward",
-      "url": "https://www.thedailystar.net/sports/football/news/fat-and-small-ronaldo-faces-scrutiny-over-alleged-remarks-stadium-steward-4363926",
-      "published": "Fri, 18 Dec 26 13:24:26 +0600",
-      "summary": "Cristiano Ronaldo has come under scrutiny following allegations that he mocked a young stadium steward over his physical appearance ahead of Al Nassr's Saudi Pro League clash against Al Fayha on December 16, although alternative footage has since offered a different interpretation of the exchange.",
-      "score": 79.18834147774511,
+      "title": "Bashundhara Kings storm to top with 8-1 demolition of Brothers",
+      "url": "https://www.thedailystar.net/sports/football/news/bashundhara-kings-storm-top-8-1-demolition-brothers-4363991",
+      "published": "Fri, 18 Dec 26 17:06:59 +0600",
+      "summary": "Robson Robinho, Anjan Bista and Emeka Ogbugh bagged a brace apiece as Bashundhara Kings moved to the top of the Bangladesh Football League table with an 8-1 thrashing of Brothers Union in Manikganj on Friday.",
+      "score": 79.54336276061005,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1,
-      "text": "‘Small and fat’: Ronaldo faces scrutiny over alleged remarks to stadium steward Cristiano Ronaldo has come under scrutiny following allegations that he mocked a young stadium steward over his physical appearance ahead of Al Nassr's Saudi Pro League clash against Al Fayha on December 16, although alternative footage has since offered a different interpretation of the exchange. A widely circulated pre-match video appeared to show the Portuguese superstar shaking hands with the steward, identified in reports as Muhannad, before turning towards members of his entourage and making gestures while the phrase \"small and fat\" could be heard in the audio. The footage, which showed Ronaldo laughing during the exchange, drew criticism from viewers who interpreted the remarks as being directed at the young worker. The incident gained further attention after Muhannad shared a video statement, claiming that he felt bullied and harassed by the interaction. He also revealed that he was a Ronaldo fan and had not expected such treatment from a player he had admired. \"My name is Muhannad. I was harassed and bullied by Cristiano Ronaldo, who said I was short and pitiful. I'm actually one of his fans, and I didn't expect that kind of behaviour from him, especially as I work in event staffing to help my family,\" he said. However, the circumstances surrounding the exchange remain contested, with Saudi journalist Abdulaziz Al-Muraisel sharing additional footage from different angles and arguing that Ronaldo was actually joking with a member of the Al-Nassr entourage, identified in reports as Hassan Salouka, about his resemblance to the steward. The alternative interpretation has added another dimension to the controversy, with questions remaining over the intended target of the remarks. Neither the exact audio nor the context of the exchange has been independently verified, while Ronaldo and Al Nassr had yet to issue any official response to the allegations. The controversy came on a night when Ronaldo once again made headlines for his performances on the pitch, scoring twice to help Al Nassr secure a 4-2 victory over Al Fayha. The brace took his career tally to 991 goals, leaving him just nine short of the landmark 1,000-goal mark. The victory also moved Al-Nassr provisionally to the top of the Saudi Pro League table with 40 points, although Al Hilal had games in hand. While Ronaldo's goalscoring exploits remained a major talking point, the pre-match exchange ensured that his conduct away from the pitch also came under the spotlight."
+      "text": "Bashundhara Kings storm to top with 8-1 demolition of Brothers Robson Robinho, Anjan Bista and Emeka Ogbugh bagged a brace apiece as Bashundhara Kings moved to the top of the Bangladesh Football League table with an 8-1 thrashing of Brothers Union in Manikganj on Friday. The defending champions produced their most emphatic performance of the season, scoring six times without reply before substitute Nigerian striker Emeka Ogbugh added two late goals. Pakistani striker Syed Ali Reza pulled one back for Brothers in stoppage time, making it the highest-scoring match of the league. Mohammad Abdullah opened the scoring in the fifth minute, slashing home Taj Uddin's low cross from the right before Bista doubled the lead three minutes later, capitalising on a failed clearance by Brothers goalkeeper Mohammad Rajib. Brothers replaced Rajib with Emon in goal and the new goalkeeper blocked Sohel Rana's attempt in the 23rd minute, but Robson volleyed home the rebound to make it 3-0. Bista then struck his second in the 26th minute with a powerful left-footed effort from inside the box. Caique Jesus added a fifth in the 34th minute, heading home Bista's cross from the right to leave Brothers facing an uphill task. Robinho completed his brace four minutes after the restart, scoring from a free-kick in the 49th minute. The Brazilian's eighth league goal took him level with Fortis FC captain Pa Omar Babou at the top of the scoring chart. Emeka, introduced as a substitute, joined the scoring party with a powerful header in the 86th minute before completing his brace four minutes later, tapping in Taj Uddin's cross. Reza then scored Brothers' consolation goal on the stroke of the final whistle, his seventh of the campaign, as Kings wrapped up their biggest victory of the season. The victory took Kings to 22 points from eight matches, two clear of early pace-setters Bangladesh Police. Meanwhile, Fortis FC moved to third place with 16 points from seven matches following a 2-0 victory over PWD SC at the Bashundhara Kings Arena. Elsewhere, Rahmatganj MFS defeated Chattogram City FC 2-0, while Wanderers Club and Young Men's Fakirerpool Club playedout a 1-1 draw."
     }
   ]
 }
