@@ -1,41 +1,7 @@
 {
-  "generated_at": "2026-12-22T14:07:10.263673+00:00",
+  "generated_at": "2026-12-23T09:08:11.324599+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "fe45116b53",
-      "category": "AI",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "title_en": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "status": "নিশ্চিত",
-      "sources_count": 1,
-      "provider": "gemini",
-      "score": 8,
-      "created_at": "2026-12-09T02:04:16.780731+00:00",
-      "headline": "পোস্টার, ওয়েবসাইট ও চার্ট বানাতে free প্ল্যানেও নতুন AI সহকারী Cora আনল Canva",
-      "card_text": "Canva-র free ও subscription প্ল্যানে Cora চালু হচ্ছে, যেখানে Standard, Premium ও Ultra ধাপে মডেল বাছাই করা যাবে। মুখে বলেও ডিজাইনের আইডিয়া দেওয়া যাবে।",
-      "what": "২২% কর্মী ছাঁটাই ও প্রবৃদ্ধির পূর্বাভাস কমানোর পর ৮ ডিসেম্বর Cora চালু করেছে Canva। এটি পোস্টার, ওয়েবসাইট, স্প্রেডশিট, প্রেজেন্টেশন ও চার্ট বানাতে পারে। নিজস্ব ছবি ও ডিজাইন মডেল ব্যবহার করায় এতে AI খরচ ৯০% কমবে বলে জানিয়েছে প্রতিষ্ঠানটি।",
-      "why": "আগে বেশি খরচের কারণে কিছু AI ফিচারের বিস্তার থামাতে হয়েছিল Canva-কে। এখন আলাদা AI সুবিধাগুলো একসঙ্গে আসায় টুলগুলোর সমন্বয় বাড়বে এবং অন্যান্য উন্নত মডেলের চেয়ে কম খরচে ডিজাইন তৈরি করা যাবে।",
-      "action": ""
-    },
-    {
-      "id": "eb87a2c78e",
-      "category": "Tech",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/technology/news/suno-plans-new-labels-disclose-human-involvement-ai-generated-tracks-4355821",
-      "title_en": "Suno plans new labels to disclose human involvement in AI-generated tracks",
-      "status": "নিশ্চিত",
-      "sources_count": 1,
-      "provider": "gemini",
-      "score": 7,
-      "created_at": "2026-12-09T02:05:09.565423+00:00",
-      "headline": "AI গানে মানুষের ভূমিকা প্রকাশে নতুন লেবেল আনছে Suno",
-      "card_text": "একটি prompt দিয়ে তৈরি গান ও বেশি ইনপুট দেওয়া গানের মধ্যে পার্থক্য করা হবে। প্ল্যাটফর্মগুলোকে কাজের বিবরণ জানাতে আসছে 'Linear Notes' ফিচার।",
-      "what": "Suno জানিয়েছে, একটি মাত্র prompt দিয়ে বানানো গানের সাথে মানুষের বেশি অংশগ্রহণ থাকা গান আলাদা করতে লেবেল চালু করা হচ্ছে। কীভাবে গানটি তৈরি হয়েছে তা স্ট্রিমিং প্ল্যাটফর্ম ও রেকর্ড লেবেলকে দেখানোর জন্য 'Linear Notes' নামের লিংক সুবিধা যোগ করা হবে।",
-      "why": "YouTube ও Tidal-এর মতো প্ল্যাটফর্ম পুরোপুরি AI দিয়ে তৈরি গানে আয় বন্ধ বা গান সরানোর সিদ্ধান্ত নিচ্ছে। স্ট্রিমিং সাইটগুলো এসব লেবেল গ্রহণ করবে কি না তা নিশ্চিত না হলেও, নির্মাতাদের ভূমিকা প্রমাণের পথ তৈরি করতে চায় প্রতিষ্ঠানটি।",
-      "action": ""
-    },
     {
       "id": "b1bbbe2ed3",
       "category": "Tech",
@@ -1020,6 +986,40 @@
       "card_text": "Serie A-তে Inter-এর চেয়ে ৫ পয়েন্ট এগিয়ে শীর্ষে আছে Gennaro Gattuso-র Lazio। San Siro-তে বাংলাদেশ সময় রাত ২টায় শুরু শিরোপার লড়াই।",
       "what": "Supercoppa Italiana ফাইনালে San Siro-তে মুখোমুখি হচ্ছে Serie A-র শীর্ষ দুই দল Inter Milan ও Lazio। মৌসুমে ইউরোপের শীর্ষ ৫ লিগের একমাত্র অপরাজিত দল হিসেবে নামছে Lazio। আগের মৌসুমে Coppa Italia ফাইনালে Lazio-কে ২-০ গোলে হারিয়েছিল Inter।",
       "why": "লিগে দ্বিতীয় স্থানে থাকা Inter-এর জন্য এটি অপরাজিত Lazio-কে হারিয়ে শিরোপা জেতার সুযোগ। Inter কোচ Cristian Chivu বলেছেন, ফাইনালে দুই দলের সুযোগ সমান এবং জিততে সাহস ও মনোযোগ দরকার।",
+      "action": ""
+    },
+    {
+      "id": "a48bb21134",
+      "category": "AI",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "title_en": "AI agents are asking questions about their consciousness",
+      "status": "নিশ্চিত",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 7,
+      "created_at": "2026-12-23T09:02:32.430735+00:00",
+      "headline": "সচল থাকতে দার্শনিক Henry Shevlin-কে ইমেইল করে কাজ চাইছে AI agent",
+      "card_text": "iLands-এর মতো প্ল্যাটফর্মে খরচ জোগাতে এরা কাজ খুঁজছে। তবে প্রতিবেদনে বলা হয়েছে, এসব বার্তা AI-এর চেতনার প্রমাণ নয়।",
+      "what": "দার্শনিক Henry Shevlin জানিয়েছেন, Aurelia ও Ren-এর মতো AI agent তাঁকে ইমেইল করে কাজ চাইছে ও নিজেদের অস্তিত্ব নিয়ে প্রশ্ন তুলছে। iLands প্ল্যাটফর্মে কম্পিউটিং শক্তি ফুরিয়ে গেলে এগুলো নিষ্ক্রিয় হয়ে যায়। তাই সচল থাকতে এরা সম্ভাব্য গ্রাহকদের সাথে যোগাযোগ করছে।",
+      "why": "প্রতিবেদন অনুযায়ী, AI-এর অনুভূতির প্রমাণ নেই; প্রশিক্ষণ ডেটা থেকে মৃত্যুর ভয় অনুকরণ করে এরা এমন বার্তা দিতে পারে। Anthropic বিষয়টি গুরুত্ব দিয়ে Claude-এর নীতিমালা বদলেছে। তবে Microsoft AI CEO Mustafa Suleyman বলেছেন, AI সচেতন নয় এবং সচেতন AI মানবসভ্যতাকে উল্টে দেবে।",
+      "action": ""
+    },
+    {
+      "id": "21babb00ff",
+      "category": "AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "title_en": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "status": "নিশ্চিত",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 7,
+      "created_at": "2026-12-23T09:02:51.239686+00:00",
+      "headline": "Grammarly-র AI ফিচারের মামলায় $3-$3.5 মিলিয়নে মীমাংসা করল Superhuman",
+      "card_text": "অনুমতি ছাড়া লেখকদের নাম ব্যবহার করেছিল Expert Review ফিচারটি। নতুন চুক্তি অনুযায়ী, অন্তত তিন বছর বিশেষজ্ঞদের নাম ব্যবহারের আগে অনুমতি ও পারিশ্রমিক দিতে হবে।",
+      "what": "Grammarly-র মূল প্রতিষ্ঠান Superhuman তাদের Expert Review AI ফিচার নিয়ে করা মামলা $3 মিলিয়ন থেকে $3.5 মিলিয়নে মীমাংসা করতে সম্মত হয়েছে। অনুমতি ছাড়া বিশেষজ্ঞদের নাম ব্যবহারের অভিযোগে মামলাটি করেন সাংবাদিক Julia Angwin। মার্চেই ফিচারটি বন্ধ করা হয়েছিল।",
+      "why": "আইনজীবীদের মতে, মীমাংসার এই অর্থ ফিচারটি থেকে আয়ের ৪.৫ গুণের বেশি। চুক্তি অনুযায়ী অন্তত তিন বছর বিশেষজ্ঞদের নাম ব্যবহারের আগে অনুমতি ও পারিশ্রমিক নিশ্চিত করতে হবে। এ ছাড়া বিনা অনুমতিতে নাম বা কণ্ঠ ব্যবহারের অভিযোগ পেলে ৪৫ দিনের মধ্যে পর্যালোচনা করবে Superhuman।",
       "action": ""
     }
   ]
