@@ -480,7 +480,12 @@
     "https://www.thedailystar.net/business/news/bangladesh-bank-orders-banks-audit-cyberattack-losses-4367886",
     "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
     "https://www.thedailystar.net/news/technology/news/google-deepmind-team-lead-quits-warns-ai-development-moving-too-fast-4367181",
-    "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+    "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+    "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+    "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+    "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
+    "https://www.thedailystar.net/business/news/bsec-chief-masud-granted-senior-secretary-status-4368651"
   ],
   "seen_titles": [
     "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -963,6 +968,11 @@
     "Bangladesh Bank orders banks to audit cyberattack losses",
     "Inside Anthropic, AI agents run the show and humans try to catch up",
     "Google DeepMind team lead quits, warns AI development moving too fast",
-    "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’"
+    "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+    "OpenAI resumes testing model that wrote poetry and held a wedding",
+    "The night sky is not your server farm",
+    "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+    "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
+    "BSEC chief Masud granted senior secretary status"
   ]
 }
