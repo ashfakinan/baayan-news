@@ -1,24 +1,7 @@
 {
-  "generated_at": "2026-12-26T12:06:54.303481+00:00",
+  "generated_at": "2026-12-26T14:07:15.751592+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "5c39f492d5",
-      "category": "Sports",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/sports/cricket/news/two-heavy-defeats-new-zealand-one-familiar-reminder-the-tigresses-struggles-4358971",
-      "title_en": "Two heavy defeats in New Zealand, one familiar reminder of the Tigresses' struggles",
-      "status": "নিশ্চিত",
-      "sources_count": 1,
-      "provider": "gemini",
-      "score": 7,
-      "created_at": "2026-12-12T12:07:31.625987+00:00",
-      "headline": "New Zealand-এর কাছে টানা দুই T20I-তে ৬৪ ও ৬৫ রানে হেরে সিরিজ হারল বাংলাদেশ",
-      "card_text": "দুই ম্যাচেই ১৭৭ ও ১৬৯ রানের লক্ষ্য তাড়া করতে ব্যর্থ হয়েছে ১০ম স্থানে থাকা বাংলাদেশ। এতে ১৫০ বা তার বেশি রান তাড়ায় পুরোনো দুর্বলতা ও ঘরোয়া কাঠামোর সংকট সামনে এসেছে।",
-      "what": "প্রথম T20I-তে New Zealand ১৭৭/২ রান তোলে, Disha Biswas ৪ ওভারে ৪৯ রান দেন। দ্বিতীয় ম্যাচে Maddy Green-এর অপরাজিত ৫৪ রানে ১৬৯/৩ করে তারা, জবাবে বাংলাদেশ থামে ১০৪/৭ রানে। ৬৪ ও ৬৫ রানে হেরে ২-০ ব্যবধানে সিরিজ খুঁইয়েছে বাংলাদেশ।",
-      "why": "২০১৮ সালের Women's Asia Cup জয়ের প্রায় আট বছর পরও শীর্ষ দলগুলোর সাথে ব্যবধান কমেনি। নির্বাচকেরা মূলত ২০ থেকে ২২ জন খেলোয়াড়ের মধ্যেই ঘুরপাক খাচ্ছেন। দুর্বল ঘরোয়া কাঠামো ও পর্যাপ্ত প্রতিযোগিতার অভাবে ১৫০ বা তার বেশি রানের লক্ষ্য তাড়ায় বারবার ব্যর্থ হচ্ছে দল।",
-      "action": ""
-    },
     {
       "id": "2d350c2846",
       "category": "AI",
@@ -1020,6 +1003,23 @@
       "card_text": "এখন ChatGPT, Claude বা Grok-কে বলেই কাজের তালিকা ও নোট সাজানো যাবে। সুবিধাটি Things 3.26 update-এ পাওয়া যাচ্ছে।",
       "what": "Things app-এ public beta হিসেবে Model Context Protocol (MCP) চালু হয়েছে। এতে ChatGPT, Claude ও Grok-এর মতো AI app দিয়ে to-do, নোট ও প্রজেক্ট সাজানো যাবে। এজন্য Mac-এ local এবং সব ডিভাইসের জন্য cloud নামে ২টি MCP server দেওয়া হয়েছে।",
       "why": "এতে ব্যবহারকারীরা আলাদা app-এ না গিয়ে পরিচিত AI app থেকেই নিজের কাজ সামলাতে পারবেন। Mac-এর local server পুরো ডেটা পড়তে পারলেও cloud MCP server শুধু নতুন কাজ যোগ বা এডিট করতে পারে, পুরোনো তথ্য পড়তে পারে না।",
+      "action": ""
+    },
+    {
+      "id": "13c56affd9",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "url": "https://www.thedailystar.net/news/technology/news/ai-powered-cyberattack-exposes-data-860000-travellers-south-korea-4369906",
+      "title_en": "AI-powered cyberattack exposes data of 860,000 travellers in South Korea",
+      "status": "নিশ্চিত",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 7,
+      "created_at": "2026-12-26T14:03:57.354858+00:00",
+      "headline": "দক্ষিণ কোরিয়ার কাস্টমসে সন্দেহভাজন AI সাইবার হামলায় ৮৬০,০০০ যাত্রীর তথ্য ফাঁস",
+      "card_text": "যাত্রীদের নাম, জন্মতারিখ ও পাসপোর্ট নম্বরের প্রথম তিন অক্ষর ঝুঁকিতে পড়েছে। ক্ষতিগ্রস্তদের সতর্ক করার পরিকল্পনা করছে কর্তৃপক্ষ।",
+      "what": "Korea Customs Service ২৫ ডিসেম্বর জানায়, তাদের অনলাইন ডিক্লারেশন সিস্টেমে সন্দেহভাজন AI সাইবার হামলা হয়েছে। এতে প্রায় ৮৬০,০০০ যাত্রীর নাম, জন্মতারিখ ও পাসপোর্ট নম্বরের প্রথম তিন অক্ষরসহ নানা তথ্য ঝুঁকিতে পড়েছে। সংস্থাটি জরুরি নিরাপত্তা ব্যবস্থা নিয়েছে ও তদন্ত শুরু করেছে।",
+      "why": "সাম্প্রতিক মাসগুলোতে দক্ষিণ কোরিয়ার ব্যাংক, আর্থিক প্রতিষ্ঠান ও সরকারি সংস্থায় একের পর এক সাইবার হামলা চলছে। এত যাত্রীর ব্যক্তিগত ও ভ্রমণ তথ্য ঝুঁকিতে পড়ায় সংস্থাটি দেশটির গোয়েন্দা ও সাইবার নিরাপত্তা সংস্থার সাথে যৌথ তদন্ত চাইবে।",
       "action": ""
     }
   ]
