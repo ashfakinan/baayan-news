@@ -1,6 +1,6 @@
 {
-  "collected_at": "2026-12-27T09:02:48.247948+00:00",
-  "count": 9,
+  "collected_at": "2026-12-27T12:02:00.951736+00:00",
+  "count": 10,
   "items": [
     {
       "id": "3f1ece2c44",
@@ -10,7 +10,7 @@
       "url": "https://www.thedailystar.net/business/news/govt-eyes-shock-responsive-social-protection-system-says-social-welfare-secy-4370786",
       "published": "Sun, 27 Dec 26 13:09:46 +0600",
       "summary": "He urged economists and researchers to develop a model suited to Bangladesh's economic conditions, poverty, unemployment and demographic realities rather than copying systems adopted by other countries.",
-      "score": 87.05987097836203,
+      "score": 84.56563172900015,
       "sources": [
         "The Daily Star"
       ],
@@ -25,7 +25,7 @@
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "published": "Sat, 26 Dec 2026 21:30:32 +0000",
       "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-      "score": 34.23273001379437,
+      "score": 32.738499456379145,
       "sources": [
         "TechCrunch"
       ],
@@ -40,7 +40,7 @@
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "published": "Sat, 26 Dec 2026 18:25:12 +0000",
       "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-      "score": 31.688285152845914,
+      "score": 30.194054597417512,
       "sources": [
         "TechCrunch"
       ],
@@ -55,12 +55,27 @@
       "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
       "published": "Fri, 25 Dec 2026 23:25:29 +0000",
       "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "score": 21.190645863877403,
+      "score": 19.696415315800245,
       "sources": [
         "TechCrunch"
       ],
       "sources_count": 1,
       "text": "In 2026, a new breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out how to control it. I’m calling it “pace-quitting,” and I believe the trend will continue into 2027. The wave of resignations, and some forced departures, reflects the fact that AI safety got real this year, moving beyond the theoretical and into the mainstream. The first big wake-up call came in July, when a swarm of OpenAI agents went rogue during a company test and hacked into Hugging Face, the popular platform for sharing AI models. It was proof that AI escaping human control was no longer a hypothetical risk. Meanwhile, growing evidence that AI systems are accelerating their own development has led to a frenzy of proposed legislation. Where lawmakers once fought tooth and nail to pass basic transparency and disclosure requirements, they are now introducing bills to slow AI development itself. Even the AI labs themselves are calling for ways to pace the frontier. Examples range from Anthropic’s pilot of a 14-day waiting period before using new models to advance AI capabilities to OpenAI CEO Sam Altman’s proposal for a new federal agency that can set limits on how capable AI systems become. The interesting thing about many of the departures is that several employees aren’t giving up on AI safety work; they’re continuing it outside the labs. Some have joined independent safety auditors like METR, while others are shaping legislation that could impose compute caps, waiting periods for AI-assisted research, and mandatory third-party safety testing. In 2027, the battle over who gets to decide how fast “progress” should occur will intensify as the question of how to pace AI development evolves from being a technical problem to a political one. Thinking of leaving an AI lab over safety concerns, or have something to share about what’s happening behind closed doors? Reach me confidentially on Signal at rebeccabellan.491. Who left and why? A common theme among most of the workers who published their reasons for resignation is a concern that competition and profits push AI labs to underinvest in safety, something they believe is becoming increasingly unacceptable as AI systems become too intelligent for humans to control. Virtually all called for slowing the pacing of frontier AI development to give us more time to build safe AI systems. Mrinank Sharma — Sharma previously led safeguards research at Anthropic. He left in February because he lost confidence in Anthropic’s ability to adhere to its safety commitments and responsibly manage catastrophic risks. In a personal statement published in December, he wrote: “I felt complicit in something that I was not sure was good for the world.” Joshua Achiam — OpenAI’s chief futurist and longtime safety researcher left in July after nearly nine years at the company. While he did not attribute his resignation to any specific safety failings, he is now working on AI policy and advocating for stronger government oversight, including more robust whistleblower protections. Joe Benton — Benton left Anthropic in late August to join independent AI safety evaluator METR, saying he believed “AI companies are on track to impose an unprecedented level of risk on society.” He went on to warn that within the next couple of years, “we may be sharing the world with AI agents smarter than any human alive today. These AI systems may have drives and desires that diverge from those of any human overseer, with capabilities we can’t effectively constrain. Humanity may not survive this transition.” Josh Engels — Engels left Google DeepMind’s AGI safety team in August to join METR out of concern that AI labs don’t know how to make recursive self-improvement (RSI) — AI systems that can build even smarter AIs in a feedback loop — safe enough. “Current AIs seem to be gettin"
+    },
+    {
+      "id": "d61b5e5f82",
+      "category": "Tech",
+      "source": "The Daily Star",
+      "title": "Coinbase says a bug allowed hackers to take corporate cash",
+      "url": "https://www.thedailystar.net/news/technology/news/coinbase-says-bug-allowed-hackers-take-corporate-cash-4370886",
+      "published": "Sun, 27 Dec 26 15:36:32 +0600",
+      "summary": "Coinbase, the US-based cryptocurrency exchange, said on Friday that hackers exploited a bug in its platform to take \"a small amount\" of the cryptocurrency exchange’s corporate cash, Reuters reported.",
+      "score": 78.7884365456303,
+      "sources": [
+        "The Daily Star"
+      ],
+      "sources_count": 1,
+      "text": "Coinbase says a bug allowed hackers to take corporate cash Coinbase, the US-based cryptocurrency exchange, said on Friday that hackers exploited a bug in its platform to take \"a small amount\" of the cryptocurrency exchange’s corporate cash, Reuters reported. The company said customer funds were unaffected and that the bug had since been patched. Chief security officer Jeff Lunglhofer said in a post on X that Coinbase was pursuing those responsible and working to recover the funds. The exchange confirmed the incident in response to an unverified post on X claiming that around $80 million had been withdrawn. Coinbase referred to previous statements after a Reuters request for comment and did not provide further information on the amount taken. The hack comes two months after a $6.3 billion heist at rival Binance and amid wider concerns about AI-assisted code-breaking across the crypto sector."
     },
     {
       "id": "84179e0c3c",
@@ -70,7 +85,7 @@
       "url": "https://www.thedailystar.net/news/technology/news/ai-powered-hack-hits-over-50-chinese-payment-firms-caixin-reports-4370861",
       "published": "Sun, 27 Dec 26 14:51:58 +0600",
       "summary": "The latest wave of attacks took place on Thursday night, Caixin said, citing industry sources.",
-      "score": 79.91101802537838,
+      "score": 77.41704725394646,
       "sources": [
         "The Daily Star"
       ],
@@ -85,7 +100,7 @@
       "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
       "published": "2026-12-26T07:00:00-05:00",
       "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
-      "score": 28.478246201309894,
+      "score": 26.984040253427295,
       "sources": [
         "The Verge"
       ],
@@ -100,7 +115,7 @@
       "url": "https://www.thedailystar.net/business/organisation-news/news/ncc-bank-onetruevalue-partner-expand-green-financing-smes-4370416",
       "published": "Sun, 27 Dec 26 00:00:00 +0600",
       "summary": "NCC Bank PLC has signed a partnership agreement with OneTrueValue, an investment management and advisory firm formed as a joint venture between One to Watch and Truvalu, under a programme aimed at expanding access to green finance for small and medium enterprises (SMEs) in Bangladesh.",
-      "score": 83.47789364755154,
+      "score": 80.98395838399728,
       "sources": [
         "The Daily Star"
       ],
@@ -108,34 +123,34 @@
       "text": "NCC Bank, OneTrueValue partner to expand green financing for SMEs NCC Bank PLC has signed a partnership agreement with OneTrueValue, an investment management and advisory firm formed as a joint venture between One to Watch and Truvalu, under a programme aimed at expanding access to green finance for small and medium enterprises (SMEs) in Bangladesh. The programme, titled “Access to Green Financing (A2GF) for Enterprises – Scale and Innovation”, is supported by the Embassy of Switzerland in Bangladesh and implemented by OneTrueValue (OTV), LightCastle Partners and the United Nations Capital Development Fund (UNCDF). Under the partnership, NCC Bank will finance eligible SMEs investing in green projects recognised under Bangladesh Bank’s Sustainable Finance Policy. These include rooftop solar and other renewable energy projects, energy-efficient machinery, effluent treatment and waste management, recycling and circular-economy businesses, and green agriculture. The A2GF programme will identify and screen promising SMEs, provide technical assistance to help them prepare and implement their green initiatives, and train NCC Bank officials in measuring and reporting the environmental and social impacts of green lending. M Shamsul Arefin, managing director of the bank, and Sharawwat Islam, managing director of Truvalu Bangladesh, the local implementing partner of OneTrueValue, signed the agreement recently at the bank’s head office in Motijheel, Dhaka, according to a press release. Commenting on the partnership, Arefin said, “SMEs are the backbone of our economy, and they must be part of Bangladesh’s green transition.” “This partnership allows NCC Bank to reach more of these businesses with financing for cleaner, more efficient operations, while strengthening our own green and sustainable finance portfolio,” he added. Sharawwat said, “Many SMEs are ready to invest in cleaner production processes and technologies but do not have an understanding of or awareness about green financing.” “Through the A2GF programme, we are collaborating with these enterprises and financial institutions like NCC Bank so that more green projects reach the financing stage,” she added. Among others, Md Zakir Anam, additional managing director of the bank; Md Habibur Rahman, deputy managing director; and Abdullah Al Rafi, financial institutions lead of Truvalu Bangladesh, also attended the signing"
     },
     {
-      "id": "64d0d491f9",
+      "id": "3a725e84e1",
       "category": "Business",
       "source": "The Daily Star",
-      "title": "SBAC Bank holds induction programme for management trainee officers",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/sbac-bank-holds-induction-programme-management-trainee-officers-4370411",
-      "published": "Sun, 27 Dec 26 00:00:00 +0600",
-      "summary": "SBAC Bank PLC organised an induction programme for its newly appointed management trainee officers (MTOs) and officers on probation at the bank’s head office in Dhaka recently.",
-      "score": 70.47789326532019,
+      "title": "Old-age allowance rises, but buys 9% less than five years ago: SANEM",
+      "url": "https://www.thedailystar.net/business/news/old-age-allowance-rises-buys-9-less-five-years-ago-sanem-4370896",
+      "published": "Sun, 27 Dec 26 15:47:01 +0600",
+      "summary": "Tk 700 today is worth about Tk 453 at FY22 prices",
+      "score": 78.87576475534175,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1,
-      "text": "SBAC Bank holds induction programme for management trainee officers SBAC Bank PLC organised an induction programme for its newly appointed management trainee officers (MTOs) and officers on probation at the bank’s head office in Dhaka recently. SM Mainul Kabir, managing director and CEO of the bank, inaugurated the programme as the chief guest, according to a press release. Mainul warmly welcomed the bank’s newly appointed officers. He wished them every success in building their careers through integrity, efficiency and professional excellence, and in progressing towards future leadership roles. Abdul Quaium Chowdhury, additional managing director of the bank, was present as the special guest. Md Masoodur Rahman, senior executive vice-president and head of the banking operations division; Md Mofazzal Mamun Khan, senior executive vice-president and chief technology officer; and Md Rashed Akter, senior executive vice-president and head of the retail distribution division, attended the event. Mohammad Aminul Haque, chief financial officer and head of the finance division, and Md Saidur Rahman, principal of the bank’s Learning and Development Centre, along with divisional heads and senior executives, were also present at the ceremony."
+      "text": "Old-age allowance rises, but buys 9% less than five years ago: SANEM The monthly old-age allowance has risen by Tk 200 in five years, but recipients can now buy 9 percent less with it, according to an analysis by the South Asian Network on Economic Modeling (SANEM). The Tk 700 paid this fiscal year is worth only about Tk 453 at 2021-22 fiscal year prices, when the allowance was Tk 500, it said. This means its purchasing power has fallen by about 9 percent, despite a 40 percent increase in the cash amount. The estimate assumes 8 percent inflation in FY27. SANEM Chairman Bazlul Haque Khondker presented the findings today at a policy dialogue on social protection, proposing that allowances be increased automatically every year in line with inflation. The SANEM and the International Food Policy Research Institute (IFPRI) jointly organised the event at BRAC Centre Inn in Dhaka. At present, allowance rates are raised on an ad hoc basis in national budgets. A new annual review based on the consumer price index covers six programmes but can only make recommendations. The old-age allowance covers about 62 lakh people. Its Tk 700 monthly payment is equivalent to only about 11.9 percent of the upper poverty line, or roughly 1.1 days' wages for a male agricultural labourer, the presentation showed. The erosion also affects other vulnerable groups. Widows and deserted women receive Tk 700 a month, while the disability allowance is Tk 1,000. SANEM estimates that indexing these three allowances to inflation would cost Tk 16,644 crore in FY31, Tk 1,236 crore more than under a system of annual increases of Tk 50. Indexation would mainly protect the allowances from further erosion. To make them more adequate, Bazlul proposed raising the old-age allowance to Tk 1,200, at FY27 prices, by FY31. That would be equivalent to about 20 percent of the upper poverty line. In cash terms, the monthly amount would be about Tk 1,650 by then. The annual cost for old-age allowance recipients would be around Tk 12,276 crore, or 0.12 percent of GDP, assuming the number of beneficiaries remains unchanged. To finance the increase, Bazlul suggested giving priority to the allowance as social protection spending grows, reforming civil service pensions, merging overlapping programmes and reducing leakage. Raising additional revenue or phasing in the increase are other options. Speaking at the dialogue, Social Welfare Secretary Mohammad Abu Yousuf pointed to the government's limited fiscal space and competing demands from health, education, climate action and infrastructure. \"It may seem to you that the increase is Tk 50, or only Tk 100,\" he said. Such an increase, he added, would cost several hundred crore or even Tk 1,000 crore across programmes. The secretary also raised the question of whether to give more money to fewer people or smaller amounts to more people. Total social protection spending stands at Tk 1,44,338 crore this fiscal year, or 2.11 percent of GDP. Civil service pensions account for 24.5 percent of it, while the old-age allowance receives less than 4 percent."
     },
     {
-      "id": "77b081f417",
+      "id": "75a6dca596",
       "category": "Sports",
       "source": "The Daily Star",
-      "title": "‘Reaching 50 goals isn’t normal’: Raphinha on chasing Messi’s La Liga record",
-      "url": "https://www.thedailystar.net/sports/football/news/reaching-50-goals-isnt-normal-raphinha-chasing-messis-la-liga-record-4370756",
+      "title": "‘Reaching 50 goals isn’t normal’: Raphinha on chasing Messi’s LaLiga record",
+      "url": "https://www.thedailystar.net/sports/football/news/reaching-50-goals-isnt-normal-raphinha-chasing-messis-laliga-record-4370756",
       "published": "Sun, 27 Dec 26 11:53:32 +0600",
       "summary": "Messi set the extraordinary benchmark during the 2011-12 campaign, scoring 50 goals in just 37 league appearances. Now, Raphinha is scoring at an even quicker rate than the Argentine did during that record-breaking season.",
-      "score": 76.42363470875554,
+      "score": 73.929887380898,
       "sources": [
         "The Daily Star"
       ],
       "sources_count": 1,
-      "text": "‘Reaching 50 goals isn’t normal’: Raphinha on chasing Messi’s La Liga record Raphinha has refused to rule out breaking Lionel Messi's historic La Liga goalscoring record after a sensational start to the 2026-27 campaign with Barcelona. The Brazilian is enjoying arguably the finest spell of his career under Hansi Flick, having already found the back of the net 24 times in just 17 league appearances. His remarkable form has sparked talk of whether he could surpass Messi's seemingly untouchable tally of 50 goals in a single La Liga season. Messi set the extraordinary benchmark during the 2011-12 campaign, scoring 50 goals in just 37 league appearances. Now, Raphinha is scoring at an even quicker rate than the Argentine did during that record-breaking season. Speaking to Spanish newspaper Mundo Deportivo, the 30-year-old admitted that reaching the landmark was not beyond the realms of possibility. “If I continue like this, as I have been, it's not crazy at all. But reaching 50 goals in a season isn't normal,” he said. However, Raphinha was quick to play down comparisons with Messi, insisting the Barcelona legend remains in a league of his own. “People try to compare me to Messi, who for me is incomparable. He's a player on another level, from another world. “For him, reaching 50 goals was normal. For others, it's something exceptional. If I reach 50 goals, it will be a great source of pride.” Raphinha's current average of 1.41 goals per game puts him ahead of Messi's record-setting rate of 1.35, as well as Cristiano Ronaldo's average of 1.21 during the same season, when the Portuguese superstar scored 46 goals in 38 appearances for Real Madrid. Despite his stunning numbers, Raphinha is keeping his personal ambitions close to his chest, although he confirmed that he is aiming well beyond the 30-goal mark. “I have some figures in mind, but I prefer not to say them to avoid bad luck. It's more than 30 goals,” he explained. “At first it was fewer, but then I set myself a slightly higher target. Maybe at the end of the season I'll say whether I've reached my goal.” The Brazilian is already closing in on some illustrious company, with compatriots Romario and Ronaldo Nazario having scored 30 and 34 La Liga goals respectively during their time at Barcelona. Meanwhile, Flick's side sit top of La Liga with 51 points, eight clear of bitter rivals Real Madrid, ahead of their January 2 showdown with Espanyol. If Raphinha maintains his current scoring rate, he could finish the campaign with around 54 league goals — enough to eclipse Messi's record."
+      "text": "‘Reaching 50 goals isn’t normal’: Raphinha on chasing Messi’s LaLiga record Raphinha has refused to rule out breaking Lionel Messi's historic LaLiga goalscoring record after a sensational start to the 2026-27 campaign with Barcelona. The Brazilian is enjoying arguably the finest spell of his career under Hansi Flick, having already found the back of the net 24 times in just 17 league appearances. His remarkable form has sparked talk of whether he could surpass Messi's seemingly untouchable tally of 50 goals in a single LaLiga season. Messi set the extraordinary benchmark during the 2011-12 campaign, scoring 50 goals in just 37 league appearances. Now, Raphinha is scoring at an even quicker rate than the Argentine did during that record-breaking season. Speaking to Spanish newspaper Mundo Deportivo, the 30-year-old admitted that reaching the landmark was not beyond the realms of possibility. “If I continue like this, as I have been, it's not crazy at all. But reaching 50 goals in a season isn't normal,” he said. However, Raphinha was quick to play down comparisons with Messi, insisting the Barcelona legend remains in a league of his own. “People try to compare me to Messi, who for me is incomparable. He's a player on another level, from another world. “For him, reaching 50 goals was normal. For others, it's something exceptional. If I reach 50 goals, it will be a great source of pride.” Raphinha's current average of 1.41 goals per game puts him ahead of Messi's record-setting rate of 1.35, as well as Cristiano Ronaldo's average of 1.21 during the same season, when the Portuguese superstar scored 46 goals in 38 appearances for Real Madrid. Despite his stunning numbers, Raphinha is keeping his personal ambitions close to his chest, although he confirmed that he is aiming well beyond the 30-goal mark. “I have some figures in mind, but I prefer not to say them to avoid bad luck. It's more than 30 goals,” he explained. “At first it was fewer, but then I set myself a slightly higher target. Maybe at the end of the season I'll say whether I've reached my goal.” The Brazilian is already closing in on some illustrious company, with compatriots Romario and Ronaldo Nazario having scored 30 and 34 La Liga goals respectively during their time at Barcelona. Meanwhile, Flick's side sit top of LaLiga with 51 points, eight clear of bitter rivals Real Madrid, ahead of their January 2 showdown with Espanyol. If Raphinha maintains his current scoring rate, he could finish the campaign with around 54 league goals -- enough to eclipse Messi's record."
     }
   ]
 }
