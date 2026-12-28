@@ -506,7 +506,8 @@
     "https://www.thedailystar.net/news/technology/news/ai-powered-cyberattack-exposes-data-860000-travellers-south-korea-4369906",
     "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
     "https://www.thedailystar.net/business/news/sharif-zahir-new-chairman-bangladesh-association-banks-4370186",
-    "https://www.thedailystar.net/business/global-economy/news/us-plans-45b-lng-sales-europe-over-next-13-years-4369076"
+    "https://www.thedailystar.net/business/global-economy/news/us-plans-45b-lng-sales-europe-over-next-13-years-4369076",
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
   ],
   "seen_titles": [
     "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -1015,6 +1016,7 @@
     "AI-powered cyberattack exposes data of 860,000 travellers in South Korea",
     "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
     "Sharif Zahir new chairman of Bangladesh Association of Banks",
-    "US plans $45b in LNG sales to Europe over next 13 years"
+    "US plans $45b in LNG sales to Europe over next 13 years",
+    "Google says it’s adding guardrails to prevent Gemini from weakening cryptography"
   ]
 }
