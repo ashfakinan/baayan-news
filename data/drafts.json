@@ -1,24 +1,7 @@
 {
-  "generated_at": "2026-12-30T09:06:35.363463+00:00",
+  "generated_at": "2026-12-30T12:10:01.850448+00:00",
   "count": 60,
   "drafts": [
-    {
-      "id": "eac1b2e46d",
-      "category": "Tech",
-      "source": "The Daily Star",
-      "url": "https://www.thedailystar.net/news/technology/news/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-4359666",
-      "title_en": "AI upends mathematics as machines tackle problems once reserved for humans",
-      "status": "নিশ্চিত",
-      "sources_count": 1,
-      "provider": "gemini",
-      "score": 8,
-      "created_at": "2026-12-13T09:07:17.113214+00:00",
-      "headline": "দুরূহ গণিতের সমাধান করছে OpenAI ও Claude, শঙ্কায় তরুণ গবেষকেরা",
-      "card_text": "শক্তিশালী AI প্রযুক্তি কোম্পানির হাতে থাকায় বিশ্ববিদ্যালয়ের গবেষকেরা তা পাচ্ছেন না। এতে তরুণ গণিতবিদদের ক্যারিয়ার গড়ার পথ বদলে যাচ্ছে।",
-      "what": "মে মাসে OpenAI-এর একটি model ৮০ বছরের পুরোনো গণিতের ধাঁধা ও সেপ্টেম্বরে $1 মিলিয়ন পুরস্কারের Navier-Stokes সমস্যা সমাধান করে। অক্টোবরে OpenAI এক দিনে ৩০০টির বেশি গাণিতিক ফল প্রকাশ করে। পরের মাসে Anthropic-এর এক গণিতবিদ Claude ব্যবহার করে Riemann hypothesis-এর প্রমাণ ঘোষণা করেন।",
-      "why": "আগে যেসব সমস্যা সমাধানে গবেষকদের বছরের পর বছর লাগত, তা এখন AI করে দিচ্ছে। সবচেয়ে শক্তিশালী এই AI প্রযুক্তি কোম্পানির নিয়ন্ত্রণে থাকায় বিশ্ববিদ্যালয়ের গবেষকেরা তা ব্যবহার করতে পারছেন না। ফলে গণিতের উচ্চশিক্ষায় তরুণদের ক্যারিয়ার গড়া ও গবেষণার ধরন নিয়ে অনিশ্চয়তা দেখা দিয়েছে।",
-      "action": ""
-    },
     {
       "id": "60dd888c19",
       "category": "Business",
@@ -1020,6 +1003,23 @@
       "card_text": "রিকন্ডিশন্ড গাড়ির সাশ্রয়ী বিকল্প হিসেবে এসেছে Cortez ও Almaz। Almaz-এর দাম Tk 32 লাখ, আর ঢাকা ও চট্টগ্রামে আগাম বুকিং চলছে।",
       "what": "Rancon Auto Industries Limited-এর কারখানায় চীনা ব্র্যান্ড Wuling-এর ৭ আসনের Cortez ও Almaz গাড়ি সংযোজন করা হয়েছে। ঢাকা ও চট্টগ্রামের শোরুমে Cortez-এর আগাম বুকিং দাম Tk 25 লাখ এবং Almaz-এর দাম Tk 32 লাখ নির্ধারণ করা হয়েছে।",
       "why": "Rancon জানিয়েছে, দেশে গাড়ি সংযোজনের ফলে স্থানীয় কারিগরি দক্ষতা বাড়বে এবং পুরোপুরি আমদানি করা গাড়ির ওপর নির্ভরতা কমবে। পাশাপাশি রিকন্ডিশন্ড গাড়ির বদলে সাশ্রয়ী দামে নতুন পারিবারিক গাড়ি পাওয়ার সুযোগ তৈরি হলো।",
+      "action": ""
+    },
+    {
+      "id": "b038338197",
+      "category": "AI",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "title_en": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "status": "নিশ্চিত",
+      "sources_count": 1,
+      "provider": "gemini",
+      "score": 7,
+      "created_at": "2026-12-30T12:04:50.060781+00:00",
+      "headline": "Pixel 10 ও Pixel 11 থেকে ২০২৭ সালের ৩১ জানুয়ারি Camera Coach সরাচ্ছে Google",
+      "card_text": "ব্যবহার কম হওয়ায় AI-ভিত্তিক ছবি তোলার পরামর্শ দেওয়া এই ফিচারটি স্বয়ংক্রিয়ভাবে বন্ধ হবে। তবে ফোনে থাকা আগের ছবি ও ভিডিওতে কোনো প্রভাব পড়বে না।",
+      "what": "ইমেলে Google জানিয়েছে, ২০২৭ সালের ৩১ জানুয়ারি Pixel Camera app থেকে Camera Coach স্বয়ংক্রিয়ভাবে বাদ পড়বে। Pixel 10-এ চালু হওয়া ফিচারটি ক্যামেরার দৃশ্য বিশ্লেষণ করে অ্যাঙ্গেল বদলানোর মতো AI পরামর্শ দিত। Android Authority-কে Google বলেছে, ব্যবহার কম হওয়ায় এটি সরানো হচ্ছে।",
+      "why": "গত বছরের সেপ্টেম্বরে Daily Hub-এর পর Pixel 10-এর দ্বিতীয় AI ফিচার হিসেবে এটি এক বছরের কিছু বেশি সময়ে বন্ধ হচ্ছে। এতে আগের ছবি ও ভিডিওর কিছু হবে না, আর ছবি তোলার টিপস Camera app ও My Pixel app-এই পাওয়া যাবে।",
       "action": ""
     }
   ]
